@@ -1,7 +1,12 @@
 [
   {
-    "key": "bjb-taman_mawar_ptz_arah_sd",
-    "name": "PTZ Taman Mawar Arah SD",
+    "key": "bjb-brimob_arah_simpang_3",
+    "name": "Brimob Arah Simpang 3",
+    "reason": "gagal 3x beruntun (segmen HTTP 404)"
+  },
+  {
+    "key": "bjb-jpo_tangga_utara",
+    "name": "JPO Tangga Utara",
     "reason": "gagal 3x beruntun (segmen HTTP 404)"
   },
   {

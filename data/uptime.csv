@@ -326,3 +326,64 @@ date_utc,key,name,group,online,resolution,bandwidth_kbps
 2026-11-29,bjm-d9d68744-6e58-44c7-89dc-5516d0f219fb,TPS Kuripan,Banjarmasin,1,1280x720,994
 2026-11-29,bjm-4e3803b3-403b-4e91-9df3-6f0e1b8d32a1,TPS Kuripan kanan,Banjarmasin,1,1920x1080,1459
 2026-11-29,bjm-db1e1e52-55ce-4cd9-91c7-ddbf593ae657,TPS Kuripan kiri,Banjarmasin,1,1280x720,1123
+2026-11-30,bjb-a1_simpang4_arah_pom,A1 SPBU Simpang 4,Banjarbaru,1,1280x720,853
+2026-11-30,bjb-a2_simpang4_arah_sungai_ulin,A2 Ulin Simpang 4,Banjarbaru,1,1280x720,505
+2026-11-30,bjb-a3_ptz_simpang4,A3 PTZ Simpang 4,Banjarbaru,0,1920x1080,3798
+2026-11-30,bjb-depan_disdukcapil,Arah Dispenduk Pangeran Antasari,Banjarbaru,1,2560x1440,3381
+2026-11-30,bjb-arah_gerbang_ulm,Arah Gerbang ULM,Banjarbaru,0,1280x720,951
+2026-11-30,bjb-arah_museum,Arah Museum,Banjarbaru,0,1280x720,483
+2026-11-30,bjb-arah_polresta,Arah Polresta,Banjarbaru,0,,
+2026-11-30,bjb-arah_purnama,Arah Purnama ULM,Banjarbaru,1,1920x1080,1037
+2026-11-30,bjb-taman_pama_arah_bundaran,Bundaran Palam Trikora Taman PAMA,Banjarbaru,1,2560x1440,2744
+2026-11-30,bjb-bundaran_stm,Bundaran Topi Toga,Banjarbaru,1,1920x1080,714
+2026-11-30,bjb-bundaran_mesjid_al_munawwarah,Bundaran Trikora Masjid Al-munawarah,Banjarbaru,0,2560x1440,3136
+2026-11-30,bjb-c2_simpang4_arah_banjarmasin,C2 Banjarmasin Simpang 4,Banjarbaru,1,1920x1080,3699
+2026-11-30,bjb-c3_ptz_simpang4_banjarbaru,C3 PTZ Simpang 4,Banjarbaru,1,1920x1080,721
+2026-11-30,bjb-pertigaan_trikora_arah_ro_ulin,CCTV Pertigaan Trikora Arah RO Ulin,Banjarbaru,1,2560x1440,2743
+2026-11-30,bjb-depan_gg_bhayangkara,Depan G.bhayangkara,Banjarbaru,0,2560x1440,3168
+2026-11-30,bjb-depan_stimik_arah_banjarmasin,Depan STIMIK Arah Banjarmasin,Banjarbaru,1,2560x1440,2756
+2026-11-30,bjb-jembatan_al_mansyur,Jembatan Al-mansyur,Banjarbaru,1,1920x1080,2717
+2026-11-30,bjb-jembatan_cempaka_1,Jembatan Cempaka 1,Banjarbaru,0,640x480,145
+2026-11-30,bjb-jembatan_cempaka_2,Jembatan Cempaka 2,Banjarbaru,1,2560x1440,5399
+2026-11-30,bjb-jembatan_kembar_arah_banjarbaru,Jembatan Kembar Arah Banjarbaru,Banjarbaru,0,2688x1520,3148
+2026-11-30,bjb-jembatan_kembar_arah_banjarmasin,Jembatan Kembar Arah Banjarmasin,Banjarbaru,1,2560x1440,1313
+2026-11-30,bjb-jembatan_kemuning,Jembatan Kemuning,Banjarbaru,0,1920x1080,456
+2026-11-30,bjb-jpo_dalam_utara,JPO Dalam Utara,Banjarbaru,0,2688x1520,2697
+2026-11-30,bjb-jpo_tangga_selatan,JPO Tangga Selatan,Banjarbaru,1,2688x1520,5481
+2026-11-30,bjb-lampu_merah_ro_ulin_arah_bjb,KM33 Utara Arah Banjarbaru,Banjarbaru,1,1920x1080,451
+2026-11-30,bjb-ptz_murjani,Lapangan Murdjani PTZ,Banjarbaru,0,1920x1080,4639
+2026-11-30,bjb-pertigaan_ambulung,Pertigaan Ambulung,Banjarbaru,0,2560x1440,2814
+2026-11-30,bjb-pertigaan_trikora_arah_mesjid_agung,Pertigaan Trikora RO Ulin Arah Masjid Agung,Banjarbaru,0,2560x1440,2764
+2026-11-30,bjb-depan_polsek_arah_banjarmasin,Polsek BJB Arah Banjarmasin,Banjarbaru,1,2560x1440,3048
+2026-11-30,bjb-ptz_brimob,PTZ Brimob Arah Palam,Banjarbaru,1,1920x1080,665
+2026-11-30,bjb-ptz_ro_ulin,PTZ RO Ulin 33 Arah Banjarmasin,Banjarbaru,1,1920x1080,3932
+2026-11-30,bjb-qmall_arah_batas_kota,QMALL Arah Batas Kota,Banjarbaru,1,3072x1728,2798
+2026-11-30,bjb-qmall_arah_simpang_empat,QMALL Arah Simpang Empat,Banjarbaru,0,2560x1440,2907
+2026-11-30,bjb-rebatig,Rebatig PTZ,Banjarbaru,0,1920x1080,1048
+2026-11-30,bjb-depan_stimik_arah_banjarbaru,STIMIK Arah Banjarbaru,Banjarbaru,1,2560x1440,2763
+2026-11-30,bjb-sultan_agung_arah_banjarbaru,Sultan Agung Arah Banjarbaru,Banjarbaru,1,2560x1440,1018
+2026-11-30,bjb-taman_minggu_raya,Taman Minggu Raya,Banjarbaru,1,2560x1440,2704
+2026-11-30,bjb-breeze,The Breeze Water Park,Banjarbaru,1,2560x1440,3657
+2026-11-30,bjb-s3_trikora_cempaka,Trikora Cempaka,Banjarbaru,1,2560x1440,3656
+2026-11-30,bjb-s3_trikora_arah_bjb,Trikora Cempaka Arah Banjarbaru,Banjarbaru,0,2560x1440,3615
+2026-11-30,bjm-01cda531-1c23-444d-a1e5-cfd1666951dc,Bundaran Pintu Masuk Sabilal,Banjarmasin,1,1920x1080,4506
+2026-11-30,bjm-0e3874d0-fd4d-43dc-afa6-b6d829fcefd5,Halaman Jembatan Pulau Bromo,Banjarmasin,0,,
+2026-11-30,bjm-8de6d3eb-02d9-4f5d-9d4c-042a0733c7e0,Jembatan Patih Sisi Kanan,Banjarmasin,1,1920x1080,361
+2026-11-30,bjm-51551320-1b4e-4b95-b35f-618e5ab0d660,Jembatan Patih Turunan kanan,Banjarmasin,1,1280x720,485
+2026-11-30,bjm-a0eb1cc5-8e23-4aca-9121-d5a4a862b751,Jembatan Pulau Bromo Turunan,Banjarmasin,1,1280x720,1372
+2026-11-30,bjm-38e04f7b-bf83-411c-b5f4-e74c2f114640,Jembatan SakaHarang,Banjarmasin,1,1920x1080,3929
+2026-11-30,bjm-11f25435-4ece-4275-b648-43adad6a1191,Pulau Insan,Banjarmasin,1,1920x1080,3944
+2026-11-30,bjm-ea351275-8272-4e96-af8b-1dfbf33101c1,Samping Tugu 0km,Banjarmasin,0,,
+2026-11-30,bjm-cccee148-8c53-417d-b440-323850889df1,Siring 0km,Banjarmasin,0,,
+2026-11-30,bjm-051d8a81-ee89-4863-af0f-da8c58b39368,Siring 0km 2,Banjarmasin,0,,
+2026-11-30,bjm-a512a3d0-d394-4280-8020-2bcb4f90aed1,Siring 0km Panggung,Banjarmasin,0,,
+2026-11-30,bjm-c625b143-3fed-4262-93ad-18fa4e64c29e,Siring Dermaga,Banjarmasin,0,,
+2026-11-30,bjm-1d8a867e-afcc-4c70-8b05-83f688cbc2b2,Siring Pos Dermaga,Banjarmasin,0,,
+2026-11-30,bjm-0082986b-7d12-41ea-bda2-c59727406423,Taman Jahri Saleh Pintu Masuk,Banjarmasin,1,1920x1080,4506
+2026-11-30,bjm-a35996a7-ead4-466c-aa6c-25621fa073a8,Taman Jahri Saleh View 1,Banjarmasin,1,1920x1080,4506
+2026-11-30,bjm-f1e29830-8fa7-48bf-b25d-0534a5f3d315,Taman Jahri Saleh View 2,Banjarmasin,1,1920x1080,4506
+2026-11-30,bjm-e046291d-3c96-468d-87cd-c9d381ab044e,Taman Kelayan Basket,Banjarmasin,1,2560x1440,5580
+2026-11-30,bjm-3e9f8de0-d15b-4963-a9ea-14d0dae8a8fb,Taman Kelayan Sungai,Banjarmasin,1,1920x1080,3725
+2026-11-30,bjm-d9d68744-6e58-44c7-89dc-5516d0f219fb,TPS Kuripan,Banjarmasin,1,1280x720,1118
+2026-11-30,bjm-4e3803b3-403b-4e91-9df3-6f0e1b8d32a1,TPS Kuripan kanan,Banjarmasin,1,1920x1080,1554
+2026-11-30,bjm-db1e1e52-55ce-4cd9-91c7-ddbf593ae657,TPS Kuripan kiri,Banjarmasin,1,1280x720,1042
