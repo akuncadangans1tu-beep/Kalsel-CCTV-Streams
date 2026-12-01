@@ -42,63 +42,69 @@ Salin tautan playlist pada blok di atas ke VLC / PotPlayer / app IPTV, atau scan
 
 ## 📊 Status Kamera
 <!-- STATUS:START -->
-> 🕒 **30 Nov 2026 08:48 WIB** · Total **61** · 🟢 **38** · 🔴 **23**
+> 🕒 **01 Dec 2026 16:17 WIB** · Total **67** · 🟢 **52** · 🔴 **15**
 
 | Kamera | Grup | Status | Uptime | Kualitas |
 |---|---|:--:|:--:|:--:|
-| A1 SPBU Simpang 4 | Banjarbaru | 🟢 | 71% | 1280x720 |
-| A2 Ulin Simpang 4 | Banjarbaru | 🟢 | 86% | 1280x720 |
-| A3 PTZ Simpang 4 | Banjarbaru | 🔴 | 57% | 1920x1080 |
+| A1 SPBU Simpang 4 | Banjarbaru | 🔴 | 62% | 1280x720 |
+| A2 Ulin Simpang 4 | Banjarbaru | 🟢 | 88% | 1280x720 |
+| A3 PTZ Simpang 4 | Banjarbaru | 🔴 | 50% | 1920x1080 |
 | Arah Dispenduk Pangeran Antasari | Banjarbaru | 🟢 | 100% | 2560x1440 |
-| Arah Gerbang ULM | Banjarbaru | 🔴 | 43% | 1280x720 |
-| Arah Museum | Banjarbaru | 🔴 | 57% | 1280x720 |
-| Arah Polresta | Banjarbaru | 🔴 | 71% | — |
-| Arah Purnama ULM | Banjarbaru | 🟢 | 86% | 1920x1080 |
-| Bundaran Palam Trikora Taman PAMA | Banjarbaru | 🟢 | 71% | 2560x1440 |
-| Bundaran Topi Toga | Banjarbaru | 🟢 | 86% | 1920x1080 |
-| Bundaran Trikora Masjid Al-munawarah | Banjarbaru | 🔴 | 57% | 2560x1440 |
-| C2 Banjarmasin Simpang 4 | Banjarbaru | 🟢 | 86% | 1920x1080 |
-| C3 PTZ Simpang 4 | Banjarbaru | 🟢 | 86% | 1920x1080 |
-| CCTV Pertigaan Trikora Arah RO Ulin | Banjarbaru | 🟢 | 71% | 2560x1440 |
-| Depan G.bhayangkara | Banjarbaru | 🔴 | 71% | 2560x1440 |
-| Depan STIMIK Arah Banjarmasin | Banjarbaru | 🟢 | 71% | 2560x1440 |
+| Arah Museum | Banjarbaru | 🟢 | 62% | 1280x720 |
+| Arah Purnama ULM | Banjarbaru | 🔴 | 75% | 1920x1080 |
+| Bundaran Palam Trikora Depan Indomaret | Banjarbaru | 🟢 | 100% | 2560x1440 |
+| Bundaran Palam Trikora Taman PAMA | Banjarbaru | 🔴 | 62% | 2560x1440 |
+| Bundaran Topi Toga | Banjarbaru | 🟢 | 88% | 1920x1080 |
+| Bundaran Trikora Masjid Al-munawarah | Banjarbaru | 🟢 | 62% | 2560x1440 |
+| C2 Banjarmasin Simpang 4 | Banjarbaru | 🟢 | 88% | 1920x1080 |
+| C3 PTZ Simpang 4 | Banjarbaru | 🟢 | 88% | 1920x1080 |
+| CCTV Pertigaan Trikora Arah RO Ulin | Banjarbaru | 🔴 | 62% | 2560x1440 |
+| D2 Martapura Simpang 4 | Banjarbaru | 🟢 | 100% | 1920x1080 |
+| Depan G.bhayangkara | Banjarbaru | 🟢 | 75% | 2560x1440 |
+| Depan Pasar Ulin Raya | Banjarbaru | 🟢 | 100% | 1920x1080 |
+| Depan STIMIK Arah Banjarmasin | Banjarbaru | 🟢 | 75% | 2560x1440 |
+| Halte_minggu_raya | Banjarbaru | 🟢 | 100% | 1920x1080 |
 | Jembatan Al-mansyur | Banjarbaru | 🟢 | 100% | 1920x1080 |
-| Jembatan Cempaka 1 | Banjarbaru | 🔴 | 50% | 640x480 |
-| Jembatan Cempaka 2 | Banjarbaru | 🟢 | 67% | 2560x1440 |
-| Jembatan Kembar Arah Banjarbaru | Banjarbaru | 🔴 | 83% | 2688x1520 |
-| Jembatan Kembar Arah Banjarmasin | Banjarbaru | 🟢 | 75% | 2560x1440 |
-| Jembatan Kemuning | Banjarbaru | 🔴 | 57% | 1920x1080 |
-| JPO Dalam Utara | Banjarbaru | 🔴 | 57% | 2688x1520 |
-| JPO Tangga Selatan | Banjarbaru | 🟢 | 50% | 2688x1520 |
-| KM33 Utara Arah Banjarbaru | Banjarbaru | 🟢 | 86% | 1920x1080 |
-| Lapangan Murdjani PTZ | Banjarbaru | 🔴 | 67% | 1920x1080 |
-| Pertigaan Ambulung | Banjarbaru | 🔴 | 71% | 2560x1440 |
-| Pertigaan Trikora RO Ulin Arah Masjid Agung | Banjarbaru | 🔴 | 83% | 2560x1440 |
-| Polsek BJB Arah Banjarmasin | Banjarbaru | 🟢 | 86% | 2560x1440 |
-| PTZ Brimob Arah Palam | Banjarbaru | 🟢 | 86% | 1920x1080 |
-| PTZ RO Ulin 33 Arah Banjarmasin | Banjarbaru | 🟢 | 67% | 1920x1080 |
-| QMALL Arah Batas Kota | Banjarbaru | 🟢 | 86% | 3072x1728 |
-| QMALL Arah Simpang Empat | Banjarbaru | 🔴 | 86% | 2560x1440 |
-| Rebatig PTZ | Banjarbaru | 🔴 | 71% | 1920x1080 |
-| STIMIK Arah Banjarbaru | Banjarbaru | 🟢 | 80% | 2560x1440 |
-| Sultan Agung Arah Banjarbaru | Banjarbaru | 🟢 | 71% | 2560x1440 |
-| Taman Minggu Raya | Banjarbaru | 🟢 | 86% | 2560x1440 |
+| Jembatan Cempaka 1 | Banjarbaru | 🔴 | 40% | 640x480 |
+| Jembatan Cempaka 2 | Banjarbaru | 🔴 | 57% | 2560x1440 |
+| Jembatan Kembar Arah Banjarbaru | Banjarbaru | 🔴 | 71% | — |
+| Jembatan Kembar Arah Banjarmasin | Banjarbaru | 🟢 | 80% | 2560x1440 |
+| Jembatan Kemuning | Banjarbaru | 🟢 | 62% | 1920x1080 |
+| JPO Dalam Utara | Banjarbaru | 🔴 | 50% | 2688x1520 |
+| JPO Tangga Selatan | Banjarbaru | 🔴 | 40% | 2688x1520 |
+| JPO Tangga Utara | Banjarbaru | 🟢 | 100% | 2688x1520 |
+| KM33 Utara Arah Banjarbaru | Banjarbaru | 🟢 | 88% | 1920x1080 |
+| Lapangan Murdjani PTZ | Banjarbaru | 🟢 | 71% | 1920x1080 |
+| Pertigaan Sungai Ulin Arah Banjarbaru | Banjarbaru | 🟢 | 100% | 2560x1440 |
+| Pertigaan Sungai Ulin Arah Mandiangin | Banjarbaru | 🟢 | 100% | 1920x1080 |
+| Pertigaan Trikora RO Ulin Arah Masjid Agung | Banjarbaru | 🟢 | 86% | 2560x1440 |
+| Polsek BJB Arah Banjarmasin | Banjarbaru | 🟢 | 88% | 2560x1440 |
+| Polsek BJB Arah Simpang Empat | Banjarbaru | 🟢 | 100% | 2560x1440 |
+| PTZ Brimob Arah Palam | Banjarbaru | 🟢 | 88% | 1920x1080 |
+| PTZ RO Ulin 33 Arah Banjarmasin | Banjarbaru | 🔴 | 57% | 1920x1080 |
+| PTZ Taman Mawar Arah SD | Banjarbaru | 🟢 | 100% | 1920x1080 |
+| QMALL Arah Batas Kota | Banjarbaru | 🟢 | 88% | 3072x1728 |
+| QMALL Arah Simpang Empat | Banjarbaru | 🟢 | 88% | 2560x1440 |
+| Rebatig PTZ | Banjarbaru | 🟢 | 75% | 1920x1080 |
+| STIMIK Arah Banjarbaru | Banjarbaru | 🟢 | 83% | 2560x1440 |
+| Sultan Agung Arah Banjarbaru | Banjarbaru | 🔴 | 62% | — |
+| Taman Minggu Raya | Banjarbaru | 🔴 | 75% | 2560x1440 |
 | The Breeze Water Park | Banjarbaru | 🟢 | 100% | 2560x1440 |
-| Trikora Cempaka | Banjarbaru | 🟢 | 86% | 2560x1440 |
-| Trikora Cempaka Arah Banjarbaru | Banjarbaru | 🔴 | 86% | 2560x1440 |
+| Trikora Cempaka | Banjarbaru | 🔴 | 75% | 2560x1440 |
+| Trikora Cempaka Arah Banjarbaru | Banjarbaru | 🔴 | 75% | 2560x1440 |
 | Bundaran Pintu Masuk Sabilal | Banjarmasin | 🟢 | 100% | 1920x1080 |
-| Halaman Jembatan Pulau Bromo | Banjarmasin | 🔴 | 40% | — |
+| Halaman Jembatan Pulau Bromo | Banjarmasin | 🟢 | 50% | 1280x720 |
 | Jembatan Patih Sisi Kanan | Banjarmasin | 🟢 | 100% | 1920x1080 |
 | Jembatan Patih Turunan kanan | Banjarmasin | 🟢 | 100% | 1280x720 |
 | Jembatan Pulau Bromo Turunan | Banjarmasin | 🟢 | 100% | 1280x720 |
 | Jembatan SakaHarang | Banjarmasin | 🟢 | 100% | 1920x1080 |
 | Pulau Insan | Banjarmasin | 🟢 | 100% | 1920x1080 |
-| Samping Tugu 0km | Banjarmasin | 🔴 | 60% | — |
-| Siring 0km | Banjarmasin | 🔴 | 60% | — |
-| Siring 0km 2 | Banjarmasin | 🔴 | 60% | — |
-| Siring 0km Panggung | Banjarmasin | 🔴 | 60% | — |
-| Siring Dermaga | Banjarmasin | 🔴 | 33% | — |
-| Siring Pos Dermaga | Banjarmasin | 🔴 | 50% | — |
+| Samping Tugu 0km | Banjarmasin | 🟢 | 67% | 1920x1080 |
+| Siring 0km | Banjarmasin | 🟢 | 67% | 1920x1080 |
+| Siring 0km 2 | Banjarmasin | 🟢 | 67% | 1920x1080 |
+| Siring 0km Panggung | Banjarmasin | 🟢 | 67% | 1920x1080 |
+| Siring Dermaga | Banjarmasin | 🟢 | 50% | 2560x1440 |
+| Siring Pos Dermaga | Banjarmasin | 🟢 | 60% | 1280x720 |
 | Taman Jahri Saleh Pintu Masuk | Banjarmasin | 🟢 | 100% | 1920x1080 |
 | Taman Jahri Saleh View 1 | Banjarmasin | 🟢 | 100% | 1920x1080 |
 | Taman Jahri Saleh View 2 | Banjarmasin | 🟢 | 100% | 1920x1080 |
