@@ -1,18 +1,8 @@
 [
   {
-    "key": "bjb-arah_gerbang_ulm",
-    "name": "Arah Gerbang ULM",
-    "reason": "gagal 3x beruntun (segmen HTTP 404)"
-  },
-  {
     "key": "bjb-arah_polresta",
     "name": "Arah Polresta",
-    "reason": "gagal 3x beruntun (HTTP 404)"
-  },
-  {
-    "key": "bjb-pertigaan_ambulung",
-    "name": "Pertigaan Ambulung",
-    "reason": "gagal 3x beruntun (segmen HTTP 404)"
+    "reason": "baru tapi mati, dilewati"
   },
   {
     "key": "bjb-b2_arah_cempaka",
@@ -22,11 +12,6 @@
   {
     "key": "bjb-balai_kota_murjani",
     "name": "Balai Kota Arah Murdjani",
-    "reason": "baru tapi mati, dilewati"
-  },
-  {
-    "key": "bjb-brimob_arah_simpang_3",
-    "name": "Brimob Arah Simpang 3",
     "reason": "baru tapi mati, dilewati"
   },
   {
@@ -47,11 +32,6 @@
   {
     "key": "bjb-pertigaan_kebun_karet",
     "name": "CCTV Pertigaan Kebun Karet",
-    "reason": "baru tapi mati, dilewati"
-  },
-  {
-    "key": "bjb-d1_arah_banjarbaru",
-    "name": "D1 Simpang 4 BJB",
     "reason": "baru tapi mati, dilewati"
   },
   {
@@ -92,6 +72,11 @@
   {
     "key": "bjb-simpang_4_barjad",
     "name": "Perempatan Taruna Praja (barjad)",
+    "reason": "baru tapi mati, dilewati"
+  },
+  {
+    "key": "bjb-pertigaan_ambulung",
+    "name": "Pertigaan Ambulung",
     "reason": "baru tapi mati, dilewati"
   },
   {
