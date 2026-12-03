@@ -1,11 +1,11 @@
 {
   "summary": {
-    "generated_at": "2026-12-02T15:58:22Z",
-    "generated_wib": "02 Dec 2026 22:58 WIB",
-    "total": 70,
-    "live": 60,
-    "offline": 10,
-    "removed": 26,
+    "generated_at": "2026-12-03T20:27:27Z",
+    "generated_wib": "04 Dec 2026 03:27 WIB",
+    "total": 71,
+    "live": 51,
+    "offline": 20,
+    "removed": 25,
     "sources": {
       "banjarbaru": true,
       "banjarmasin": true
@@ -20,9 +20,9 @@
       "ok": true,
       "lat": -3.443051,
       "lng": 114.848161,
-      "uptime_pct": 67,
+      "uptime_pct": 70,
       "resolution": "1280x720",
-      "bandwidth_kbps": 638,
+      "bandwidth_kbps": 411,
       "logo": "https://raw.githubusercontent.com/akuncadangans1tu-beep/Kalsel-CCTV-Streams/main/thumbs/bjb-a1_simpang4_arah_pom.jpg"
     },
     {
@@ -33,9 +33,9 @@
       "ok": true,
       "lat": -3.443152,
       "lng": 114.848332,
-      "uptime_pct": 89,
+      "uptime_pct": 90,
       "resolution": "1280x720",
-      "bandwidth_kbps": 448,
+      "bandwidth_kbps": 220,
       "logo": "https://raw.githubusercontent.com/akuncadangans1tu-beep/Kalsel-CCTV-Streams/main/thumbs/bjb-a2_simpang4_arah_sungai_ulin.jpg"
     },
     {
@@ -46,9 +46,9 @@
       "ok": true,
       "lat": -3.443304,
       "lng": 114.84811,
-      "uptime_pct": 56,
+      "uptime_pct": 60,
       "resolution": "1920x1080",
-      "bandwidth_kbps": 3741,
+      "bandwidth_kbps": 3738,
       "logo": "https://raw.githubusercontent.com/akuncadangans1tu-beep/Kalsel-CCTV-Streams/main/thumbs/bjb-a3_ptz_simpang4.jpg"
     },
     {
@@ -61,8 +61,21 @@
       "lng": 114.83060628,
       "uptime_pct": 100,
       "resolution": "2560x1440",
-      "bandwidth_kbps": 2695,
+      "bandwidth_kbps": 2755,
       "logo": "https://raw.githubusercontent.com/akuncadangans1tu-beep/Kalsel-CCTV-Streams/main/thumbs/bjb-depan_disdukcapil.jpg"
+    },
+    {
+      "key": "bjb-arah_gerbang_ulm",
+      "name": "Arah Gerbang ULM",
+      "group": "Banjarbaru",
+      "url": "https://stream-dev.banjarbarukota.go.id/arah_gerbang_ulm/index.m3u8",
+      "ok": true,
+      "lat": -3.443115,
+      "lng": 114.844973,
+      "uptime_pct": 100,
+      "resolution": "1280x720",
+      "bandwidth_kbps": 150,
+      "logo": "https://raw.githubusercontent.com/akuncadangans1tu-beep/Kalsel-CCTV-Streams/main/thumbs/bjb-arah_gerbang_ulm.jpg"
     },
     {
       "key": "bjb-arah_museum",
@@ -72,9 +85,9 @@
       "ok": true,
       "lat": -3.443013,
       "lng": 114.837588,
-      "uptime_pct": 67,
+      "uptime_pct": 70,
       "resolution": "1280x720",
-      "bandwidth_kbps": 451,
+      "bandwidth_kbps": 336,
       "logo": "https://raw.githubusercontent.com/akuncadangans1tu-beep/Kalsel-CCTV-Streams/main/thumbs/bjb-arah_museum.jpg"
     },
     {
@@ -85,22 +98,35 @@
       "ok": true,
       "lat": -3.443126,
       "lng": 114.8452,
-      "uptime_pct": 78,
+      "uptime_pct": 80,
       "resolution": "1920x1080",
-      "bandwidth_kbps": 1530,
+      "bandwidth_kbps": 681,
       "logo": "https://raw.githubusercontent.com/akuncadangans1tu-beep/Kalsel-CCTV-Streams/main/thumbs/bjb-arah_purnama.jpg"
+    },
+    {
+      "key": "bjb-brimob_arah_simpang_3",
+      "name": "Brimob Arah Simpang 3",
+      "group": "Banjarbaru",
+      "url": "https://stream-dev.banjarbarukota.go.id/brimob_arah_simpang_3/index.m3u8",
+      "ok": true,
+      "lat": -3.44824046,
+      "lng": 114.80380297,
+      "uptime_pct": 100,
+      "resolution": "2688x1520",
+      "bandwidth_kbps": 3203,
+      "logo": "https://raw.githubusercontent.com/akuncadangans1tu-beep/Kalsel-CCTV-Streams/main/thumbs/bjb-brimob_arah_simpang_3.jpg"
     },
     {
       "key": "bjb-bundaran_palam_depan_indomaret",
       "name": "Bundaran Palam Trikora Depan Indomaret",
       "group": "Banjarbaru",
       "url": "https://stream-dev.banjarbarukota.go.id/bundaran_palam_depan_indomaret/index.m3u8",
-      "ok": true,
+      "ok": false,
       "lat": -3.46168603,
       "lng": 114.81139362,
-      "uptime_pct": 100,
-      "resolution": "2560x1440",
-      "bandwidth_kbps": 929,
+      "uptime_pct": 67,
+      "resolution": null,
+      "bandwidth_kbps": null,
       "logo": "https://raw.githubusercontent.com/akuncadangans1tu-beep/Kalsel-CCTV-Streams/main/thumbs/bjb-bundaran_palam_depan_indomaret.jpg"
     },
     {
@@ -108,12 +134,12 @@
       "name": "Bundaran Palam Trikora Taman PAMA",
       "group": "Banjarbaru",
       "url": "https://stream-dev.banjarbarukota.go.id/taman_pama_arah_bundaran/index.m3u8",
-      "ok": true,
+      "ok": false,
       "lat": -3.4611934,
       "lng": 114.81083572,
-      "uptime_pct": 67,
+      "uptime_pct": 60,
       "resolution": "2560x1440",
-      "bandwidth_kbps": 2726,
+      "bandwidth_kbps": 2715,
       "logo": "https://raw.githubusercontent.com/akuncadangans1tu-beep/Kalsel-CCTV-Streams/main/thumbs/bjb-taman_pama_arah_bundaran.jpg"
     },
     {
@@ -121,12 +147,12 @@
       "name": "Bundaran Topi Toga",
       "group": "Banjarbaru",
       "url": "https://stream-dev.banjarbarukota.go.id/bundaran_stm/index.m3u8",
-      "ok": true,
+      "ok": false,
       "lat": -3.43899284,
       "lng": 114.84238654,
-      "uptime_pct": 89,
+      "uptime_pct": 80,
       "resolution": "1920x1080",
-      "bandwidth_kbps": 339,
+      "bandwidth_kbps": 317,
       "logo": "https://raw.githubusercontent.com/akuncadangans1tu-beep/Kalsel-CCTV-Streams/main/thumbs/bjb-bundaran_stm.jpg"
     },
     {
@@ -134,12 +160,12 @@
       "name": "Bundaran Trikora Masjid Al-munawarah",
       "group": "Banjarbaru",
       "url": "https://stream-dev.banjarbarukota.go.id/bundaran_mesjid_al_munawwarah/index.m3u8",
-      "ok": true,
+      "ok": false,
       "lat": -3.4619966,
       "lng": 114.82597679,
-      "uptime_pct": 67,
+      "uptime_pct": 60,
       "resolution": "2560x1440",
-      "bandwidth_kbps": 2739,
+      "bandwidth_kbps": 2693,
       "logo": "https://raw.githubusercontent.com/akuncadangans1tu-beep/Kalsel-CCTV-Streams/main/thumbs/bjb-bundaran_mesjid_al_munawwarah.jpg"
     },
     {
@@ -150,9 +176,9 @@
       "ok": true,
       "lat": -3.443161,
       "lng": 114.847052,
-      "uptime_pct": 89,
+      "uptime_pct": 90,
       "resolution": "1920x1080",
-      "bandwidth_kbps": 3658,
+      "bandwidth_kbps": 3634,
       "logo": "https://raw.githubusercontent.com/akuncadangans1tu-beep/Kalsel-CCTV-Streams/main/thumbs/bjb-c2_simpang4_arah_banjarmasin.jpg"
     },
     {
@@ -160,12 +186,12 @@
       "name": "C3 PTZ Simpang 4",
       "group": "Banjarbaru",
       "url": "https://stream-dev.banjarbarukota.go.id/c3_ptz_simpang4_banjarbaru/index.m3u8",
-      "ok": true,
+      "ok": false,
       "lat": -3.44309407,
       "lng": 114.84729235,
-      "uptime_pct": 89,
+      "uptime_pct": 80,
       "resolution": "1920x1080",
-      "bandwidth_kbps": 576,
+      "bandwidth_kbps": 295,
       "logo": "https://raw.githubusercontent.com/akuncadangans1tu-beep/Kalsel-CCTV-Streams/main/thumbs/bjb-c3_ptz_simpang4_banjarbaru.jpg"
     },
     {
@@ -173,13 +199,26 @@
       "name": "CCTV Pertigaan Trikora Arah RO Ulin",
       "group": "Banjarbaru",
       "url": "https://stream-dev.banjarbarukota.go.id/pertigaan_trikora_arah_ro_ulin/index.m3u8",
-      "ok": false,
+      "ok": true,
       "lat": -3.46185738,
       "lng": 114.81782556,
-      "uptime_pct": 56,
+      "uptime_pct": 60,
       "resolution": "2560x1440",
-      "bandwidth_kbps": 2707,
+      "bandwidth_kbps": 2689,
       "logo": "https://raw.githubusercontent.com/akuncadangans1tu-beep/Kalsel-CCTV-Streams/main/thumbs/bjb-pertigaan_trikora_arah_ro_ulin.jpg"
+    },
+    {
+      "key": "bjb-d1_arah_banjarbaru",
+      "name": "D1 Simpang 4 BJB",
+      "group": "Banjarbaru",
+      "url": "https://stream-dev.banjarbarukota.go.id/d1_arah_banjarbaru/index.m3u8",
+      "ok": false,
+      "lat": -3.44271439,
+      "lng": 114.84766781,
+      "uptime_pct": 50,
+      "resolution": "3072x1728",
+      "bandwidth_kbps": 4214,
+      "logo": "https://raw.githubusercontent.com/akuncadangans1tu-beep/Kalsel-CCTV-Streams/main/thumbs/bjb-d1_arah_banjarbaru.jpg"
     },
     {
       "key": "bjb-d2_arah_martapura",
@@ -191,7 +230,7 @@
       "lng": 114.847785,
       "uptime_pct": 100,
       "resolution": "1920x1080",
-      "bandwidth_kbps": 1416,
+      "bandwidth_kbps": 1030,
       "logo": "https://raw.githubusercontent.com/akuncadangans1tu-beep/Kalsel-CCTV-Streams/main/thumbs/bjb-d2_arah_martapura.jpg"
     },
     {
@@ -202,9 +241,9 @@
       "ok": true,
       "lat": -3.45209584,
       "lng": 114.8466593,
-      "uptime_pct": 78,
+      "uptime_pct": 80,
       "resolution": "2560x1440",
-      "bandwidth_kbps": 3302,
+      "bandwidth_kbps": 3342,
       "logo": "https://raw.githubusercontent.com/akuncadangans1tu-beep/Kalsel-CCTV-Streams/main/thumbs/bjb-depan_gg_bhayangkara.jpg"
     },
     {
@@ -217,7 +256,7 @@
       "lng": 114.73837316,
       "uptime_pct": 100,
       "resolution": "1920x1080",
-      "bandwidth_kbps": 3365,
+      "bandwidth_kbps": 2940,
       "logo": "https://raw.githubusercontent.com/akuncadangans1tu-beep/Kalsel-CCTV-Streams/main/thumbs/bjb-depan_pasar_ulin.jpg"
     },
     {
@@ -228,9 +267,9 @@
       "ok": true,
       "lat": -3.44277864,
       "lng": 114.82263744,
-      "uptime_pct": 78,
+      "uptime_pct": 80,
       "resolution": "2560x1440",
-      "bandwidth_kbps": 2795,
+      "bandwidth_kbps": 2758,
       "logo": "https://raw.githubusercontent.com/akuncadangans1tu-beep/Kalsel-CCTV-Streams/main/thumbs/bjb-depan_stimik_arah_banjarmasin.jpg"
     },
     {
@@ -243,7 +282,7 @@
       "lng": 114.83017981,
       "uptime_pct": 100,
       "resolution": "1920x1080",
-      "bandwidth_kbps": 909,
+      "bandwidth_kbps": 949,
       "logo": "https://raw.githubusercontent.com/akuncadangans1tu-beep/Kalsel-CCTV-Streams/main/thumbs/bjb-Halte_minggu_raya.jpg"
     },
     {
@@ -256,7 +295,7 @@
       "lng": 114.82790262,
       "uptime_pct": 100,
       "resolution": "1920x1080",
-      "bandwidth_kbps": 2742,
+      "bandwidth_kbps": 2724,
       "logo": "https://raw.githubusercontent.com/akuncadangans1tu-beep/Kalsel-CCTV-Streams/main/thumbs/bjb-jembatan_al_mansyur.jpg"
     },
     {
@@ -267,9 +306,9 @@
       "ok": true,
       "lat": -3.48750035,
       "lng": 114.8528713,
-      "uptime_pct": 50,
+      "uptime_pct": 57,
       "resolution": "640x480",
-      "bandwidth_kbps": 98,
+      "bandwidth_kbps": 86,
       "logo": "https://raw.githubusercontent.com/akuncadangans1tu-beep/Kalsel-CCTV-Streams/main/thumbs/bjb-jembatan_cempaka_1.jpg"
     },
     {
@@ -277,12 +316,12 @@
       "name": "Jembatan Cempaka 2",
       "group": "Banjarbaru",
       "url": "https://stream-dev.banjarbarukota.go.id/jembatan_cempaka_2/index.m3u8",
-      "ok": false,
+      "ok": true,
       "lat": -3.49491628,
       "lng": 114.85113859,
-      "uptime_pct": 50,
+      "uptime_pct": 56,
       "resolution": "2560x1440",
-      "bandwidth_kbps": 5442,
+      "bandwidth_kbps": 5395,
       "logo": "https://raw.githubusercontent.com/akuncadangans1tu-beep/Kalsel-CCTV-Streams/main/thumbs/bjb-jembatan_cempaka_2.jpg"
     },
     {
@@ -290,12 +329,12 @@
       "name": "Jembatan Kembar Arah Banjarbaru",
       "group": "Banjarbaru",
       "url": "https://stream-dev.banjarbarukota.go.id/jembatan_kembar_arah_banjarbaru/index.m3u8",
-      "ok": true,
+      "ok": false,
       "lat": -3.44338908,
       "lng": 114.8184076,
-      "uptime_pct": 75,
+      "uptime_pct": 67,
       "resolution": "2688x1520",
-      "bandwidth_kbps": 3081,
+      "bandwidth_kbps": 3032,
       "logo": "https://raw.githubusercontent.com/akuncadangans1tu-beep/Kalsel-CCTV-Streams/main/thumbs/bjb-jembatan_kembar_arah_banjarbaru.jpg"
     },
     {
@@ -306,9 +345,9 @@
       "ok": true,
       "lat": -3.44346405,
       "lng": 114.81823057,
-      "uptime_pct": 83,
+      "uptime_pct": 86,
       "resolution": "2560x1440",
-      "bandwidth_kbps": 1087,
+      "bandwidth_kbps": 693,
       "logo": "https://raw.githubusercontent.com/akuncadangans1tu-beep/Kalsel-CCTV-Streams/main/thumbs/bjb-jembatan_kembar_arah_banjarmasin.jpg"
     },
     {
@@ -319,9 +358,9 @@
       "ok": false,
       "lat": -3.44727661,
       "lng": 114.83043462,
-      "uptime_pct": 56,
+      "uptime_pct": 50,
       "resolution": "1920x1080",
-      "bandwidth_kbps": 468,
+      "bandwidth_kbps": 448,
       "logo": "https://raw.githubusercontent.com/akuncadangans1tu-beep/Kalsel-CCTV-Streams/main/thumbs/bjb-jembatan_kemuning.jpg"
     },
     {
@@ -329,12 +368,12 @@
       "name": "JPO Dalam Utara",
       "group": "Banjarbaru",
       "url": "https://stream-dev.banjarbarukota.go.id/jpo_dalam_utara/index.m3u8",
-      "ok": true,
+      "ok": false,
       "lat": -3.44277329,
       "lng": 114.82663661,
-      "uptime_pct": 56,
+      "uptime_pct": 50,
       "resolution": "2688x1520",
-      "bandwidth_kbps": 2951,
+      "bandwidth_kbps": 3282,
       "logo": "https://raw.githubusercontent.com/akuncadangans1tu-beep/Kalsel-CCTV-Streams/main/thumbs/bjb-jpo_dalam_utara.jpg"
     },
     {
@@ -345,9 +384,9 @@
       "ok": true,
       "lat": -3.44268761,
       "lng": 114.82671708,
-      "uptime_pct": 50,
+      "uptime_pct": 57,
       "resolution": "2688x1520",
-      "bandwidth_kbps": 4182,
+      "bandwidth_kbps": 3251,
       "logo": "https://raw.githubusercontent.com/akuncadangans1tu-beep/Kalsel-CCTV-Streams/main/thumbs/bjb-jpo_tangga_selatan.jpg"
     },
     {
@@ -355,12 +394,12 @@
       "name": "JPO Tangga Utara",
       "group": "Banjarbaru",
       "url": "https://stream-dev.banjarbarukota.go.id/jpo_tangga_utara/index.m3u8",
-      "ok": true,
+      "ok": false,
       "lat": -3.44303567,
       "lng": 114.82655615,
-      "uptime_pct": 100,
+      "uptime_pct": 67,
       "resolution": "2688x1520",
-      "bandwidth_kbps": 2733,
+      "bandwidth_kbps": 2887,
       "logo": "https://raw.githubusercontent.com/akuncadangans1tu-beep/Kalsel-CCTV-Streams/main/thumbs/bjb-jpo_tangga_utara.jpg"
     },
     {
@@ -371,9 +410,9 @@
       "ok": true,
       "lat": -3.44443861,
       "lng": 114.81658638,
-      "uptime_pct": 89,
+      "uptime_pct": 90,
       "resolution": "1920x1080",
-      "bandwidth_kbps": 259,
+      "bandwidth_kbps": 134,
       "logo": "https://raw.githubusercontent.com/akuncadangans1tu-beep/Kalsel-CCTV-Streams/main/thumbs/bjb-lampu_merah_ro_ulin_arah_bjb.jpg"
     },
     {
@@ -381,12 +420,12 @@
       "name": "Lapangan Murdjani PTZ",
       "group": "Banjarbaru",
       "url": "https://stream-dev.banjarbarukota.go.id/ptz_murjani/index.m3u8",
-      "ok": true,
+      "ok": false,
       "lat": -3.43946405,
       "lng": 114.83122051,
-      "uptime_pct": 75,
+      "uptime_pct": 67,
       "resolution": "1920x1080",
-      "bandwidth_kbps": 2696,
+      "bandwidth_kbps": 2481,
       "logo": "https://raw.githubusercontent.com/akuncadangans1tu-beep/Kalsel-CCTV-Streams/main/thumbs/bjb-ptz_murjani.jpg"
     },
     {
@@ -394,12 +433,12 @@
       "name": "Pertigaan Sungai Ulin Arah Banjarbaru",
       "group": "Banjarbaru",
       "url": "https://stream-dev.banjarbarukota.go.id/simpang_3_sungai_ulin_arah_banjarbaru/index.m3u8",
-      "ok": true,
+      "ok": false,
       "lat": -3.44943991,
       "lng": 114.86766636,
-      "uptime_pct": 100,
+      "uptime_pct": 67,
       "resolution": "2560x1440",
-      "bandwidth_kbps": 1844,
+      "bandwidth_kbps": 1793,
       "logo": "https://raw.githubusercontent.com/akuncadangans1tu-beep/Kalsel-CCTV-Streams/main/thumbs/bjb-simpang_3_sungai_ulin_arah_banjarbaru.jpg"
     },
     {
@@ -412,7 +451,7 @@
       "lng": 114.86795073,
       "uptime_pct": 100,
       "resolution": "1920x1080",
-      "bandwidth_kbps": 1883,
+      "bandwidth_kbps": 1792,
       "logo": "https://raw.githubusercontent.com/akuncadangans1tu-beep/Kalsel-CCTV-Streams/main/thumbs/bjb-simpang_3_sungai_ulin_arah_mandiangin.jpg"
     },
     {
@@ -423,9 +462,9 @@
       "ok": true,
       "lat": -3.46198589,
       "lng": 114.81797576,
-      "uptime_pct": 88,
+      "uptime_pct": 89,
       "resolution": "2560x1440",
-      "bandwidth_kbps": 2790,
+      "bandwidth_kbps": 2742,
       "logo": "https://raw.githubusercontent.com/akuncadangans1tu-beep/Kalsel-CCTV-Streams/main/thumbs/bjb-pertigaan_trikora_arah_mesjid_agung.jpg"
     },
     {
@@ -433,12 +472,12 @@
       "name": "Polsek BJB Arah Banjarmasin",
       "group": "Banjarbaru",
       "url": "https://stream-dev.banjarbarukota.go.id/depan_polsek_arah_banjarmasin/index.m3u8",
-      "ok": false,
+      "ok": true,
       "lat": -3.44288574,
       "lng": 114.82901305,
-      "uptime_pct": 78,
+      "uptime_pct": 80,
       "resolution": "2560x1440",
-      "bandwidth_kbps": 2821,
+      "bandwidth_kbps": 2875,
       "logo": "https://raw.githubusercontent.com/akuncadangans1tu-beep/Kalsel-CCTV-Streams/main/thumbs/bjb-depan_polsek_arah_banjarmasin.jpg"
     },
     {
@@ -446,12 +485,12 @@
       "name": "Polsek BJB Arah Simpang Empat",
       "group": "Banjarbaru",
       "url": "https://stream-dev.banjarbarukota.go.id/depan_polsek_arah_simpang4/index.m3u8",
-      "ok": false,
+      "ok": true,
       "lat": -3.44289645,
       "lng": 114.82921153,
-      "uptime_pct": 50,
+      "uptime_pct": 67,
       "resolution": "2560x1440",
-      "bandwidth_kbps": 2771,
+      "bandwidth_kbps": 2794,
       "logo": "https://raw.githubusercontent.com/akuncadangans1tu-beep/Kalsel-CCTV-Streams/main/thumbs/bjb-depan_polsek_arah_simpang4.jpg"
     },
     {
@@ -462,9 +501,9 @@
       "ok": true,
       "lat": -3.44841716,
       "lng": 114.80375469,
-      "uptime_pct": 89,
+      "uptime_pct": 90,
       "resolution": "1920x1080",
-      "bandwidth_kbps": 450,
+      "bandwidth_kbps": 388,
       "logo": "https://raw.githubusercontent.com/akuncadangans1tu-beep/Kalsel-CCTV-Streams/main/thumbs/bjb-ptz_brimob.jpg"
     },
     {
@@ -475,9 +514,9 @@
       "ok": true,
       "lat": -3.44445467,
       "lng": 114.81645763,
-      "uptime_pct": 62,
+      "uptime_pct": 67,
       "resolution": "1920x1080",
-      "bandwidth_kbps": 3734,
+      "bandwidth_kbps": 3685,
       "logo": "https://raw.githubusercontent.com/akuncadangans1tu-beep/Kalsel-CCTV-Streams/main/thumbs/bjb-ptz_ro_ulin.jpg"
     },
     {
@@ -485,12 +524,12 @@
       "name": "PTZ Taman Mawar Arah SD",
       "group": "Banjarbaru",
       "url": "https://stream-dev.banjarbarukota.go.id/taman_mawar_ptz_arah_sd/index.m3u8",
-      "ok": false,
+      "ok": true,
       "lat": -3.44163808,
       "lng": 114.83423531,
-      "uptime_pct": 50,
+      "uptime_pct": 67,
       "resolution": "1920x1080",
-      "bandwidth_kbps": 1845,
+      "bandwidth_kbps": 1793,
       "logo": "https://raw.githubusercontent.com/akuncadangans1tu-beep/Kalsel-CCTV-Streams/main/thumbs/bjb-taman_mawar_ptz_arah_sd.jpg"
     },
     {
@@ -498,12 +537,12 @@
       "name": "QMALL Arah Batas Kota",
       "group": "Banjarbaru",
       "url": "https://stream-dev.banjarbarukota.go.id/qmall_arah_batas_kota/index.m3u8",
-      "ok": true,
+      "ok": false,
       "lat": -3.43769259,
       "lng": 114.84833287,
-      "uptime_pct": 89,
+      "uptime_pct": 80,
       "resolution": "3072x1728",
-      "bandwidth_kbps": 3174,
+      "bandwidth_kbps": 3630,
       "logo": "https://raw.githubusercontent.com/akuncadangans1tu-beep/Kalsel-CCTV-Streams/main/thumbs/bjb-qmall_arah_batas_kota.jpg"
     },
     {
@@ -511,12 +550,12 @@
       "name": "QMALL Arah Simpang Empat",
       "group": "Banjarbaru",
       "url": "https://stream-dev.banjarbarukota.go.id/qmall_arah_simpang_empat/index.m3u8",
-      "ok": true,
+      "ok": false,
       "lat": -3.43854908,
       "lng": 114.84824722,
-      "uptime_pct": 89,
+      "uptime_pct": 80,
       "resolution": "2560x1440",
-      "bandwidth_kbps": 2810,
+      "bandwidth_kbps": 2811,
       "logo": "https://raw.githubusercontent.com/akuncadangans1tu-beep/Kalsel-CCTV-Streams/main/thumbs/bjb-qmall_arah_simpang_empat.jpg"
     },
     {
@@ -524,12 +563,12 @@
       "name": "Rebatig PTZ",
       "group": "Banjarbaru",
       "url": "https://stream-dev.banjarbarukota.go.id/rebatig/index.m3u8",
-      "ok": false,
+      "ok": true,
       "lat": -3.44208817,
       "lng": 114.83248863,
-      "uptime_pct": 67,
+      "uptime_pct": 70,
       "resolution": "1920x1080",
-      "bandwidth_kbps": 1036,
+      "bandwidth_kbps": 1006,
       "logo": "https://raw.githubusercontent.com/akuncadangans1tu-beep/Kalsel-CCTV-Streams/main/thumbs/bjb-rebatig.jpg"
     },
     {
@@ -540,9 +579,9 @@
       "ok": true,
       "lat": -3.44278935,
       "lng": 114.82292712,
-      "uptime_pct": 86,
+      "uptime_pct": 88,
       "resolution": "2560x1440",
-      "bandwidth_kbps": 2771,
+      "bandwidth_kbps": 2745,
       "logo": "https://raw.githubusercontent.com/akuncadangans1tu-beep/Kalsel-CCTV-Streams/main/thumbs/bjb-depan_stimik_arah_banjarbaru.jpg"
     },
     {
@@ -550,12 +589,12 @@
       "name": "Sultan Agung Arah Banjarbaru",
       "group": "Banjarbaru",
       "url": "https://stream-dev.banjarbarukota.go.id/sultan_agung_arah_banjarbaru/index.m3u8",
-      "ok": true,
+      "ok": false,
       "lat": -3.43324716,
       "lng": 114.68977958,
-      "uptime_pct": 67,
+      "uptime_pct": 60,
       "resolution": "2560x1440",
-      "bandwidth_kbps": 901,
+      "bandwidth_kbps": 1007,
       "logo": "https://raw.githubusercontent.com/akuncadangans1tu-beep/Kalsel-CCTV-Streams/main/thumbs/bjb-sultan_agung_arah_banjarbaru.jpg"
     },
     {
@@ -566,9 +605,9 @@
       "ok": true,
       "lat": -3.44243594,
       "lng": 114.83082622,
-      "uptime_pct": 78,
+      "uptime_pct": 80,
       "resolution": "2560x1440",
-      "bandwidth_kbps": 2692,
+      "bandwidth_kbps": 2751,
       "logo": "https://raw.githubusercontent.com/akuncadangans1tu-beep/Kalsel-CCTV-Streams/main/thumbs/bjb-taman_minggu_raya.jpg"
     },
     {
@@ -581,7 +620,7 @@
       "lng": 114.77188144,
       "uptime_pct": 100,
       "resolution": "2560x1440",
-      "bandwidth_kbps": 2696,
+      "bandwidth_kbps": 2694,
       "logo": "https://raw.githubusercontent.com/akuncadangans1tu-beep/Kalsel-CCTV-Streams/main/thumbs/bjb-breeze.jpg"
     },
     {
@@ -589,12 +628,12 @@
       "name": "Trikora Cempaka",
       "group": "Banjarbaru",
       "url": "https://stream-dev.banjarbarukota.go.id/s3_trikora_cempaka/index.m3u8",
-      "ok": false,
+      "ok": true,
       "lat": -3.46103276,
       "lng": 114.84912425,
-      "uptime_pct": 67,
+      "uptime_pct": 70,
       "resolution": "2560x1440",
-      "bandwidth_kbps": 3252,
+      "bandwidth_kbps": 3629,
       "logo": "https://raw.githubusercontent.com/akuncadangans1tu-beep/Kalsel-CCTV-Streams/main/thumbs/bjb-s3_trikora_cempaka.jpg"
     },
     {
@@ -605,9 +644,9 @@
       "ok": true,
       "lat": -3.46092567,
       "lng": 114.84904915,
-      "uptime_pct": 78,
+      "uptime_pct": 80,
       "resolution": "2560x1440",
-      "bandwidth_kbps": 3245,
+      "bandwidth_kbps": 3315,
       "logo": "https://raw.githubusercontent.com/akuncadangans1tu-beep/Kalsel-CCTV-Streams/main/thumbs/bjb-s3_trikora_arah_bjb.jpg"
     },
     {
@@ -631,9 +670,9 @@
       "ok": true,
       "lat": -3.3507638,
       "lng": 114.5450288,
-      "uptime_pct": 57,
+      "uptime_pct": 62,
       "resolution": "1280x720",
-      "bandwidth_kbps": 311,
+      "bandwidth_kbps": 298,
       "logo": "https://raw.githubusercontent.com/akuncadangans1tu-beep/Kalsel-CCTV-Streams/main/thumbs/bjm-0e3874d0-fd4d-43dc-afa6-b6d829fcefd5.jpg"
     },
     {
@@ -646,7 +685,7 @@
       "lng": 114.5720078,
       "uptime_pct": 100,
       "resolution": "1920x1080",
-      "bandwidth_kbps": 363,
+      "bandwidth_kbps": 161,
       "logo": "https://raw.githubusercontent.com/akuncadangans1tu-beep/Kalsel-CCTV-Streams/main/thumbs/bjm-8de6d3eb-02d9-4f5d-9d4c-042a0733c7e0.jpg"
     },
     {
@@ -659,7 +698,7 @@
       "lng": 114.5720078,
       "uptime_pct": 100,
       "resolution": "1280x720",
-      "bandwidth_kbps": 368,
+      "bandwidth_kbps": 325,
       "logo": "https://raw.githubusercontent.com/akuncadangans1tu-beep/Kalsel-CCTV-Streams/main/thumbs/bjm-51551320-1b4e-4b95-b35f-618e5ab0d660.jpg"
     },
     {
@@ -672,7 +711,7 @@
       "lng": 114.5446372,
       "uptime_pct": 100,
       "resolution": "1280x720",
-      "bandwidth_kbps": 394,
+      "bandwidth_kbps": 375,
       "logo": "https://raw.githubusercontent.com/akuncadangans1tu-beep/Kalsel-CCTV-Streams/main/thumbs/bjm-a0eb1cc5-8e23-4aca-9121-d5a4a862b751.jpg"
     },
     {
@@ -685,7 +724,7 @@
       "lng": 114.5500338,
       "uptime_pct": 100,
       "resolution": "1920x1080",
-      "bandwidth_kbps": 3874,
+      "bandwidth_kbps": 3902,
       "logo": "https://raw.githubusercontent.com/akuncadangans1tu-beep/Kalsel-CCTV-Streams/main/thumbs/bjm-38e04f7b-bf83-411c-b5f4-e74c2f114640.jpg"
     },
     {
@@ -693,12 +732,12 @@
       "name": "Pulau Insan",
       "group": "Banjarmasin",
       "url": "https://rtsp-pemko-bjm.aldilinux.my.id/memfs/e1e2b49e-b279-4990-ba1c-9d22fb65211c.m3u8",
-      "ok": true,
+      "ok": false,
       "lat": -3.3163343,
       "lng": 114.5787388,
-      "uptime_pct": 100,
-      "resolution": "1920x1080",
-      "bandwidth_kbps": 3933,
+      "uptime_pct": 88,
+      "resolution": null,
+      "bandwidth_kbps": null,
       "logo": "https://raw.githubusercontent.com/akuncadangans1tu-beep/Kalsel-CCTV-Streams/main/thumbs/bjm-11f25435-4ece-4275-b648-43adad6a1191.jpg"
     },
     {
@@ -709,9 +748,9 @@
       "ok": true,
       "lat": -3.3186531,
       "lng": 114.5942755,
-      "uptime_pct": 71,
+      "uptime_pct": 75,
       "resolution": "1920x1080",
-      "bandwidth_kbps": 1090,
+      "bandwidth_kbps": 1066,
       "logo": "https://raw.githubusercontent.com/akuncadangans1tu-beep/Kalsel-CCTV-Streams/main/thumbs/bjm-ea351275-8272-4e96-af8b-1dfbf33101c1.jpg"
     },
     {
@@ -722,9 +761,9 @@
       "ok": true,
       "lat": -3.3186531,
       "lng": 114.5942755,
-      "uptime_pct": 71,
+      "uptime_pct": 75,
       "resolution": "1920x1080",
-      "bandwidth_kbps": 2203,
+      "bandwidth_kbps": 2755,
       "logo": "https://raw.githubusercontent.com/akuncadangans1tu-beep/Kalsel-CCTV-Streams/main/thumbs/bjm-cccee148-8c53-417d-b440-323850889df1.jpg"
     },
     {
@@ -735,9 +774,9 @@
       "ok": true,
       "lat": -3.3186531,
       "lng": 114.5942755,
-      "uptime_pct": 71,
+      "uptime_pct": 75,
       "resolution": "1920x1080",
-      "bandwidth_kbps": 1029,
+      "bandwidth_kbps": 1055,
       "logo": "https://raw.githubusercontent.com/akuncadangans1tu-beep/Kalsel-CCTV-Streams/main/thumbs/bjm-051d8a81-ee89-4863-af0f-da8c58b39368.jpg"
     },
     {
@@ -748,9 +787,9 @@
       "ok": true,
       "lat": -3.3186531,
       "lng": 114.5942755,
-      "uptime_pct": 71,
+      "uptime_pct": 75,
       "resolution": "1920x1080",
-      "bandwidth_kbps": 1028,
+      "bandwidth_kbps": 1029,
       "logo": "https://raw.githubusercontent.com/akuncadangans1tu-beep/Kalsel-CCTV-Streams/main/thumbs/bjm-a512a3d0-d394-4280-8020-2bcb4f90aed1.jpg"
     },
     {
@@ -761,7 +800,7 @@
       "ok": false,
       "lat": -3.3278374,
       "lng": 114.588623,
-      "uptime_pct": 40,
+      "uptime_pct": 33,
       "resolution": null,
       "bandwidth_kbps": null,
       "logo": "https://raw.githubusercontent.com/akuncadangans1tu-beep/Kalsel-CCTV-Streams/main/thumbs/bjm-c625b143-3fed-4262-93ad-18fa4e64c29e.jpg"
@@ -774,7 +813,7 @@
       "ok": false,
       "lat": -3.3278374,
       "lng": 114.588623,
-      "uptime_pct": 50,
+      "uptime_pct": 43,
       "resolution": null,
       "bandwidth_kbps": null,
       "logo": "https://raw.githubusercontent.com/akuncadangans1tu-beep/Kalsel-CCTV-Streams/main/thumbs/bjm-1d8a867e-afcc-4c70-8b05-83f688cbc2b2.jpg"
@@ -823,12 +862,12 @@
       "name": "Taman Kelayan Basket",
       "group": "Banjarmasin",
       "url": "https://rtsp-pemko-bjm.aldilinux.my.id/memfs/9362ff9e-0406-4dae-b07d-80c198776604.m3u8",
-      "ok": true,
+      "ok": false,
       "lat": -3.3283096,
       "lng": 114.594816,
-      "uptime_pct": 100,
-      "resolution": "2560x1440",
-      "bandwidth_kbps": 5833,
+      "uptime_pct": 88,
+      "resolution": null,
+      "bandwidth_kbps": null,
       "logo": "https://raw.githubusercontent.com/akuncadangans1tu-beep/Kalsel-CCTV-Streams/main/thumbs/bjm-e046291d-3c96-468d-87cd-c9d381ab044e.jpg"
     },
     {
@@ -836,12 +875,12 @@
       "name": "Taman Kelayan Sungai",
       "group": "Banjarmasin",
       "url": "https://rtsp-pemko-bjm.aldilinux.my.id/memfs/8e75f369-2431-46ea-a114-eb8f110ab593.m3u8",
-      "ok": true,
+      "ok": false,
       "lat": -3.3283096,
       "lng": 114.594816,
-      "uptime_pct": 100,
-      "resolution": "1920x1080",
-      "bandwidth_kbps": 4457,
+      "uptime_pct": 88,
+      "resolution": null,
+      "bandwidth_kbps": null,
       "logo": "https://raw.githubusercontent.com/akuncadangans1tu-beep/Kalsel-CCTV-Streams/main/thumbs/bjm-3e9f8de0-d15b-4963-a9ea-14d0dae8a8fb.jpg"
     },
     {
@@ -854,7 +893,7 @@
       "lng": 114.6046106,
       "uptime_pct": 100,
       "resolution": "1280x720",
-      "bandwidth_kbps": 834,
+      "bandwidth_kbps": 505,
       "logo": "https://raw.githubusercontent.com/akuncadangans1tu-beep/Kalsel-CCTV-Streams/main/thumbs/bjm-d9d68744-6e58-44c7-89dc-5516d0f219fb.jpg"
     },
     {
@@ -867,7 +906,7 @@
       "lng": 114.6046106,
       "uptime_pct": 100,
       "resolution": "1920x1080",
-      "bandwidth_kbps": 564,
+      "bandwidth_kbps": 226,
       "logo": "https://raw.githubusercontent.com/akuncadangans1tu-beep/Kalsel-CCTV-Streams/main/thumbs/bjm-4e3803b3-403b-4e91-9df3-6f0e1b8d32a1.jpg"
     },
     {
@@ -880,47 +919,21 @@
       "lng": 114.6046106,
       "uptime_pct": 100,
       "resolution": "1280x720",
-      "bandwidth_kbps": 932,
+      "bandwidth_kbps": 772,
       "logo": "https://raw.githubusercontent.com/akuncadangans1tu-beep/Kalsel-CCTV-Streams/main/thumbs/bjm-db1e1e52-55ce-4cd9-91c7-ddbf593ae657.jpg"
     },
     {
-      "key": "bjb-arah_gerbang_ulm",
-      "name": "Arah Gerbang ULM",
+      "key": "bjb-pertigaan_ambulung",
+      "name": "Pertigaan Ambulung",
       "group": "Banjarbaru",
-      "url": "https://stream-dev.banjarbarukota.go.id/arah_gerbang_ulm/index.m3u8",
+      "url": "https://stream-dev.banjarbarukota.go.id/pertigaan_ambulung/index.m3u8",
       "ok": true,
-      "lat": -3.443115,
-      "lng": 114.844973,
+      "lat": -3.45637958,
+      "lng": 114.81812865,
       "uptime_pct": 100,
-      "resolution": "1280x720",
-      "bandwidth_kbps": 901,
-      "logo": "https://raw.githubusercontent.com/akuncadangans1tu-beep/Kalsel-CCTV-Streams/main/thumbs/bjb-arah_gerbang_ulm.jpg"
-    },
-    {
-      "key": "bjb-brimob_arah_simpang_3",
-      "name": "Brimob Arah Simpang 3",
-      "group": "Banjarbaru",
-      "url": "https://stream-dev.banjarbarukota.go.id/brimob_arah_simpang_3/index.m3u8",
-      "ok": true,
-      "lat": -3.44824046,
-      "lng": 114.80380297,
-      "uptime_pct": 100,
-      "resolution": "2688x1520",
-      "bandwidth_kbps": 3302,
-      "logo": "https://raw.githubusercontent.com/akuncadangans1tu-beep/Kalsel-CCTV-Streams/main/thumbs/bjb-brimob_arah_simpang_3.jpg"
-    },
-    {
-      "key": "bjb-d1_arah_banjarbaru",
-      "name": "D1 Simpang 4 BJB",
-      "group": "Banjarbaru",
-      "url": "https://stream-dev.banjarbarukota.go.id/d1_arah_banjarbaru/index.m3u8",
-      "ok": true,
-      "lat": -3.44271439,
-      "lng": 114.84766781,
-      "uptime_pct": 100,
-      "resolution": "3072x1728",
-      "bandwidth_kbps": 4336,
-      "logo": "https://raw.githubusercontent.com/akuncadangans1tu-beep/Kalsel-CCTV-Streams/main/thumbs/bjb-d1_arah_banjarbaru.jpg"
+      "resolution": "2560x1440",
+      "bandwidth_kbps": 2686,
+      "logo": "https://raw.githubusercontent.com/akuncadangans1tu-beep/Kalsel-CCTV-Streams/main/thumbs/bjb-pertigaan_ambulung.jpg"
     }
   ]
 }
