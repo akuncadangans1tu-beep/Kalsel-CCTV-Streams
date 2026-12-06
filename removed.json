@@ -1,8 +1,8 @@
 [
   {
-    "key": "bjb-jembatan_kemuning",
-    "name": "Jembatan Kemuning",
-    "reason": "gagal 3x beruntun (segmen HTTP 404)"
+    "key": "bjm-11f25435-4ece-4275-b648-43adad6a1191",
+    "name": "Pulau Insan",
+    "reason": "gagal 3x beruntun (HTTP 404)"
   },
   {
     "key": "bjb-arah_polresta",
@@ -22,11 +22,6 @@
   {
     "key": "bjb-bundaran_amaco",
     "name": "Bundaran Amaco",
-    "reason": "baru tapi mati, dilewati"
-  },
-  {
-    "key": "bjb-kamaratih_arah_mall",
-    "name": "Bundaran Kamaratih Gerai Pelayanan Arah Jalan Angkasa",
     "reason": "baru tapi mati, dilewati"
   },
   {
@@ -55,6 +50,11 @@
     "reason": "baru tapi mati, dilewati"
   },
   {
+    "key": "bjb-jembatan_kemuning",
+    "name": "Jembatan Kemuning",
+    "reason": "baru tapi mati, dilewati"
+  },
+  {
     "key": "bjb-jembatan_tonhar",
     "name": "Jembatan Tonhar Landasan Ulin",
     "reason": "baru tapi mati, dilewati"
@@ -77,11 +77,6 @@
   {
     "key": "bjb-simpang_4_barjad",
     "name": "Perempatan Taruna Praja (barjad)",
-    "reason": "baru tapi mati, dilewati"
-  },
-  {
-    "key": "bjb-sultan_agung_arah_banjarmasin",
-    "name": "Sultan Agung Arah Banjarmasin",
     "reason": "baru tapi mati, dilewati"
   },
   {
