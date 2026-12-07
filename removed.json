@@ -1,98 +1,18 @@
 [
   {
-    "key": "bjm-11f25435-4ece-4275-b648-43adad6a1191",
-    "name": "Pulau Insan",
+    "key": "bjb-brimob_arah_simpang_3",
+    "name": "Brimob Arah Simpang 3",
+    "reason": "gagal 3x beruntun (segmen HTTP 404)"
+  },
+  {
+    "key": "bjb-s3_trikora_arah_bjb",
+    "name": "Trikora Cempaka Arah Banjarbaru",
+    "reason": "gagal 3x beruntun (segmen HTTP 404)"
+  },
+  {
+    "key": "bjm-0e3874d0-fd4d-43dc-afa6-b6d829fcefd5",
+    "name": "Halaman Jembatan Pulau Bromo",
     "reason": "gagal 3x beruntun (HTTP 404)"
-  },
-  {
-    "key": "bjb-arah_polresta",
-    "name": "Arah Polresta",
-    "reason": "baru tapi mati, dilewati"
-  },
-  {
-    "key": "bjb-b2_arah_cempaka",
-    "name": "B2 Cempaka Simpang 4",
-    "reason": "baru tapi mati, dilewati"
-  },
-  {
-    "key": "bjb-balai_kota_murjani",
-    "name": "Balai Kota Arah Murdjani",
-    "reason": "baru tapi mati, dilewati"
-  },
-  {
-    "key": "bjb-bundaran_amaco",
-    "name": "Bundaran Amaco",
-    "reason": "baru tapi mati, dilewati"
-  },
-  {
-    "key": "bjb-c1_simpang4_arah_cempaka",
-    "name": "C1 Polisi Simpang 4",
-    "reason": "baru tapi mati, dilewati"
-  },
-  {
-    "key": "bjb-pertigaan_kebun_karet",
-    "name": "CCTV Pertigaan Kebun Karet",
-    "reason": "baru tapi mati, dilewati"
-  },
-  {
-    "key": "bjb-ip_camera71",
-    "name": "Halte Ro.ulin",
-    "reason": "baru tapi mati, dilewati"
-  },
-  {
-    "key": "bjb-halte_STIMIK",
-    "name": "Halte_stimik",
-    "reason": "baru tapi mati, dilewati"
-  },
-  {
-    "key": "bjb-halte_unlam_1",
-    "name": "Halte_unlam_1",
-    "reason": "baru tapi mati, dilewati"
-  },
-  {
-    "key": "bjb-jembatan_kemuning",
-    "name": "Jembatan Kemuning",
-    "reason": "baru tapi mati, dilewati"
-  },
-  {
-    "key": "bjb-jembatan_tonhar",
-    "name": "Jembatan Tonhar Landasan Ulin",
-    "reason": "baru tapi mati, dilewati"
-  },
-  {
-    "key": "bjb-jpo_dalam_selatan",
-    "name": "JPO Dalam Selatan",
-    "reason": "baru tapi mati, dilewati"
-  },
-  {
-    "key": "bjb-marka_depan_mesjid_33",
-    "name": "KM33 Depan Mesjid",
-    "reason": "baru tapi mati, dilewati"
-  },
-  {
-    "key": "bjb-km33_barat_arah_ROulin",
-    "name": "KM33 Utara Arah Ro-ulin",
-    "reason": "baru tapi mati, dilewati"
-  },
-  {
-    "key": "bjb-simpang_4_barjad",
-    "name": "Perempatan Taruna Praja (barjad)",
-    "reason": "baru tapi mati, dilewati"
-  },
-  {
-    "key": "bjb-taman_mawar_arah_taman_tengah",
-    "name": "Taman Mawar",
-    "reason": "baru tapi mati, dilewati"
-  },
-  {
-    "key": "bjb-marka_brimob_arah_banjarmasin",
-    "name": "Brimob Arah Banjarmasin",
-    "reason": "baru tapi mati, dilewati"
-  },
-  {
-    "key": "bjb-trikora_a_yani_ujung",
-    "name": "Trikora A.yani Ujung",
-    "reason": "baru tapi mati, dilewati"
   },
   {
     "key": "bjm-6bf68c1e-6c73-4e0a-8408-8307cac977ef",
@@ -122,6 +42,11 @@
   {
     "key": "bjm-b154a149-adca-4260-9fb1-3fd188d0768e",
     "name": "Kelayan - Rusunawa Persimpangan",
+    "reason": "baru tapi mati, dilewati"
+  },
+  {
+    "key": "bjm-11f25435-4ece-4275-b648-43adad6a1191",
+    "name": "Pulau Insan",
     "reason": "baru tapi mati, dilewati"
   }
 ]
