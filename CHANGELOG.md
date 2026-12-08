@@ -1,4 +1,56 @@
 # Changelog
+## 2026-12-08
+- 🆕 **NEW**: Arah Polresta — kamera baru dari sumber
+- 🆕 **NEW**: B2 Cempaka Simpang 4 — kamera baru dari sumber
+- 🆕 **NEW**: Balai Kota Arah Murdjani — kamera baru dari sumber
+- 🆕 **NEW**: Brimob Arah Simpang 3 — kamera baru dari sumber
+- 🆕 **NEW**: Bundaran Amaco — kamera baru dari sumber
+- 🆕 **NEW**: C1 Polisi Simpang 4 — kamera baru dari sumber
+- 🆕 **NEW**: CCTV Pertigaan Kebun Karet — kamera baru dari sumber
+- 🆕 **NEW**: Halte Ro.ulin — kamera baru dari sumber
+- 🆕 **NEW**: Halte_stimik — kamera baru dari sumber
+- 🆕 **NEW**: Halte_unlam_1 — kamera baru dari sumber
+- 🆕 **NEW**: Jembatan Kemuning — kamera baru dari sumber
+- 🆕 **NEW**: Jembatan Tonhar Landasan Ulin — kamera baru dari sumber
+- 🆕 **NEW**: JPO Dalam Selatan — kamera baru dari sumber
+- 🆕 **NEW**: KM33 Depan Mesjid — kamera baru dari sumber
+- 🆕 **NEW**: KM33 Utara Arah Ro-ulin — kamera baru dari sumber
+- 🆕 **NEW**: Perempatan Taruna Praja (barjad) — kamera baru dari sumber
+- 🆕 **NEW**: Taman Mawar — kamera baru dari sumber
+- 🆕 **NEW**: Trikora Cempaka Arah Banjarbaru — kamera baru dari sumber
+- 🆕 **NEW**: Brimob Arah Banjarmasin — kamera baru dari sumber
+- 🆕 **NEW**: Trikora A.yani Ujung — kamera baru dari sumber
+- 🆕 **NEW**: Kamboja Taman View 1 — kamera baru dari sumber
+- 🆕 **NEW**: Kamboja Taman View 2 — kamera baru dari sumber
+- 🆕 **NEW**: Jembatan Patih Simpang 3 — kamera baru dari sumber
+- 🆕 **NEW**: Taman Kelayan Utama — kamera baru dari sumber
+- 🆕 **NEW**: Pintu Masuk Menara Pandang — kamera baru dari sumber
+- 🆕 **NEW**: Halaman Jembatan Pulau Bromo — kamera baru dari sumber
+- 🆕 **NEW**: Kelayan - Rusunawa Persimpangan — kamera baru dari sumber
+- 🆕 **NEW**: Pulau Insan — kamera baru dari sumber
+- ❌ **REMOVED**: Siring Dermaga — gagal 3x beruntun (HTTP 404)
+- ❌ **REMOVED**: Siring Pos Dermaga — gagal 3x beruntun (HTTP 404)
+- ❌ **REMOVED**: Arah Polresta — baru tapi mati, dilewati
+- ❌ **REMOVED**: B2 Cempaka Simpang 4 — baru tapi mati, dilewati
+- ❌ **REMOVED**: Balai Kota Arah Murdjani — baru tapi mati, dilewati
+- ❌ **REMOVED**: Brimob Arah Simpang 3 — baru tapi mati, dilewati
+- ❌ **REMOVED**: Bundaran Amaco — baru tapi mati, dilewati
+- ❌ **REMOVED**: C1 Polisi Simpang 4 — baru tapi mati, dilewati
+- ❌ **REMOVED**: CCTV Pertigaan Kebun Karet — baru tapi mati, dilewati
+- ❌ **REMOVED**: Halte Ro.ulin — baru tapi mati, dilewati
+- ❌ **REMOVED**: Jembatan Tonhar Landasan Ulin — baru tapi mati, dilewati
+- ❌ **REMOVED**: KM33 Depan Mesjid — baru tapi mati, dilewati
+- ❌ **REMOVED**: KM33 Utara Arah Ro-ulin — baru tapi mati, dilewati
+- ❌ **REMOVED**: Taman Mawar — baru tapi mati, dilewati
+- ❌ **REMOVED**: Trikora Cempaka Arah Banjarbaru — baru tapi mati, dilewati
+- ❌ **REMOVED**: Brimob Arah Banjarmasin — baru tapi mati, dilewati
+- ❌ **REMOVED**: Trikora A.yani Ujung — baru tapi mati, dilewati
+- ❌ **REMOVED**: Kamboja Taman View 1 — baru tapi mati, dilewati
+- ❌ **REMOVED**: Kamboja Taman View 2 — baru tapi mati, dilewati
+- ❌ **REMOVED**: Jembatan Patih Simpang 3 — baru tapi mati, dilewati
+- ❌ **REMOVED**: Taman Kelayan Utama — baru tapi mati, dilewati
+- ❌ **REMOVED**: Pintu Masuk Menara Pandang — baru tapi mati, dilewati
+- ❌ **REMOVED**: Kelayan - Rusunawa Persimpangan — baru tapi mati, dilewati
 ## 2026-12-07
 - 🆕 **NEW**: Kamboja Taman View 1 — kamera baru dari sumber
 - 🆕 **NEW**: Kamboja Taman View 2 — kamera baru dari sumber
