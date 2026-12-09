@@ -1,13 +1,13 @@
 [
   {
-    "key": "bjm-c625b143-3fed-4262-93ad-18fa4e64c29e",
-    "name": "Siring Dermaga",
-    "reason": "gagal 3x beruntun (HTTP 404)"
+    "key": "bjb-arah_gerbang_ulm",
+    "name": "Arah Gerbang ULM",
+    "reason": "gagal 3x beruntun (segmen HTTP 404)"
   },
   {
-    "key": "bjm-1d8a867e-afcc-4c70-8b05-83f688cbc2b2",
-    "name": "Siring Pos Dermaga",
-    "reason": "gagal 3x beruntun (HTTP 404)"
+    "key": "bjb-sultan_agung_arah_banjarmasin",
+    "name": "Sultan Agung Arah Banjarmasin",
+    "reason": "gagal 3x beruntun (HTTP 500)"
   },
   {
     "key": "bjb-arah_polresta",
@@ -25,23 +25,8 @@
     "reason": "baru tapi mati, dilewati"
   },
   {
-    "key": "bjb-brimob_arah_simpang_3",
-    "name": "Brimob Arah Simpang 3",
-    "reason": "baru tapi mati, dilewati"
-  },
-  {
-    "key": "bjb-bundaran_amaco",
-    "name": "Bundaran Amaco",
-    "reason": "baru tapi mati, dilewati"
-  },
-  {
     "key": "bjb-c1_simpang4_arah_cempaka",
     "name": "C1 Polisi Simpang 4",
-    "reason": "baru tapi mati, dilewati"
-  },
-  {
-    "key": "bjb-pertigaan_kebun_karet",
-    "name": "CCTV Pertigaan Kebun Karet",
     "reason": "baru tapi mati, dilewati"
   },
   {
@@ -67,11 +52,6 @@
   {
     "key": "bjb-taman_mawar_arah_taman_tengah",
     "name": "Taman Mawar",
-    "reason": "baru tapi mati, dilewati"
-  },
-  {
-    "key": "bjb-s3_trikora_arah_bjb",
-    "name": "Trikora Cempaka Arah Banjarbaru",
     "reason": "baru tapi mati, dilewati"
   },
   {
@@ -102,6 +82,16 @@
   {
     "key": "bjm-e7d6d96d-cf7c-402f-8c6c-d98a362b0e65",
     "name": "Taman Kelayan Utama",
+    "reason": "baru tapi mati, dilewati"
+  },
+  {
+    "key": "bjm-c625b143-3fed-4262-93ad-18fa4e64c29e",
+    "name": "Siring Dermaga",
+    "reason": "baru tapi mati, dilewati"
+  },
+  {
+    "key": "bjm-1d8a867e-afcc-4c70-8b05-83f688cbc2b2",
+    "name": "Siring Pos Dermaga",
     "reason": "baru tapi mati, dilewati"
   },
   {
