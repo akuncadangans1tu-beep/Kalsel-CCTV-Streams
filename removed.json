@@ -1,15 +1,5 @@
 [
   {
-    "key": "bjb-arah_gerbang_ulm",
-    "name": "Arah Gerbang ULM",
-    "reason": "gagal 3x beruntun (segmen HTTP 404)"
-  },
-  {
-    "key": "bjb-sultan_agung_arah_banjarmasin",
-    "name": "Sultan Agung Arah Banjarmasin",
-    "reason": "gagal 3x beruntun (HTTP 500)"
-  },
-  {
     "key": "bjb-arah_polresta",
     "name": "Arah Polresta",
     "reason": "baru tapi mati, dilewati"
@@ -60,11 +50,6 @@
     "reason": "baru tapi mati, dilewati"
   },
   {
-    "key": "bjb-trikora_a_yani_ujung",
-    "name": "Trikora A.yani Ujung",
-    "reason": "baru tapi mati, dilewati"
-  },
-  {
     "key": "bjm-6bf68c1e-6c73-4e0a-8408-8307cac977ef",
     "name": "Kamboja Taman View 1",
     "reason": "baru tapi mati, dilewati"
@@ -82,16 +67,6 @@
   {
     "key": "bjm-e7d6d96d-cf7c-402f-8c6c-d98a362b0e65",
     "name": "Taman Kelayan Utama",
-    "reason": "baru tapi mati, dilewati"
-  },
-  {
-    "key": "bjm-c625b143-3fed-4262-93ad-18fa4e64c29e",
-    "name": "Siring Dermaga",
-    "reason": "baru tapi mati, dilewati"
-  },
-  {
-    "key": "bjm-1d8a867e-afcc-4c70-8b05-83f688cbc2b2",
-    "name": "Siring Pos Dermaga",
     "reason": "baru tapi mati, dilewati"
   },
   {
