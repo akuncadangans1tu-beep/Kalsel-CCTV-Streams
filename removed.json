@@ -1,7 +1,17 @@
 [
   {
+    "key": "bjb-halte_unlam_1",
+    "name": "Halte_unlam_1",
+    "reason": "gagal 3x beruntun (HTTP 404)"
+  },
+  {
     "key": "bjb-arah_polresta",
     "name": "Arah Polresta",
+    "reason": "baru tapi mati, dilewati"
+  },
+  {
+    "key": "bjb-b1_simpang_4_bjb",
+    "name": "B1 Simpang 4 BJB",
     "reason": "baru tapi mati, dilewati"
   },
   {
@@ -15,6 +25,11 @@
     "reason": "baru tapi mati, dilewati"
   },
   {
+    "key": "bjb-kamaratih_arah_banjarbaru",
+    "name": "Bundaran Kamaratih Gerai Pelayanan Arah Banjarbaru",
+    "reason": "baru tapi mati, dilewati"
+  },
+  {
     "key": "bjb-c1_simpang4_arah_cempaka",
     "name": "C1 Polisi Simpang 4",
     "reason": "baru tapi mati, dilewati"
@@ -22,11 +37,6 @@
   {
     "key": "bjb-ip_camera71",
     "name": "Halte Ro.ulin",
-    "reason": "baru tapi mati, dilewati"
-  },
-  {
-    "key": "bjb-jembatan_tonhar",
-    "name": "Jembatan Tonhar Landasan Ulin",
     "reason": "baru tapi mati, dilewati"
   },
   {
