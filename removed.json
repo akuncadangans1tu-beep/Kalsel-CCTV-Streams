@@ -1,7 +1,12 @@
 [
   {
-    "key": "bjb-halte_unlam_1",
-    "name": "Halte_unlam_1",
+    "key": "bjb-brimob_arah_simpang_3",
+    "name": "Brimob Arah Simpang 3",
+    "reason": "gagal 3x beruntun (TimeoutError: The read operation timed out)"
+  },
+  {
+    "key": "bjm-01cda531-1c23-444d-a1e5-cfd1666951dc",
+    "name": "Bundaran Pintu Masuk Sabilal",
     "reason": "gagal 3x beruntun (HTTP 404)"
   },
   {
@@ -15,28 +20,58 @@
     "reason": "baru tapi mati, dilewati"
   },
   {
-    "key": "bjb-b2_arah_cempaka",
-    "name": "B2 Cempaka Simpang 4",
-    "reason": "baru tapi mati, dilewati"
-  },
-  {
-    "key": "bjb-balai_kota_murjani",
-    "name": "Balai Kota Arah Murdjani",
-    "reason": "baru tapi mati, dilewati"
-  },
-  {
-    "key": "bjb-kamaratih_arah_banjarbaru",
-    "name": "Bundaran Kamaratih Gerai Pelayanan Arah Banjarbaru",
-    "reason": "baru tapi mati, dilewati"
-  },
-  {
     "key": "bjb-c1_simpang4_arah_cempaka",
     "name": "C1 Polisi Simpang 4",
     "reason": "baru tapi mati, dilewati"
   },
   {
+    "key": "bjb-cctv_bundaran_bjb",
+    "name": "CCTV Bundaran BJB",
+    "reason": "baru tapi mati, dilewati"
+  },
+  {
+    "key": "bjb-depan_comet_raya",
+    "name": "Depan Jalan Comet Raya",
+    "reason": "baru tapi mati, dilewati"
+  },
+  {
+    "key": "bjb-depan_nadjmi_adhani",
+    "name": "Depan Jalan Nadjmi Adhani",
+    "reason": "baru tapi mati, dilewati"
+  },
+  {
+    "key": "bjb-depan_klinik_alifa_farma",
+    "name": "Depan Klinik Alifa Farma",
+    "reason": "baru tapi mati, dilewati"
+  },
+  {
+    "key": "bjb-depan_metrologi_liang_anggang",
+    "name": "Depan Metrologi Liang Anggang",
+    "reason": "baru tapi mati, dilewati"
+  },
+  {
+    "key": "bjb-depan_polres_arah_wijaya_kusuma",
+    "name": "Depan Polres Arah Jl. Wijaya Kusuma",
+    "reason": "baru tapi mati, dilewati"
+  },
+  {
+    "key": "bjb-depan_smpn_9",
+    "name": "Depan SMPN 9",
+    "reason": "baru tapi mati, dilewati"
+  },
+  {
     "key": "bjb-ip_camera71",
     "name": "Halte Ro.ulin",
+    "reason": "baru tapi mati, dilewati"
+  },
+  {
+    "key": "bjb-halte_unlam_1",
+    "name": "Halte_unlam_1",
+    "reason": "baru tapi mati, dilewati"
+  },
+  {
+    "key": "bjb-rahayu_arah_batas_kota",
+    "name": "Jalan Rahayu Arah Batas Kota",
     "reason": "baru tapi mati, dilewati"
   },
   {
@@ -47,6 +82,11 @@
   {
     "key": "bjb-km33_barat_arah_ROulin",
     "name": "KM33 Utara Arah Ro-ulin",
+    "reason": "baru tapi mati, dilewati"
+  },
+  {
+    "key": "bjb-simpang_4_batatulih_bypass",
+    "name": "Simpang 4 Batatulih Bypass",
     "reason": "baru tapi mati, dilewati"
   },
   {
