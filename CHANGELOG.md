@@ -1,4 +1,22 @@
 # Changelog
+## 2026-12-13
+- 🆕 **NEW**: Kamboja Taman View 1 — kamera baru dari sumber
+- 🆕 **NEW**: Kamboja Taman View 2 — kamera baru dari sumber
+- 🆕 **NEW**: Jembatan Patih Simpang 3 — kamera baru dari sumber
+- 🆕 **NEW**: Taman Kelayan Utama — kamera baru dari sumber
+- 🆕 **NEW**: Pintu Masuk Menara Pandang — kamera baru dari sumber
+- 🆕 **NEW**: Kelayan - Rusunawa Persimpangan — kamera baru dari sumber
+- 🆕 **NEW**: Bundaran Pintu Masuk Sabilal — kamera baru dari sumber
+- ❌ **REMOVED**: Bundaran Amaco — gagal 3x beruntun (segmen HTTP 404)
+- ❌ **REMOVED**: Sultan Agung Arah Banjarmasin — gagal 3x beruntun (HTTP 500)
+- ❌ **REMOVED**: The Breeze Water Park — gagal 3x beruntun (HTTP 404)
+- ❌ **REMOVED**: Kamboja Taman View 1 — baru tapi mati, dilewati
+- ❌ **REMOVED**: Kamboja Taman View 2 — baru tapi mati, dilewati
+- ❌ **REMOVED**: Jembatan Patih Simpang 3 — baru tapi mati, dilewati
+- ❌ **REMOVED**: Taman Kelayan Utama — baru tapi mati, dilewati
+- ❌ **REMOVED**: Pintu Masuk Menara Pandang — baru tapi mati, dilewati
+- ❌ **REMOVED**: Kelayan - Rusunawa Persimpangan — baru tapi mati, dilewati
+- ❌ **REMOVED**: Bundaran Pintu Masuk Sabilal — baru tapi mati, dilewati
 ## 2026-12-12
 - 🆕 **NEW**: Arah Polresta — kamera baru dari sumber
 - 🆕 **NEW**: B1 Simpang 4 BJB — kamera baru dari sumber
