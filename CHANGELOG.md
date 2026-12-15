@@ -1,4 +1,56 @@
 # Changelog
+## 2026-12-15
+- 🆕 **NEW**: A1 SPBU Simpang 4 — kamera baru dari sumber
+- 🆕 **NEW**: Arah Gerbang ULM — kamera baru dari sumber
+- 🆕 **NEW**: Arah Polresta — kamera baru dari sumber
+- 🆕 **NEW**: Brimob Arah Simpang 3 — kamera baru dari sumber
+- 🆕 **NEW**: C1 Polisi Simpang 4 — kamera baru dari sumber
+- 🆕 **NEW**: CCTV Bundaran BJB — kamera baru dari sumber
+- 🆕 **NEW**: Depan Jalan Nadjmi Adhani — kamera baru dari sumber
+- 🆕 **NEW**: Depan Klinik Alifa Farma — kamera baru dari sumber
+- 🆕 **NEW**: Depan Metrologi Liang Anggang — kamera baru dari sumber
+- 🆕 **NEW**: Halte Ro.ulin — kamera baru dari sumber
+- 🆕 **NEW**: Halte_stimik — kamera baru dari sumber
+- 🆕 **NEW**: KM33 Depan Mesjid — kamera baru dari sumber
+- 🆕 **NEW**: KM33 Utara Arah Ro-ulin — kamera baru dari sumber
+- 🆕 **NEW**: Pertigaan Sungai Ulin Arah Banjarbaru — kamera baru dari sumber
+- 🆕 **NEW**: Simpang 3 Gotong Royong — kamera baru dari sumber
+- 🆕 **NEW**: Simpang 4 Guntung Manggis — kamera baru dari sumber
+- 🆕 **NEW**: Simpang 4 Mentaos Raya — kamera baru dari sumber
+- 🆕 **NEW**: Sultan Agung Arah Banjarmasin — kamera baru dari sumber
+- 🆕 **NEW**: Taman Mawar — kamera baru dari sumber
+- 🆕 **NEW**: Brimob Arah Banjarmasin — kamera baru dari sumber
+- 🆕 **NEW**: Kamboja Taman View 1 — kamera baru dari sumber
+- 🆕 **NEW**: Kamboja Taman View 2 — kamera baru dari sumber
+- 🆕 **NEW**: Jembatan Patih Simpang 3 — kamera baru dari sumber
+- 🆕 **NEW**: Taman Kelayan Utama — kamera baru dari sumber
+- 🆕 **NEW**: Pintu Masuk Menara Pandang — kamera baru dari sumber
+- 🆕 **NEW**: Kelayan - Rusunawa Persimpangan — kamera baru dari sumber
+- 🆕 **NEW**: Bundaran Pintu Masuk Sabilal — kamera baru dari sumber
+- ❌ **REMOVED**: Bundaran Kamaratih Arah Jalan Hercules — gagal 3x beruntun (segmen HTTP 404)
+- ❌ **REMOVED**: Depan STIMIK Arah Banjarmasin — gagal 3x beruntun (segmen HTTP 404)
+- ❌ **REMOVED**: Arah Polresta — baru tapi mati, dilewati
+- ❌ **REMOVED**: Brimob Arah Simpang 3 — baru tapi mati, dilewati
+- ❌ **REMOVED**: C1 Polisi Simpang 4 — baru tapi mati, dilewati
+- ❌ **REMOVED**: Depan Jalan Nadjmi Adhani — baru tapi mati, dilewati
+- ❌ **REMOVED**: Depan Klinik Alifa Farma — baru tapi mati, dilewati
+- ❌ **REMOVED**: Depan Metrologi Liang Anggang — baru tapi mati, dilewati
+- ❌ **REMOVED**: Halte Ro.ulin — baru tapi mati, dilewati
+- ❌ **REMOVED**: Halte_stimik — baru tapi mati, dilewati
+- ❌ **REMOVED**: KM33 Depan Mesjid — baru tapi mati, dilewati
+- ❌ **REMOVED**: KM33 Utara Arah Ro-ulin — baru tapi mati, dilewati
+- ❌ **REMOVED**: Simpang 3 Gotong Royong — baru tapi mati, dilewati
+- ❌ **REMOVED**: Simpang 4 Guntung Manggis — baru tapi mati, dilewati
+- ❌ **REMOVED**: Simpang 4 Mentaos Raya — baru tapi mati, dilewati
+- ❌ **REMOVED**: Sultan Agung Arah Banjarmasin — baru tapi mati, dilewati
+- ❌ **REMOVED**: Brimob Arah Banjarmasin — baru tapi mati, dilewati
+- ❌ **REMOVED**: Kamboja Taman View 1 — baru tapi mati, dilewati
+- ❌ **REMOVED**: Kamboja Taman View 2 — baru tapi mati, dilewati
+- ❌ **REMOVED**: Jembatan Patih Simpang 3 — baru tapi mati, dilewati
+- ❌ **REMOVED**: Taman Kelayan Utama — baru tapi mati, dilewati
+- ❌ **REMOVED**: Pintu Masuk Menara Pandang — baru tapi mati, dilewati
+- ❌ **REMOVED**: Kelayan - Rusunawa Persimpangan — baru tapi mati, dilewati
+- ❌ **REMOVED**: Bundaran Pintu Masuk Sabilal — baru tapi mati, dilewati
 ## 2026-12-14
 - 🆕 **NEW**: Arah Polresta — kamera baru dari sumber
 - 🆕 **NEW**: B1 Simpang 4 BJB — kamera baru dari sumber

@@ -1,22 +1,12 @@
 [
   {
-    "key": "bjb-a1_simpang4_arah_pom",
-    "name": "A1 SPBU Simpang 4",
+    "key": "bjb-bundaran_kamaratih_arah_hercules",
+    "name": "Bundaran Kamaratih Arah Jalan Hercules",
     "reason": "gagal 3x beruntun (segmen HTTP 404)"
   },
   {
-    "key": "bjb-arah_gerbang_ulm",
-    "name": "Arah Gerbang ULM",
-    "reason": "gagal 3x beruntun (segmen HTTP 404)"
-  },
-  {
-    "key": "bjb-halte_STIMIK",
-    "name": "Halte_stimik",
-    "reason": "gagal 3x beruntun (HTTP 404)"
-  },
-  {
-    "key": "bjb-simpang_3_sungai_ulin_arah_banjarbaru",
-    "name": "Pertigaan Sungai Ulin Arah Banjarbaru",
+    "key": "bjb-depan_stimik_arah_banjarmasin",
+    "name": "Depan STIMIK Arah Banjarmasin",
     "reason": "gagal 3x beruntun (segmen HTTP 404)"
   },
   {
@@ -32,11 +22,6 @@
   {
     "key": "bjb-c1_simpang4_arah_cempaka",
     "name": "C1 Polisi Simpang 4",
-    "reason": "baru tapi mati, dilewati"
-  },
-  {
-    "key": "bjb-cctv_bundaran_bjb",
-    "name": "CCTV Bundaran BJB",
     "reason": "baru tapi mati, dilewati"
   },
   {
@@ -57,6 +42,11 @@
   {
     "key": "bjb-ip_camera71",
     "name": "Halte Ro.ulin",
+    "reason": "baru tapi mati, dilewati"
+  },
+  {
+    "key": "bjb-halte_STIMIK",
+    "name": "Halte_stimik",
     "reason": "baru tapi mati, dilewati"
   },
   {
@@ -87,11 +77,6 @@
   {
     "key": "bjb-sultan_agung_arah_banjarmasin",
     "name": "Sultan Agung Arah Banjarmasin",
-    "reason": "baru tapi mati, dilewati"
-  },
-  {
-    "key": "bjb-taman_mawar_arah_taman_tengah",
-    "name": "Taman Mawar",
     "reason": "baru tapi mati, dilewati"
   },
   {
