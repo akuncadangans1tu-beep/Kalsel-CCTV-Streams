@@ -43,18 +43,10 @@ https://stream-dev.banjarbarukota.go.id/balai_kota_murjani/index.m3u8
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://cctv.banjarbarukota.go.id/
 https://stream-dev.banjarbarukota.go.id/bundaran_amaco/index.m3u8
-#EXTINF:-1 tvg-id="bjb-bundaran_kamaratih_arah_angkasa" tvg-logo="https://raw.githubusercontent.com/akuncadangans1tu-beep/Kalsel-CCTV-Streams/main/thumbs/bjb-bundaran_kamaratih_arah_angkasa.jpg" group-title="Banjarbaru",Bundaran Kamaratih Arah Jalan Angkasa
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0 Safari/537.36
-#EXTVLCOPT:http-referrer=https://cctv.banjarbarukota.go.id/
-https://stream-dev.banjarbarukota.go.id/bundaran_kamaratih_arah_angkasa/index.m3u8
 #EXTINF:-1 tvg-id="bjb-kamaratih_arah_banjarbaru" tvg-logo="https://raw.githubusercontent.com/akuncadangans1tu-beep/Kalsel-CCTV-Streams/main/thumbs/bjb-kamaratih_arah_banjarbaru.jpg" group-title="Banjarbaru",Bundaran Kamaratih Gerai Pelayanan Arah Banjarbaru
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://cctv.banjarbarukota.go.id/
 https://stream-dev.banjarbarukota.go.id/kamaratih_arah_banjarbaru/index.m3u8
-#EXTINF:-1 tvg-id="bjb-kamaratih_arah_mall" tvg-logo="https://raw.githubusercontent.com/akuncadangans1tu-beep/Kalsel-CCTV-Streams/main/thumbs/bjb-kamaratih_arah_mall.jpg" group-title="Banjarbaru",Bundaran Kamaratih Gerai Pelayanan Arah Jalan Angkasa
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0 Safari/537.36
-#EXTVLCOPT:http-referrer=https://cctv.banjarbarukota.go.id/
-https://stream-dev.banjarbarukota.go.id/kamaratih_arah_mall/index.m3u8
 #EXTINF:-1 tvg-id="bjb-bundaran_palam_depan_indomaret" tvg-logo="https://raw.githubusercontent.com/akuncadangans1tu-beep/Kalsel-CCTV-Streams/main/thumbs/bjb-bundaran_palam_depan_indomaret.jpg" group-title="Banjarbaru",Bundaran Palam Trikora Depan Indomaret
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://cctv.banjarbarukota.go.id/
@@ -91,10 +83,6 @@ https://stream-dev.banjarbarukota.go.id/pertigaan_kebun_karet/index.m3u8
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://cctv.banjarbarukota.go.id/
 https://stream-dev.banjarbarukota.go.id/pertigaan_trikora_arah_ro_ulin/index.m3u8
-#EXTINF:-1 tvg-id="bjb-d1_arah_banjarbaru" tvg-logo="https://raw.githubusercontent.com/akuncadangans1tu-beep/Kalsel-CCTV-Streams/main/thumbs/bjb-d1_arah_banjarbaru.jpg" group-title="Banjarbaru",D1 Simpang 4 BJB
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0 Safari/537.36
-#EXTVLCOPT:http-referrer=https://cctv.banjarbarukota.go.id/
-https://stream-dev.banjarbarukota.go.id/d1_arah_banjarbaru/index.m3u8
 #EXTINF:-1 tvg-id="bjb-d2_arah_martapura" tvg-logo="https://raw.githubusercontent.com/akuncadangans1tu-beep/Kalsel-CCTV-Streams/main/thumbs/bjb-d2_arah_martapura.jpg" group-title="Banjarbaru",D2 Martapura Simpang 4
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://cctv.banjarbarukota.go.id/
@@ -107,6 +95,10 @@ https://stream-dev.banjarbarukota.go.id/depan_gg_bhayangkara/index.m3u8
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://cctv.banjarbarukota.go.id/
 https://stream-dev.banjarbarukota.go.id/depan_comet_raya/index.m3u8
+#EXTINF:-1 tvg-id="bjb-depan_klinik_alifa_farma" tvg-logo="https://raw.githubusercontent.com/akuncadangans1tu-beep/Kalsel-CCTV-Streams/main/thumbs/bjb-depan_klinik_alifa_farma.jpg" group-title="Banjarbaru",Depan Klinik Alifa Farma
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://cctv.banjarbarukota.go.id/
+https://stream-dev.banjarbarukota.go.id/depan_klinik_alifa_farma/index.m3u8
 #EXTINF:-1 tvg-id="bjb-depan_pasar_ulin" tvg-logo="https://raw.githubusercontent.com/akuncadangans1tu-beep/Kalsel-CCTV-Streams/main/thumbs/bjb-depan_pasar_ulin.jpg" group-title="Banjarbaru",Depan Pasar Ulin Raya
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://cctv.banjarbarukota.go.id/
@@ -119,6 +111,10 @@ https://stream-dev.banjarbarukota.go.id/depan_polres_arah_wijaya_kusuma/index.m3
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://cctv.banjarbarukota.go.id/
 https://stream-dev.banjarbarukota.go.id/depan_smpn_9/index.m3u8
+#EXTINF:-1 tvg-id="bjb-depan_stimik_arah_banjarmasin" tvg-logo="https://raw.githubusercontent.com/akuncadangans1tu-beep/Kalsel-CCTV-Streams/main/thumbs/bjb-depan_stimik_arah_banjarmasin.jpg" group-title="Banjarbaru",Depan STIMIK Arah Banjarmasin
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://cctv.banjarbarukota.go.id/
+https://stream-dev.banjarbarukota.go.id/depan_stimik_arah_banjarmasin/index.m3u8
 #EXTINF:-1 tvg-id="bjb-depan_ulm_arah_stm" tvg-logo="https://raw.githubusercontent.com/akuncadangans1tu-beep/Kalsel-CCTV-Streams/main/thumbs/bjb-depan_ulm_arah_stm.jpg" group-title="Banjarbaru",Depan ULM Arah Jl. STM
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://cctv.banjarbarukota.go.id/
@@ -167,10 +163,6 @@ https://stream-dev.banjarbarukota.go.id/jembatan_tonhar/index.m3u8
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://cctv.banjarbarukota.go.id/
 https://stream-dev.banjarbarukota.go.id/jpo_dalam_selatan/index.m3u8
-#EXTINF:-1 tvg-id="bjb-jpo_dalam_utara" tvg-logo="https://raw.githubusercontent.com/akuncadangans1tu-beep/Kalsel-CCTV-Streams/main/thumbs/bjb-jpo_dalam_utara.jpg" group-title="Banjarbaru",JPO Dalam Utara
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0 Safari/537.36
-#EXTVLCOPT:http-referrer=https://cctv.banjarbarukota.go.id/
-https://stream-dev.banjarbarukota.go.id/jpo_dalam_utara/index.m3u8
 #EXTINF:-1 tvg-id="bjb-jpo_tangga_selatan" tvg-logo="https://raw.githubusercontent.com/akuncadangans1tu-beep/Kalsel-CCTV-Streams/main/thumbs/bjb-jpo_tangga_selatan.jpg" group-title="Banjarbaru",JPO Tangga Selatan
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://cctv.banjarbarukota.go.id/
@@ -223,10 +215,6 @@ https://stream-dev.banjarbarukota.go.id/ptz_brimob/index.m3u8
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://cctv.banjarbarukota.go.id/
 https://stream-dev.banjarbarukota.go.id/ptz_ro_ulin/index.m3u8
-#EXTINF:-1 tvg-id="bjb-taman_mawar_ptz_arah_sd" tvg-logo="https://raw.githubusercontent.com/akuncadangans1tu-beep/Kalsel-CCTV-Streams/main/thumbs/bjb-taman_mawar_ptz_arah_sd.jpg" group-title="Banjarbaru",PTZ Taman Mawar Arah SD
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0 Safari/537.36
-#EXTVLCOPT:http-referrer=https://cctv.banjarbarukota.go.id/
-https://stream-dev.banjarbarukota.go.id/taman_mawar_ptz_arah_sd/index.m3u8
 #EXTINF:-1 tvg-id="bjb-qmall_arah_batas_kota" tvg-logo="https://raw.githubusercontent.com/akuncadangans1tu-beep/Kalsel-CCTV-Streams/main/thumbs/bjb-qmall_arah_batas_kota.jpg" group-title="Banjarbaru",QMALL Arah Batas Kota
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://cctv.banjarbarukota.go.id/
@@ -239,10 +227,18 @@ https://stream-dev.banjarbarukota.go.id/qmall_arah_simpang_empat/index.m3u8
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://cctv.banjarbarukota.go.id/
 https://stream-dev.banjarbarukota.go.id/rebatig/index.m3u8
+#EXTINF:-1 tvg-id="bjb-simpang_3_gotong_royong" tvg-logo="https://raw.githubusercontent.com/akuncadangans1tu-beep/Kalsel-CCTV-Streams/main/thumbs/bjb-simpang_3_gotong_royong.jpg" group-title="Banjarbaru",Simpang 3 Gotong Royong
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://cctv.banjarbarukota.go.id/
+https://stream-dev.banjarbarukota.go.id/simpang_3_gotong_royong/index.m3u8
 #EXTINF:-1 tvg-id="bjb-simpang_4_batatulih_bypass" tvg-logo="https://raw.githubusercontent.com/akuncadangans1tu-beep/Kalsel-CCTV-Streams/main/thumbs/bjb-simpang_4_batatulih_bypass.jpg" group-title="Banjarbaru",Simpang 4 Batatulih Bypass
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://cctv.banjarbarukota.go.id/
 https://stream-dev.banjarbarukota.go.id/simpang_4_batatulih_bypass/index.m3u8
+#EXTINF:-1 tvg-id="bjb-simpang_4_mentaos_raya" tvg-logo="https://raw.githubusercontent.com/akuncadangans1tu-beep/Kalsel-CCTV-Streams/main/thumbs/bjb-simpang_4_mentaos_raya.jpg" group-title="Banjarbaru",Simpang 4 Mentaos Raya
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://cctv.banjarbarukota.go.id/
+https://stream-dev.banjarbarukota.go.id/simpang_4_mentaos_raya/index.m3u8
 #EXTINF:-1 tvg-id="bjb-depan_stimik_arah_banjarbaru" tvg-logo="https://raw.githubusercontent.com/akuncadangans1tu-beep/Kalsel-CCTV-Streams/main/thumbs/bjb-depan_stimik_arah_banjarbaru.jpg" group-title="Banjarbaru",STIMIK Arah Banjarbaru
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://cctv.banjarbarukota.go.id/
@@ -255,10 +251,6 @@ https://stream-dev.banjarbarukota.go.id/sultan_agung_arah_banjarbaru/index.m3u8
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://cctv.banjarbarukota.go.id/
 https://stream-dev.banjarbarukota.go.id/taman_mawar_arah_taman_tengah/index.m3u8
-#EXTINF:-1 tvg-id="bjb-taman_minggu_raya" tvg-logo="https://raw.githubusercontent.com/akuncadangans1tu-beep/Kalsel-CCTV-Streams/main/thumbs/bjb-taman_minggu_raya.jpg" group-title="Banjarbaru",Taman Minggu Raya
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0 Safari/537.36
-#EXTVLCOPT:http-referrer=https://cctv.banjarbarukota.go.id/
-https://stream-dev.banjarbarukota.go.id/taman_minggu_raya/index.m3u8
 #EXTINF:-1 tvg-id="bjb-breeze" tvg-logo="https://raw.githubusercontent.com/akuncadangans1tu-beep/Kalsel-CCTV-Streams/main/thumbs/bjb-breeze.jpg" group-title="Banjarbaru",The Breeze Water Park
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://cctv.banjarbarukota.go.id/
@@ -315,10 +307,6 @@ https://rtsp-pemko-bjm.aldilinux.my.id/memfs/10969b59-7319-480b-8d65-d24d73c21da
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://cctv.banjarmasinkota.go.id/
 https://rtsp-pemko-bjm.aldilinux.my.id/memfs/deeabb7f-c5fa-4fd2-80cd-9693ca256280.m3u8
-#EXTINF:-1 tvg-id="bjm-c625b143-3fed-4262-93ad-18fa4e64c29e" tvg-logo="https://raw.githubusercontent.com/akuncadangans1tu-beep/Kalsel-CCTV-Streams/main/thumbs/bjm-c625b143-3fed-4262-93ad-18fa4e64c29e.jpg" group-title="Banjarmasin",Siring Dermaga
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0 Safari/537.36
-#EXTVLCOPT:http-referrer=https://cctv.banjarmasinkota.go.id/
-https://rtsp-pemko-bjm.aldilinux.my.id/memfs/180f6b55-aa16-41f1-b1a2-28bf336ddfb4.m3u8
 #EXTINF:-1 tvg-id="bjm-1d8a867e-afcc-4c70-8b05-83f688cbc2b2" tvg-logo="https://raw.githubusercontent.com/akuncadangans1tu-beep/Kalsel-CCTV-Streams/main/thumbs/bjm-1d8a867e-afcc-4c70-8b05-83f688cbc2b2.jpg" group-title="Banjarmasin",Siring Pos Dermaga
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://cctv.banjarmasinkota.go.id/

@@ -1,13 +1,38 @@
 [
   {
-    "key": "bjb-bundaran_kamaratih_arah_hercules",
-    "name": "Bundaran Kamaratih Arah Jalan Hercules",
+    "key": "bjb-bundaran_kamaratih_arah_angkasa",
+    "name": "Bundaran Kamaratih Arah Jalan Angkasa",
+    "reason": "gagal 3x beruntun (HTTP 404)"
+  },
+  {
+    "key": "bjb-kamaratih_arah_mall",
+    "name": "Bundaran Kamaratih Gerai Pelayanan Arah Jalan Angkasa",
+    "reason": "hilang dari sumber 3 hari"
+  },
+  {
+    "key": "bjb-d1_arah_banjarbaru",
+    "name": "D1 Simpang 4 BJB",
     "reason": "gagal 3x beruntun (segmen HTTP 404)"
   },
   {
-    "key": "bjb-depan_stimik_arah_banjarmasin",
-    "name": "Depan STIMIK Arah Banjarmasin",
+    "key": "bjb-jpo_dalam_utara",
+    "name": "JPO Dalam Utara",
     "reason": "gagal 3x beruntun (segmen HTTP 404)"
+  },
+  {
+    "key": "bjb-taman_mawar_ptz_arah_sd",
+    "name": "PTZ Taman Mawar Arah SD",
+    "reason": "gagal 3x beruntun (segmen HTTP 404)"
+  },
+  {
+    "key": "bjb-taman_minggu_raya",
+    "name": "Taman Minggu Raya",
+    "reason": "gagal 3x beruntun (HTTP 404)"
+  },
+  {
+    "key": "bjm-c625b143-3fed-4262-93ad-18fa4e64c29e",
+    "name": "Siring Dermaga",
+    "reason": "gagal 3x beruntun (HTTP 404)"
   },
   {
     "key": "bjb-arah_polresta",
@@ -20,6 +45,11 @@
     "reason": "baru tapi mati, dilewati"
   },
   {
+    "key": "bjb-bundaran_kamaratih_arah_hercules",
+    "name": "Bundaran Kamaratih Arah Jalan Hercules",
+    "reason": "baru tapi mati, dilewati"
+  },
+  {
     "key": "bjb-c1_simpang4_arah_cempaka",
     "name": "C1 Polisi Simpang 4",
     "reason": "baru tapi mati, dilewati"
@@ -27,11 +57,6 @@
   {
     "key": "bjb-depan_nadjmi_adhani",
     "name": "Depan Jalan Nadjmi Adhani",
-    "reason": "baru tapi mati, dilewati"
-  },
-  {
-    "key": "bjb-depan_klinik_alifa_farma",
-    "name": "Depan Klinik Alifa Farma",
     "reason": "baru tapi mati, dilewati"
   },
   {
@@ -60,18 +85,8 @@
     "reason": "baru tapi mati, dilewati"
   },
   {
-    "key": "bjb-simpang_3_gotong_royong",
-    "name": "Simpang 3 Gotong Royong",
-    "reason": "baru tapi mati, dilewati"
-  },
-  {
     "key": "bjb-simpang_4_guntung_manggis",
     "name": "Simpang 4 Guntung Manggis",
-    "reason": "baru tapi mati, dilewati"
-  },
-  {
-    "key": "bjb-simpang_4_mentaos_raya",
-    "name": "Simpang 4 Mentaos Raya",
     "reason": "baru tapi mati, dilewati"
   },
   {
