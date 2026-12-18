@@ -1,42 +1,47 @@
 [
   {
-    "key": "bjb-cctv_bundaran_bjb",
-    "name": "CCTV Bundaran BJB",
-    "reason": "gagal 3x beruntun (HTTP 404)"
-  },
-  {
-    "key": "bjb-rahayu_arah_batas_kota",
-    "name": "Jalan Rahayu Arah Batas Kota",
-    "reason": "gagal 3x beruntun (HTTP 404)"
-  },
-  {
-    "key": "bjb-jpo_tangga_selatan",
-    "name": "JPO Tangga Selatan",
+    "key": "bjb-a2_simpang4_arah_sungai_ulin",
+    "name": "A2 Ulin Simpang 4",
     "reason": "gagal 3x beruntun (segmen HTTP 404)"
   },
   {
-    "key": "bjb-lampu_merah_ro_ulin_arah_bjb",
-    "name": "KM33 Utara Arah Banjarbaru",
+    "key": "bjb-depan_klinik_alifa_farma",
+    "name": "Depan Klinik Alifa Farma",
     "reason": "gagal 3x beruntun (HTTP 404)"
   },
   {
-    "key": "bjb-qmall_arah_batas_kota",
-    "name": "QMALL Arah Batas Kota",
+    "key": "bjb-simpang_3_gotong_royong",
+    "name": "Simpang 3 Gotong Royong",
+    "reason": "gagal 3x beruntun (HTTP 404)"
+  },
+  {
+    "key": "bjb-simpang_4_mentaos_raya",
+    "name": "Simpang 4 Mentaos Raya",
+    "reason": "gagal 3x beruntun (HTTP 404)"
+  },
+  {
+    "key": "bjb-trikora_a_yani_ujung",
+    "name": "Trikora A.yani Ujung",
     "reason": "gagal 3x beruntun (segmen HTTP 404)"
   },
   {
-    "key": "bjb-taman_mawar_arah_taman_tengah",
-    "name": "Taman Mawar",
-    "reason": "gagal 3x beruntun (HTTP 500)"
+    "key": "bjm-ea351275-8272-4e96-af8b-1dfbf33101c1",
+    "name": "Samping Tugu 0km",
+    "reason": "gagal 3x beruntun (HTTP 404)"
+  },
+  {
+    "key": "bjm-cccee148-8c53-417d-b440-323850889df1",
+    "name": "Siring 0km",
+    "reason": "gagal 3x beruntun (HTTP 404)"
+  },
+  {
+    "key": "bjm-1d8a867e-afcc-4c70-8b05-83f688cbc2b2",
+    "name": "Siring Pos Dermaga",
+    "reason": "gagal 3x beruntun (HTTP 404)"
   },
   {
     "key": "bjb-arah_polresta",
     "name": "Arah Polresta",
-    "reason": "baru tapi mati, dilewati"
-  },
-  {
-    "key": "bjb-b1_simpang_4_bjb",
-    "name": "B1 Simpang 4 BJB",
     "reason": "baru tapi mati, dilewati"
   },
   {
@@ -52,6 +57,11 @@
   {
     "key": "bjb-c1_simpang4_arah_cempaka",
     "name": "C1 Polisi Simpang 4",
+    "reason": "baru tapi mati, dilewati"
+  },
+  {
+    "key": "bjb-cctv_bundaran_bjb",
+    "name": "CCTV Bundaran BJB",
     "reason": "baru tapi mati, dilewati"
   },
   {
@@ -100,13 +110,18 @@
     "reason": "baru tapi mati, dilewati"
   },
   {
-    "key": "bjb-jembatan_tonhar",
-    "name": "Jembatan Tonhar Landasan Ulin",
+    "key": "bjb-rahayu_arah_batas_kota",
+    "name": "Jalan Rahayu Arah Batas Kota",
     "reason": "baru tapi mati, dilewati"
   },
   {
     "key": "bjb-marka_depan_mesjid_33",
     "name": "KM33 Depan Mesjid",
+    "reason": "baru tapi mati, dilewati"
+  },
+  {
+    "key": "bjb-lampu_merah_ro_ulin_arah_bjb",
+    "name": "KM33 Utara Arah Banjarbaru",
     "reason": "baru tapi mati, dilewati"
   },
   {
@@ -130,11 +145,6 @@
     "reason": "baru tapi mati, dilewati"
   },
   {
-    "key": "bjb-sultan_agung_arah_banjarmasin",
-    "name": "Sultan Agung Arah Banjarmasin",
-    "reason": "baru tapi mati, dilewati"
-  },
-  {
     "key": "bjb-taman_minggu_raya",
     "name": "Taman Minggu Raya",
     "reason": "baru tapi mati, dilewati"
@@ -142,11 +152,6 @@
   {
     "key": "bjb-breeze",
     "name": "The Breeze Water Park",
-    "reason": "baru tapi mati, dilewati"
-  },
-  {
-    "key": "bjb-ptz_murjani",
-    "name": "Lapangan Murdjani PTZ",
     "reason": "baru tapi mati, dilewati"
   },
   {
