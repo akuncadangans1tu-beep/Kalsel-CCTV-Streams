@@ -1,43 +1,23 @@
 [
   {
+    "key": "bjb-ptz_brimob",
+    "name": "PTZ Brimob Arah Palam",
+    "reason": "gagal 3x beruntun (HTTP 404)"
+  },
+  {
+    "key": "bjm-051d8a81-ee89-4863-af0f-da8c58b39368",
+    "name": "Siring 0km 2",
+    "reason": "gagal 3x beruntun (HTTP 404)"
+  },
+  {
+    "key": "bjm-a512a3d0-d394-4280-8020-2bcb4f90aed1",
+    "name": "Siring 0km Panggung",
+    "reason": "gagal 3x beruntun (HTTP 404)"
+  },
+  {
     "key": "bjb-a2_simpang4_arah_sungai_ulin",
     "name": "A2 Ulin Simpang 4",
-    "reason": "gagal 3x beruntun (segmen HTTP 404)"
-  },
-  {
-    "key": "bjb-depan_klinik_alifa_farma",
-    "name": "Depan Klinik Alifa Farma",
-    "reason": "gagal 3x beruntun (HTTP 404)"
-  },
-  {
-    "key": "bjb-simpang_3_gotong_royong",
-    "name": "Simpang 3 Gotong Royong",
-    "reason": "gagal 3x beruntun (HTTP 404)"
-  },
-  {
-    "key": "bjb-simpang_4_mentaos_raya",
-    "name": "Simpang 4 Mentaos Raya",
-    "reason": "gagal 3x beruntun (HTTP 404)"
-  },
-  {
-    "key": "bjb-trikora_a_yani_ujung",
-    "name": "Trikora A.yani Ujung",
-    "reason": "gagal 3x beruntun (segmen HTTP 404)"
-  },
-  {
-    "key": "bjm-ea351275-8272-4e96-af8b-1dfbf33101c1",
-    "name": "Samping Tugu 0km",
-    "reason": "gagal 3x beruntun (HTTP 404)"
-  },
-  {
-    "key": "bjm-cccee148-8c53-417d-b440-323850889df1",
-    "name": "Siring 0km",
-    "reason": "gagal 3x beruntun (HTTP 404)"
-  },
-  {
-    "key": "bjm-1d8a867e-afcc-4c70-8b05-83f688cbc2b2",
-    "name": "Siring Pos Dermaga",
-    "reason": "gagal 3x beruntun (HTTP 404)"
+    "reason": "baru tapi mati, dilewati"
   },
   {
     "key": "bjb-arah_polresta",
@@ -72,6 +52,11 @@
   {
     "key": "bjb-depan_nadjmi_adhani",
     "name": "Depan Jalan Nadjmi Adhani",
+    "reason": "baru tapi mati, dilewati"
+  },
+  {
+    "key": "bjb-depan_klinik_alifa_farma",
+    "name": "Depan Klinik Alifa Farma",
     "reason": "baru tapi mati, dilewati"
   },
   {
@@ -135,6 +120,11 @@
     "reason": "baru tapi mati, dilewati"
   },
   {
+    "key": "bjb-simpang_3_gotong_royong",
+    "name": "Simpang 3 Gotong Royong",
+    "reason": "baru tapi mati, dilewati"
+  },
+  {
     "key": "bjb-simpang_4_batatulih_bypass",
     "name": "Simpang 4 Batatulih Bypass",
     "reason": "baru tapi mati, dilewati"
@@ -142,6 +132,11 @@
   {
     "key": "bjb-simpang_4_guntung_manggis",
     "name": "Simpang 4 Guntung Manggis",
+    "reason": "baru tapi mati, dilewati"
+  },
+  {
+    "key": "bjb-simpang_4_mentaos_raya",
+    "name": "Simpang 4 Mentaos Raya",
     "reason": "baru tapi mati, dilewati"
   },
   {
@@ -157,6 +152,11 @@
   {
     "key": "bjb-marka_brimob_arah_banjarmasin",
     "name": "Brimob Arah Banjarmasin",
+    "reason": "baru tapi mati, dilewati"
+  },
+  {
+    "key": "bjb-trikora_a_yani_ujung",
+    "name": "Trikora A.yani Ujung",
     "reason": "baru tapi mati, dilewati"
   },
   {
@@ -185,8 +185,23 @@
     "reason": "baru tapi mati, dilewati"
   },
   {
+    "key": "bjm-1d8a867e-afcc-4c70-8b05-83f688cbc2b2",
+    "name": "Siring Pos Dermaga",
+    "reason": "baru tapi mati, dilewati"
+  },
+  {
     "key": "bjm-6d9c3172-6b3a-4830-95a4-8d67d40313c5",
     "name": "Pintu Masuk Menara Pandang",
+    "reason": "baru tapi mati, dilewati"
+  },
+  {
+    "key": "bjm-cccee148-8c53-417d-b440-323850889df1",
+    "name": "Siring 0km",
+    "reason": "baru tapi mati, dilewati"
+  },
+  {
+    "key": "bjm-ea351275-8272-4e96-af8b-1dfbf33101c1",
+    "name": "Samping Tugu 0km",
     "reason": "baru tapi mati, dilewati"
   },
   {
