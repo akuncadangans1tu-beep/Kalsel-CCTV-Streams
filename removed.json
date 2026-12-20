@@ -1,23 +1,33 @@
 [
   {
-    "key": "bjb-ptz_brimob",
-    "name": "PTZ Brimob Arah Palam",
+    "key": "bjb-a3_ptz_simpang4",
+    "name": "A3 PTZ Simpang 4",
+    "reason": "gagal 3x beruntun (segmen HTTP 404)"
+  },
+  {
+    "key": "bjb-bundaran_kamaratih_arah_hercules",
+    "name": "Bundaran Kamaratih Arah Jalan Hercules",
+    "reason": "gagal 3x beruntun (HTTP 500)"
+  },
+  {
+    "key": "bjb-kamaratih_arah_banjarbaru",
+    "name": "Bundaran Kamaratih Gerai Pelayanan Arah Banjarbaru",
+    "reason": "gagal 3x beruntun (HTTP 500)"
+  },
+  {
+    "key": "bjb-bundaran_palam_depan_indomaret",
+    "name": "Bundaran Palam Trikora Depan Indomaret",
     "reason": "gagal 3x beruntun (HTTP 404)"
   },
   {
-    "key": "bjm-051d8a81-ee89-4863-af0f-da8c58b39368",
-    "name": "Siring 0km 2",
-    "reason": "gagal 3x beruntun (HTTP 404)"
+    "key": "bjb-depan_pasar_ulin",
+    "name": "Depan Pasar Ulin Raya",
+    "reason": "gagal 3x beruntun (segmen HTTP 404)"
   },
   {
-    "key": "bjm-a512a3d0-d394-4280-8020-2bcb4f90aed1",
-    "name": "Siring 0km Panggung",
-    "reason": "gagal 3x beruntun (HTTP 404)"
-  },
-  {
-    "key": "bjb-a2_simpang4_arah_sungai_ulin",
-    "name": "A2 Ulin Simpang 4",
-    "reason": "baru tapi mati, dilewati"
+    "key": "bjb-jpo_dalam_utara",
+    "name": "JPO Dalam Utara",
+    "reason": "gagal 3x beruntun (HTTP 500)"
   },
   {
     "key": "bjb-arah_polresta",
@@ -145,8 +155,8 @@
     "reason": "baru tapi mati, dilewati"
   },
   {
-    "key": "bjb-breeze",
-    "name": "The Breeze Water Park",
+    "key": "bjb-ptz_brimob",
+    "name": "PTZ Brimob Arah Palam",
     "reason": "baru tapi mati, dilewati"
   },
   {
@@ -160,58 +170,18 @@
     "reason": "baru tapi mati, dilewati"
   },
   {
-    "key": "bjm-6bf68c1e-6c73-4e0a-8408-8307cac977ef",
-    "name": "Kamboja Taman View 1",
-    "reason": "baru tapi mati, dilewati"
-  },
-  {
-    "key": "bjm-b8b9421b-aa8b-4321-b441-029a952661a3",
-    "name": "Kamboja Taman View 2",
-    "reason": "baru tapi mati, dilewati"
-  },
-  {
-    "key": "bjm-11c9677a-2228-4323-9d48-731862838391",
-    "name": "Jembatan Patih Simpang 3",
-    "reason": "baru tapi mati, dilewati"
-  },
-  {
-    "key": "bjm-e7d6d96d-cf7c-402f-8c6c-d98a362b0e65",
-    "name": "Taman Kelayan Utama",
-    "reason": "baru tapi mati, dilewati"
-  },
-  {
-    "key": "bjm-c625b143-3fed-4262-93ad-18fa4e64c29e",
-    "name": "Siring Dermaga",
-    "reason": "baru tapi mati, dilewati"
-  },
-  {
-    "key": "bjm-1d8a867e-afcc-4c70-8b05-83f688cbc2b2",
-    "name": "Siring Pos Dermaga",
-    "reason": "baru tapi mati, dilewati"
-  },
-  {
-    "key": "bjm-6d9c3172-6b3a-4830-95a4-8d67d40313c5",
-    "name": "Pintu Masuk Menara Pandang",
-    "reason": "baru tapi mati, dilewati"
-  },
-  {
     "key": "bjm-cccee148-8c53-417d-b440-323850889df1",
     "name": "Siring 0km",
     "reason": "baru tapi mati, dilewati"
   },
   {
-    "key": "bjm-ea351275-8272-4e96-af8b-1dfbf33101c1",
-    "name": "Samping Tugu 0km",
+    "key": "bjm-051d8a81-ee89-4863-af0f-da8c58b39368",
+    "name": "Siring 0km 2",
     "reason": "baru tapi mati, dilewati"
   },
   {
-    "key": "bjm-b154a149-adca-4260-9fb1-3fd188d0768e",
-    "name": "Kelayan - Rusunawa Persimpangan",
-    "reason": "baru tapi mati, dilewati"
-  },
-  {
-    "key": "bjm-01cda531-1c23-444d-a1e5-cfd1666951dc",
-    "name": "Bundaran Pintu Masuk Sabilal",
+    "key": "bjm-a512a3d0-d394-4280-8020-2bcb4f90aed1",
+    "name": "Siring 0km Panggung",
     "reason": "baru tapi mati, dilewati"
   }
 ]
