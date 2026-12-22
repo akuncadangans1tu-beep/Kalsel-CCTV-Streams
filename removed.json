@@ -1,33 +1,33 @@
 [
   {
-    "key": "bjb-a3_ptz_simpang4",
-    "name": "A3 PTZ Simpang 4",
+    "key": "bjb-balai_kota_murjani",
+    "name": "Balai Kota Arah Murdjani",
     "reason": "gagal 3x beruntun (segmen HTTP 404)"
   },
   {
-    "key": "bjb-bundaran_kamaratih_arah_hercules",
-    "name": "Bundaran Kamaratih Arah Jalan Hercules",
-    "reason": "gagal 3x beruntun (HTTP 500)"
-  },
-  {
-    "key": "bjb-kamaratih_arah_banjarbaru",
-    "name": "Bundaran Kamaratih Gerai Pelayanan Arah Banjarbaru",
-    "reason": "gagal 3x beruntun (HTTP 500)"
-  },
-  {
-    "key": "bjb-bundaran_palam_depan_indomaret",
-    "name": "Bundaran Palam Trikora Depan Indomaret",
+    "key": "bjb-jpo_tangga_selatan",
+    "name": "JPO Tangga Selatan",
     "reason": "gagal 3x beruntun (HTTP 404)"
   },
   {
-    "key": "bjb-depan_pasar_ulin",
-    "name": "Depan Pasar Ulin Raya",
-    "reason": "gagal 3x beruntun (segmen HTTP 404)"
+    "key": "bjb-jpo_tangga_utara",
+    "name": "JPO Tangga Utara",
+    "reason": "gagal 3x beruntun (HTTP 404)"
   },
   {
-    "key": "bjb-jpo_dalam_utara",
-    "name": "JPO Dalam Utara",
+    "key": "bjb-sultan_agung_arah_banjarmasin",
+    "name": "Sultan Agung Arah Banjarmasin",
     "reason": "gagal 3x beruntun (HTTP 500)"
+  },
+  {
+    "key": "bjm-0e3874d0-fd4d-43dc-afa6-b6d829fcefd5",
+    "name": "Halaman Jembatan Pulau Bromo",
+    "reason": "gagal 3x beruntun (URLError: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1011)>)"
+  },
+  {
+    "key": "bjm-a0eb1cc5-8e23-4aca-9121-d5a4a862b751",
+    "name": "Jembatan Pulau Bromo Turunan",
+    "reason": "gagal 3x beruntun (URLError: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1011)>)"
   },
   {
     "key": "bjb-arah_polresta",
@@ -42,6 +42,11 @@
   {
     "key": "bjb-bundaran_amaco",
     "name": "Bundaran Amaco",
+    "reason": "baru tapi mati, dilewati"
+  },
+  {
+    "key": "bjb-bundaran_palam_depan_indomaret",
+    "name": "Bundaran Palam Trikora Depan Indomaret",
     "reason": "baru tapi mati, dilewati"
   },
   {
@@ -72,6 +77,11 @@
   {
     "key": "bjb-depan_metrologi_liang_anggang",
     "name": "Depan Metrologi Liang Anggang",
+    "reason": "baru tapi mati, dilewati"
+  },
+  {
+    "key": "bjb-depan_pasar_ulin",
+    "name": "Depan Pasar Ulin Raya",
     "reason": "baru tapi mati, dilewati"
   },
   {
@@ -107,6 +117,11 @@
   {
     "key": "bjb-rahayu_arah_batas_kota",
     "name": "Jalan Rahayu Arah Batas Kota",
+    "reason": "baru tapi mati, dilewati"
+  },
+  {
+    "key": "bjb-jpo_dalam_utara",
+    "name": "JPO Dalam Utara",
     "reason": "baru tapi mati, dilewati"
   },
   {
@@ -162,11 +177,6 @@
   {
     "key": "bjb-marka_brimob_arah_banjarmasin",
     "name": "Brimob Arah Banjarmasin",
-    "reason": "baru tapi mati, dilewati"
-  },
-  {
-    "key": "bjb-trikora_a_yani_ujung",
-    "name": "Trikora A.yani Ujung",
     "reason": "baru tapi mati, dilewati"
   },
   {
