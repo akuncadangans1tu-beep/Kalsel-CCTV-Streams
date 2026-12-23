@@ -1,32 +1,82 @@
 [
   {
-    "key": "bjb-balai_kota_murjani",
-    "name": "Balai Kota Arah Murdjani",
+    "key": "bjb-d1_arah_banjarbaru",
+    "name": "D1 Simpang 4 BJB",
+    "reason": "gagal 3x beruntun (HTTP 404)"
+  },
+  {
+    "key": "bjb-jembatan_cempaka_1",
+    "name": "Jembatan Cempaka 1",
     "reason": "gagal 3x beruntun (segmen HTTP 404)"
   },
   {
-    "key": "bjb-jpo_tangga_selatan",
-    "name": "JPO Tangga Selatan",
+    "key": "bjb-jpo_dalam_selatan",
+    "name": "JPO Dalam Selatan",
     "reason": "gagal 3x beruntun (HTTP 404)"
   },
   {
-    "key": "bjb-jpo_tangga_utara",
-    "name": "JPO Tangga Utara",
-    "reason": "gagal 3x beruntun (HTTP 404)"
+    "key": "bjb-pertigaan_ambulung",
+    "name": "Pertigaan Ambulung",
+    "reason": "gagal 3x beruntun (segmen HTTP 404)"
   },
   {
-    "key": "bjb-sultan_agung_arah_banjarmasin",
-    "name": "Sultan Agung Arah Banjarmasin",
-    "reason": "gagal 3x beruntun (HTTP 500)"
-  },
-  {
-    "key": "bjm-0e3874d0-fd4d-43dc-afa6-b6d829fcefd5",
-    "name": "Halaman Jembatan Pulau Bromo",
+    "key": "bjm-8de6d3eb-02d9-4f5d-9d4c-042a0733c7e0",
+    "name": "Jembatan Patih Sisi Kanan",
     "reason": "gagal 3x beruntun (URLError: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1011)>)"
   },
   {
-    "key": "bjm-a0eb1cc5-8e23-4aca-9121-d5a4a862b751",
-    "name": "Jembatan Pulau Bromo Turunan",
+    "key": "bjm-51551320-1b4e-4b95-b35f-618e5ab0d660",
+    "name": "Jembatan Patih Turunan kanan",
+    "reason": "gagal 3x beruntun (URLError: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1011)>)"
+  },
+  {
+    "key": "bjm-38e04f7b-bf83-411c-b5f4-e74c2f114640",
+    "name": "Jembatan SakaHarang",
+    "reason": "gagal 3x beruntun (URLError: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1011)>)"
+  },
+  {
+    "key": "bjm-11f25435-4ece-4275-b648-43adad6a1191",
+    "name": "Pulau Insan",
+    "reason": "gagal 3x beruntun (URLError: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1011)>)"
+  },
+  {
+    "key": "bjm-0082986b-7d12-41ea-bda2-c59727406423",
+    "name": "Taman Jahri Saleh Pintu Masuk",
+    "reason": "gagal 3x beruntun (URLError: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1011)>)"
+  },
+  {
+    "key": "bjm-a35996a7-ead4-466c-aa6c-25621fa073a8",
+    "name": "Taman Jahri Saleh View 1",
+    "reason": "gagal 3x beruntun (URLError: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1011)>)"
+  },
+  {
+    "key": "bjm-f1e29830-8fa7-48bf-b25d-0534a5f3d315",
+    "name": "Taman Jahri Saleh View 2",
+    "reason": "gagal 3x beruntun (URLError: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1011)>)"
+  },
+  {
+    "key": "bjm-e046291d-3c96-468d-87cd-c9d381ab044e",
+    "name": "Taman Kelayan Basket",
+    "reason": "gagal 3x beruntun (URLError: <urlopen error [Errno 104] Connection reset by peer>)"
+  },
+  {
+    "key": "bjm-3e9f8de0-d15b-4963-a9ea-14d0dae8a8fb",
+    "name": "Taman Kelayan Sungai",
+    "reason": "gagal 3x beruntun (URLError: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1011)>)"
+  },
+  {
+    "key": "bjm-d9d68744-6e58-44c7-89dc-5516d0f219fb",
+    "name": "TPS Kuripan",
+    "reason": "gagal 3x beruntun (URLError: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1011)>)"
+  },
+  {
+    "key": "bjm-4e3803b3-403b-4e91-9df3-6f0e1b8d32a1",
+    "name": "TPS Kuripan kanan",
+    "reason": "gagal 3x beruntun (URLError: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1011)>)"
+  },
+  {
+    "key": "bjm-db1e1e52-55ce-4cd9-91c7-ddbf593ae657",
+    "name": "TPS Kuripan kiri",
     "reason": "gagal 3x beruntun (URLError: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1011)>)"
   },
   {
@@ -80,11 +130,6 @@
     "reason": "baru tapi mati, dilewati"
   },
   {
-    "key": "bjb-depan_pasar_ulin",
-    "name": "Depan Pasar Ulin Raya",
-    "reason": "baru tapi mati, dilewati"
-  },
-  {
     "key": "bjb-depan_polres_arah_wijaya_kusuma",
     "name": "Depan Polres Arah Jl. Wijaya Kusuma",
     "reason": "baru tapi mati, dilewati"
@@ -125,6 +170,16 @@
     "reason": "baru tapi mati, dilewati"
   },
   {
+    "key": "bjb-jpo_tangga_selatan",
+    "name": "JPO Tangga Selatan",
+    "reason": "baru tapi mati, dilewati"
+  },
+  {
+    "key": "bjb-jpo_tangga_utara",
+    "name": "JPO Tangga Utara",
+    "reason": "baru tapi mati, dilewati"
+  },
+  {
     "key": "bjb-marka_depan_mesjid_33",
     "name": "KM33 Depan Mesjid",
     "reason": "baru tapi mati, dilewati"
@@ -162,6 +217,11 @@
   {
     "key": "bjb-simpang_4_mentaos_raya",
     "name": "Simpang 4 Mentaos Raya",
+    "reason": "baru tapi mati, dilewati"
+  },
+  {
+    "key": "bjb-sultan_agung_arah_banjarmasin",
+    "name": "Sultan Agung Arah Banjarmasin",
     "reason": "baru tapi mati, dilewati"
   },
   {

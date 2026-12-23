@@ -1,4 +1,93 @@
 # Changelog
+## 2026-12-23
+- 🆕 **NEW**: Arah Polresta — kamera baru dari sumber
+- 🆕 **NEW**: Balai Kota Arah Murdjani — kamera baru dari sumber
+- 🆕 **NEW**: Brimob Arah Simpang 3 — kamera baru dari sumber
+- 🆕 **NEW**: Bundaran Amaco — kamera baru dari sumber
+- 🆕 **NEW**: Bundaran Palam Trikora Depan Indomaret — kamera baru dari sumber
+- 🆕 **NEW**: C1 Polisi Simpang 4 — kamera baru dari sumber
+- 🆕 **NEW**: CCTV Bundaran BJB — kamera baru dari sumber
+- 🆕 **NEW**: Depan Jalan Comet Raya — kamera baru dari sumber
+- 🆕 **NEW**: Depan Jalan Nadjmi Adhani — kamera baru dari sumber
+- 🆕 **NEW**: Depan Klinik Alifa Farma — kamera baru dari sumber
+- 🆕 **NEW**: Depan Metrologi Liang Anggang — kamera baru dari sumber
+- 🆕 **NEW**: Depan Pasar Ulin Raya — kamera baru dari sumber
+- 🆕 **NEW**: Depan Polres Arah Jl. Wijaya Kusuma — kamera baru dari sumber
+- 🆕 **NEW**: Depan SMPN 9 — kamera baru dari sumber
+- 🆕 **NEW**: Depan ULM Arah Jl. STM — kamera baru dari sumber
+- 🆕 **NEW**: Halte Ro.ulin — kamera baru dari sumber
+- 🆕 **NEW**: Halte_stimik — kamera baru dari sumber
+- 🆕 **NEW**: Halte_unlam_1 — kamera baru dari sumber
+- 🆕 **NEW**: Jalan Rahayu Arah Batas Kota — kamera baru dari sumber
+- 🆕 **NEW**: JPO Dalam Utara — kamera baru dari sumber
+- 🆕 **NEW**: JPO Tangga Selatan — kamera baru dari sumber
+- 🆕 **NEW**: JPO Tangga Utara — kamera baru dari sumber
+- 🆕 **NEW**: KM33 Depan Mesjid — kamera baru dari sumber
+- 🆕 **NEW**: KM33 Utara Arah Banjarbaru — kamera baru dari sumber
+- 🆕 **NEW**: KM33 Utara Arah Ro-ulin — kamera baru dari sumber
+- 🆕 **NEW**: PTZ RO Ulin 33 Arah Banjarmasin — kamera baru dari sumber
+- 🆕 **NEW**: Simpang 3 Gotong Royong — kamera baru dari sumber
+- 🆕 **NEW**: Simpang 4 Batatulih Bypass — kamera baru dari sumber
+- 🆕 **NEW**: Simpang 4 Guntung Manggis — kamera baru dari sumber
+- 🆕 **NEW**: Simpang 4 Mentaos Raya — kamera baru dari sumber
+- 🆕 **NEW**: Sultan Agung Arah Banjarmasin — kamera baru dari sumber
+- 🆕 **NEW**: Taman Minggu Raya — kamera baru dari sumber
+- 🆕 **NEW**: PTZ Brimob Arah Palam — kamera baru dari sumber
+- 🆕 **NEW**: Brimob Arah Banjarmasin — kamera baru dari sumber
+- 🆕 **NEW**: Siring 0km — kamera baru dari sumber
+- 🆕 **NEW**: Siring 0km 2 — kamera baru dari sumber
+- 🆕 **NEW**: Siring 0km Panggung — kamera baru dari sumber
+- ❌ **REMOVED**: D1 Simpang 4 BJB — gagal 3x beruntun (HTTP 404)
+- ❌ **REMOVED**: Jembatan Cempaka 1 — gagal 3x beruntun (segmen HTTP 404)
+- ❌ **REMOVED**: JPO Dalam Selatan — gagal 3x beruntun (HTTP 404)
+- ❌ **REMOVED**: Pertigaan Ambulung — gagal 3x beruntun (segmen HTTP 404)
+- ❌ **REMOVED**: Jembatan Patih Sisi Kanan — gagal 3x beruntun (URLError: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1011)>)
+- ❌ **REMOVED**: Jembatan Patih Turunan kanan — gagal 3x beruntun (URLError: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1011)>)
+- ❌ **REMOVED**: Jembatan SakaHarang — gagal 3x beruntun (URLError: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1011)>)
+- ❌ **REMOVED**: Pulau Insan — gagal 3x beruntun (URLError: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1011)>)
+- ❌ **REMOVED**: Taman Jahri Saleh Pintu Masuk — gagal 3x beruntun (URLError: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1011)>)
+- ❌ **REMOVED**: Taman Jahri Saleh View 1 — gagal 3x beruntun (URLError: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1011)>)
+- ❌ **REMOVED**: Taman Jahri Saleh View 2 — gagal 3x beruntun (URLError: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1011)>)
+- ❌ **REMOVED**: Taman Kelayan Basket — gagal 3x beruntun (URLError: <urlopen error [Errno 104] Connection reset by peer>)
+- ❌ **REMOVED**: Taman Kelayan Sungai — gagal 3x beruntun (URLError: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1011)>)
+- ❌ **REMOVED**: TPS Kuripan — gagal 3x beruntun (URLError: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1011)>)
+- ❌ **REMOVED**: TPS Kuripan kanan — gagal 3x beruntun (URLError: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1011)>)
+- ❌ **REMOVED**: TPS Kuripan kiri — gagal 3x beruntun (URLError: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1011)>)
+- ❌ **REMOVED**: Arah Polresta — baru tapi mati, dilewati
+- ❌ **REMOVED**: Brimob Arah Simpang 3 — baru tapi mati, dilewati
+- ❌ **REMOVED**: Bundaran Amaco — baru tapi mati, dilewati
+- ❌ **REMOVED**: Bundaran Palam Trikora Depan Indomaret — baru tapi mati, dilewati
+- ❌ **REMOVED**: C1 Polisi Simpang 4 — baru tapi mati, dilewati
+- ❌ **REMOVED**: CCTV Bundaran BJB — baru tapi mati, dilewati
+- ❌ **REMOVED**: Depan Jalan Comet Raya — baru tapi mati, dilewati
+- ❌ **REMOVED**: Depan Jalan Nadjmi Adhani — baru tapi mati, dilewati
+- ❌ **REMOVED**: Depan Klinik Alifa Farma — baru tapi mati, dilewati
+- ❌ **REMOVED**: Depan Metrologi Liang Anggang — baru tapi mati, dilewati
+- ❌ **REMOVED**: Depan Polres Arah Jl. Wijaya Kusuma — baru tapi mati, dilewati
+- ❌ **REMOVED**: Depan SMPN 9 — baru tapi mati, dilewati
+- ❌ **REMOVED**: Depan ULM Arah Jl. STM — baru tapi mati, dilewati
+- ❌ **REMOVED**: Halte Ro.ulin — baru tapi mati, dilewati
+- ❌ **REMOVED**: Halte_stimik — baru tapi mati, dilewati
+- ❌ **REMOVED**: Halte_unlam_1 — baru tapi mati, dilewati
+- ❌ **REMOVED**: Jalan Rahayu Arah Batas Kota — baru tapi mati, dilewati
+- ❌ **REMOVED**: JPO Dalam Utara — baru tapi mati, dilewati
+- ❌ **REMOVED**: JPO Tangga Selatan — baru tapi mati, dilewati
+- ❌ **REMOVED**: JPO Tangga Utara — baru tapi mati, dilewati
+- ❌ **REMOVED**: KM33 Depan Mesjid — baru tapi mati, dilewati
+- ❌ **REMOVED**: KM33 Utara Arah Banjarbaru — baru tapi mati, dilewati
+- ❌ **REMOVED**: KM33 Utara Arah Ro-ulin — baru tapi mati, dilewati
+- ❌ **REMOVED**: PTZ RO Ulin 33 Arah Banjarmasin — baru tapi mati, dilewati
+- ❌ **REMOVED**: Simpang 3 Gotong Royong — baru tapi mati, dilewati
+- ❌ **REMOVED**: Simpang 4 Batatulih Bypass — baru tapi mati, dilewati
+- ❌ **REMOVED**: Simpang 4 Guntung Manggis — baru tapi mati, dilewati
+- ❌ **REMOVED**: Simpang 4 Mentaos Raya — baru tapi mati, dilewati
+- ❌ **REMOVED**: Sultan Agung Arah Banjarmasin — baru tapi mati, dilewati
+- ❌ **REMOVED**: Taman Minggu Raya — baru tapi mati, dilewati
+- ❌ **REMOVED**: PTZ Brimob Arah Palam — baru tapi mati, dilewati
+- ❌ **REMOVED**: Brimob Arah Banjarmasin — baru tapi mati, dilewati
+- ❌ **REMOVED**: Siring 0km — baru tapi mati, dilewati
+- ❌ **REMOVED**: Siring 0km 2 — baru tapi mati, dilewati
+- ❌ **REMOVED**: Siring 0km Panggung — baru tapi mati, dilewati
 ## 2026-12-22
 - 🆕 **NEW**: A3 PTZ Simpang 4 — kamera baru dari sumber
 - 🆕 **NEW**: Arah Polresta — kamera baru dari sumber
