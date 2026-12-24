@@ -1,9 +1,10 @@
-# Laporan — 2026-12-23T23:57:46Z
+# Laporan — 2026-12-24T23:55:34Z
 
-- Total **52** · 🟢 **41** · 🔴 **11** · dihapus **32**
+- Total **53** · 🟢 **36** · 🔴 **17** · dihapus **31**
 
 | Nama | Status | Keterangan |
 |---|---|---|
+| A1 SPBU Simpang 4 | 🆕 NEW | kamera baru dari sumber |
 | Arah Polresta | 🆕 NEW | kamera baru dari sumber |
 | Brimob Arah Simpang 3 | 🆕 NEW | kamera baru dari sumber |
 | Bundaran Amaco | 🆕 NEW | kamera baru dari sumber |
@@ -22,13 +23,9 @@
 | Halte_stimik | 🆕 NEW | kamera baru dari sumber |
 | Halte_unlam_1 | 🆕 NEW | kamera baru dari sumber |
 | JPO Dalam Selatan | 🆕 NEW | kamera baru dari sumber |
-| JPO Dalam Utara | 🆕 NEW | kamera baru dari sumber |
-| JPO Tangga Selatan | 🆕 NEW | kamera baru dari sumber |
-| JPO Tangga Utara | 🆕 NEW | kamera baru dari sumber |
 | KM33 Depan Mesjid | 🆕 NEW | kamera baru dari sumber |
 | KM33 Utara Arah Banjarbaru | 🆕 NEW | kamera baru dari sumber |
 | KM33 Utara Arah Ro-ulin | 🆕 NEW | kamera baru dari sumber |
-| Pertigaan Ambulung | 🆕 NEW | kamera baru dari sumber |
 | PTZ RO Ulin 33 Arah Banjarmasin | 🆕 NEW | kamera baru dari sumber |
 | Simpang 4 Guntung Manggis | 🆕 NEW | kamera baru dari sumber |
 | Sultan Agung Arah Banjarmasin | 🆕 NEW | kamera baru dari sumber |
@@ -39,18 +36,25 @@
 | Siring 0km | 🆕 NEW | kamera baru dari sumber |
 | Siring 0km 2 | 🆕 NEW | kamera baru dari sumber |
 | Siring 0km Panggung | 🆕 NEW | kamera baru dari sumber |
-| A3 PTZ Simpang 4 | ⚠️ FAIL | segmen HTTP 404 (gagal 1/3) |
-| Arah Dispenduk Pangeran Antasari | ⚠️ FAIL | segmen HTTP 404 (gagal 2/3) |
-| Arah Museum | ⚠️ FAIL | segmen HTTP 404 (gagal 1/3) |
-| Bundaran Kamaratih Arah Jalan Hercules | ⚠️ FAIL | segmen HTTP 404 (gagal 2/3) |
-| Bundaran Kamaratih Gerai Pelayanan Arah Banjarbaru | ⚠️ FAIL | segmen HTTP 404 (gagal 2/3) |
-| Depan Pasar Ulin Raya | ⚠️ FAIL | segmen HTTP 404 (gagal 1/3) |
-| Lapangan Murdjani PTZ | ⚠️ FAIL | HTTP 404 (gagal 1/3) |
-| Polsek BJB Arah Simpang Empat | ⚠️ FAIL | segmen HTTP 404 (gagal 1/3) |
-| Taman Mawar | ⚠️ FAIL | HTTP 500 (gagal 2/3) |
-| Trikora A.yani Ujung | ⚠️ FAIL | HTTP 404 (gagal 2/3) |
-| Trikora Cempaka | ⚠️ FAIL | segmen HTTP 404 (gagal 2/3) |
-| A1 SPBU Simpang 4 | ❌ REMOVED | gagal 3x beruntun (segmen HTTP 404) |
+| A3 PTZ Simpang 4 | ⚠️ FAIL | segmen HTTP 404 (gagal 2/3) |
+| Arah Museum | ⚠️ FAIL | segmen HTTP 404 (gagal 2/3) |
+| B1 Simpang 4 BJB | ⚠️ FAIL | segmen HTTP 404 (gagal 1/3) |
+| Balai Kota Arah Murdjani | ⚠️ FAIL | segmen HTTP 404 (gagal 1/3) |
+| CCTV Pertigaan Trikora Arah RO Ulin | ⚠️ FAIL | segmen HTTP 404 (gagal 1/3) |
+| Depan STIMIK Arah Banjarmasin | ⚠️ FAIL | segmen HTTP 404 (gagal 1/3) |
+| Halte_minggu_raya | ⚠️ FAIL | segmen HTTP 404 (gagal 1/3) |
+| Jembatan Al-mansyur | ⚠️ FAIL | segmen HTTP 404 (gagal 1/3) |
+| Jembatan Cempaka 2 | ⚠️ FAIL | segmen HTTP 404 (gagal 1/3) |
+| Jembatan Kembar Arah Banjarbaru | ⚠️ FAIL | segmen HTTP 404 (gagal 1/3) |
+| Jembatan Kemuning | ⚠️ FAIL | segmen HTTP 404 (gagal 1/3) |
+| Jembatan Tonhar Landasan Ulin | ⚠️ FAIL | segmen HTTP 404 (gagal 1/3) |
+| Lapangan Murdjani PTZ | ⚠️ FAIL | HTTP 404 (gagal 2/3) |
+| Perempatan Taruna Praja (barjad) | ⚠️ FAIL | segmen HTTP 404 (gagal 1/3) |
+| Polsek BJB Arah Simpang Empat | ⚠️ FAIL | segmen HTTP 404 (gagal 2/3) |
+| PTZ Taman Mawar Arah SD | ⚠️ FAIL | segmen HTTP 404 (gagal 1/3) |
+| The Breeze Water Park | ⚠️ FAIL | HTTP 404 (gagal 1/3) |
+| Bundaran Kamaratih Arah Jalan Hercules | ❌ REMOVED | gagal 3x beruntun (segmen HTTP 404) |
+| Trikora A.yani Ujung | ❌ REMOVED | gagal 3x beruntun (HTTP 404) |
 | Arah Polresta | ❌ REMOVED | baru tapi mati, dilewati |
 | Brimob Arah Simpang 3 | ❌ REMOVED | baru tapi mati, dilewati |
 | Bundaran Amaco | ❌ REMOVED | baru tapi mati, dilewati |
@@ -68,7 +72,6 @@
 | Halte Ro.ulin | ❌ REMOVED | baru tapi mati, dilewati |
 | Halte_stimik | ❌ REMOVED | baru tapi mati, dilewati |
 | Halte_unlam_1 | ❌ REMOVED | baru tapi mati, dilewati |
-| JPO Dalam Selatan | ❌ REMOVED | baru tapi mati, dilewati |
 | KM33 Depan Mesjid | ❌ REMOVED | baru tapi mati, dilewati |
 | KM33 Utara Arah Banjarbaru | ❌ REMOVED | baru tapi mati, dilewati |
 | KM33 Utara Arah Ro-ulin | ❌ REMOVED | baru tapi mati, dilewati |
@@ -76,7 +79,6 @@
 | Simpang 4 Guntung Manggis | ❌ REMOVED | baru tapi mati, dilewati |
 | Sultan Agung Arah Banjarmasin | ❌ REMOVED | baru tapi mati, dilewati |
 | Taman Minggu Raya | ❌ REMOVED | baru tapi mati, dilewati |
-| Jembatan Cempaka 1 | ❌ REMOVED | baru tapi mati, dilewati |
 | PTZ Brimob Arah Palam | ❌ REMOVED | baru tapi mati, dilewati |
 | Brimob Arah Banjarmasin | ❌ REMOVED | baru tapi mati, dilewati |
 | Siring 0km | ❌ REMOVED | baru tapi mati, dilewati |

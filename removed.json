@@ -1,8 +1,13 @@
 [
   {
-    "key": "bjb-a1_simpang4_arah_pom",
-    "name": "A1 SPBU Simpang 4",
+    "key": "bjb-bundaran_kamaratih_arah_hercules",
+    "name": "Bundaran Kamaratih Arah Jalan Hercules",
     "reason": "gagal 3x beruntun (segmen HTTP 404)"
+  },
+  {
+    "key": "bjb-trikora_a_yani_ujung",
+    "name": "Trikora A.yani Ujung",
+    "reason": "gagal 3x beruntun (HTTP 404)"
   },
   {
     "key": "bjb-arah_polresta",
@@ -90,11 +95,6 @@
     "reason": "baru tapi mati, dilewati"
   },
   {
-    "key": "bjb-jpo_dalam_selatan",
-    "name": "JPO Dalam Selatan",
-    "reason": "baru tapi mati, dilewati"
-  },
-  {
     "key": "bjb-marka_depan_mesjid_33",
     "name": "KM33 Depan Mesjid",
     "reason": "baru tapi mati, dilewati"
@@ -127,11 +127,6 @@
   {
     "key": "bjb-taman_minggu_raya",
     "name": "Taman Minggu Raya",
-    "reason": "baru tapi mati, dilewati"
-  },
-  {
-    "key": "bjb-jembatan_cempaka_1",
-    "name": "Jembatan Cempaka 1",
     "reason": "baru tapi mati, dilewati"
   },
   {
