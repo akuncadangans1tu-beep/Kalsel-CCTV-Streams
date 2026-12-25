@@ -1,13 +1,23 @@
 [
   {
-    "key": "bjb-bundaran_kamaratih_arah_hercules",
-    "name": "Bundaran Kamaratih Arah Jalan Hercules",
+    "key": "bjb-a3_ptz_simpang4",
+    "name": "A3 PTZ Simpang 4",
     "reason": "gagal 3x beruntun (segmen HTTP 404)"
   },
   {
-    "key": "bjb-trikora_a_yani_ujung",
-    "name": "Trikora A.yani Ujung",
+    "key": "bjb-arah_museum",
+    "name": "Arah Museum",
+    "reason": "gagal 3x beruntun (HTTP 500)"
+  },
+  {
+    "key": "bjb-ptz_murjani",
+    "name": "Lapangan Murdjani PTZ",
     "reason": "gagal 3x beruntun (HTTP 404)"
+  },
+  {
+    "key": "bjb-depan_polsek_arah_simpang4",
+    "name": "Polsek BJB Arah Simpang Empat",
+    "reason": "gagal 3x beruntun (HTTP 500)"
   },
   {
     "key": "bjb-arah_polresta",
@@ -22,6 +32,11 @@
   {
     "key": "bjb-bundaran_amaco",
     "name": "Bundaran Amaco",
+    "reason": "baru tapi mati, dilewati"
+  },
+  {
+    "key": "bjb-bundaran_kamaratih_arah_hercules",
+    "name": "Bundaran Kamaratih Arah Jalan Hercules",
     "reason": "baru tapi mati, dilewati"
   },
   {
@@ -137,6 +152,11 @@
   {
     "key": "bjb-marka_brimob_arah_banjarmasin",
     "name": "Brimob Arah Banjarmasin",
+    "reason": "baru tapi mati, dilewati"
+  },
+  {
+    "key": "bjb-trikora_a_yani_ujung",
+    "name": "Trikora A.yani Ujung",
     "reason": "baru tapi mati, dilewati"
   },
   {
