@@ -1,23 +1,8 @@
 [
   {
-    "key": "bjb-a3_ptz_simpang4",
-    "name": "A3 PTZ Simpang 4",
+    "key": "bjb-jembatan_tonhar",
+    "name": "Jembatan Tonhar Landasan Ulin",
     "reason": "gagal 3x beruntun (segmen HTTP 404)"
-  },
-  {
-    "key": "bjb-arah_museum",
-    "name": "Arah Museum",
-    "reason": "gagal 3x beruntun (HTTP 500)"
-  },
-  {
-    "key": "bjb-ptz_murjani",
-    "name": "Lapangan Murdjani PTZ",
-    "reason": "gagal 3x beruntun (HTTP 404)"
-  },
-  {
-    "key": "bjb-depan_polsek_arah_simpang4",
-    "name": "Polsek BJB Arah Simpang Empat",
-    "reason": "gagal 3x beruntun (HTTP 500)"
   },
   {
     "key": "bjb-arah_polresta",
@@ -125,6 +110,11 @@
     "reason": "baru tapi mati, dilewati"
   },
   {
+    "key": "bjb-depan_polsek_arah_simpang4",
+    "name": "Polsek BJB Arah Simpang Empat",
+    "reason": "baru tapi mati, dilewati"
+  },
+  {
     "key": "bjb-ptz_ro_ulin",
     "name": "PTZ RO Ulin 33 Arah Banjarmasin",
     "reason": "baru tapi mati, dilewati"
@@ -142,6 +132,11 @@
   {
     "key": "bjb-taman_minggu_raya",
     "name": "Taman Minggu Raya",
+    "reason": "baru tapi mati, dilewati"
+  },
+  {
+    "key": "bjb-ptz_murjani",
+    "name": "Lapangan Murdjani PTZ",
     "reason": "baru tapi mati, dilewati"
   },
   {
