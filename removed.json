@@ -1,8 +1,53 @@
 [
   {
-    "key": "bjb-jembatan_tonhar",
-    "name": "Jembatan Tonhar Landasan Ulin",
+    "key": "bjb-kamaratih_arah_banjarbaru",
+    "name": "Bundaran Kamaratih Gerai Pelayanan Arah Banjarbaru",
     "reason": "gagal 3x beruntun (segmen HTTP 404)"
+  },
+  {
+    "key": "bjb-pertigaan_kebun_karet",
+    "name": "CCTV Pertigaan Kebun Karet",
+    "reason": "gagal 3x beruntun (segmen HTTP 404)"
+  },
+  {
+    "key": "bjb-depan_gg_bhayangkara",
+    "name": "Depan G.bhayangkara",
+    "reason": "gagal 3x beruntun (segmen HTTP 404)"
+  },
+  {
+    "key": "bjb-jpo_dalam_selatan",
+    "name": "JPO Dalam Selatan",
+    "reason": "gagal 3x beruntun (HTTP 404)"
+  },
+  {
+    "key": "bjb-jpo_dalam_utara",
+    "name": "JPO Dalam Utara",
+    "reason": "gagal 3x beruntun (HTTP 404)"
+  },
+  {
+    "key": "bjb-jpo_tangga_selatan",
+    "name": "JPO Tangga Selatan",
+    "reason": "gagal 3x beruntun (HTTP 404)"
+  },
+  {
+    "key": "bjb-jpo_tangga_utara",
+    "name": "JPO Tangga Utara",
+    "reason": "gagal 3x beruntun (HTTP 404)"
+  },
+  {
+    "key": "bjb-simpang_3_sungai_ulin_arah_mandiangin",
+    "name": "Pertigaan Sungai Ulin Arah Mandiangin",
+    "reason": "gagal 3x beruntun (segmen HTTP 404)"
+  },
+  {
+    "key": "bjb-depan_stimik_arah_banjarbaru",
+    "name": "STIMIK Arah Banjarbaru",
+    "reason": "gagal 3x beruntun (HTTP 404)"
+  },
+  {
+    "key": "bjb-taman_mawar_arah_taman_tengah",
+    "name": "Taman Mawar",
+    "reason": "gagal 3x beruntun (HTTP 500)"
   },
   {
     "key": "bjb-arah_polresta",
@@ -17,11 +62,6 @@
   {
     "key": "bjb-bundaran_amaco",
     "name": "Bundaran Amaco",
-    "reason": "baru tapi mati, dilewati"
-  },
-  {
-    "key": "bjb-bundaran_kamaratih_arah_hercules",
-    "name": "Bundaran Kamaratih Arah Jalan Hercules",
     "reason": "baru tapi mati, dilewati"
   },
   {
@@ -95,6 +135,11 @@
     "reason": "baru tapi mati, dilewati"
   },
   {
+    "key": "bjb-jembatan_tonhar",
+    "name": "Jembatan Tonhar Landasan Ulin",
+    "reason": "baru tapi mati, dilewati"
+  },
+  {
     "key": "bjb-marka_depan_mesjid_33",
     "name": "KM33 Depan Mesjid",
     "reason": "baru tapi mati, dilewati"
@@ -107,11 +152,6 @@
   {
     "key": "bjb-km33_barat_arah_ROulin",
     "name": "KM33 Utara Arah Ro-ulin",
-    "reason": "baru tapi mati, dilewati"
-  },
-  {
-    "key": "bjb-depan_polsek_arah_simpang4",
-    "name": "Polsek BJB Arah Simpang Empat",
     "reason": "baru tapi mati, dilewati"
   },
   {

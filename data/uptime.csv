@@ -2209,3 +2209,45 @@ date_utc,key,name,group,online,resolution,bandwidth_kbps
 2026-12-26,bjb-s3_trikora_arah_bjb,Trikora Cempaka Arah Banjarbaru,Banjarbaru,1,2560x1440,3999
 2026-12-26,bjb-a3_ptz_simpang4,A3 PTZ Simpang 4,Banjarbaru,1,1920x1080,3885
 2026-12-26,bjb-arah_museum,Arah Museum,Banjarbaru,1,1280x720,464
+2026-12-27,bjb-a1_simpang4_arah_pom,A1 SPBU Simpang 4,Banjarbaru,0,1280x720,345
+2026-12-27,bjb-a2_simpang4_arah_sungai_ulin,A2 Ulin Simpang 4,Banjarbaru,0,1280x720,340
+2026-12-27,bjb-a3_ptz_simpang4,A3 PTZ Simpang 4,Banjarbaru,1,1920x1080,3869
+2026-12-27,bjb-depan_disdukcapil,Arah Dispenduk Pangeran Antasari,Banjarbaru,0,2560x1440,3154
+2026-12-27,bjb-arah_gerbang_ulm,Arah Gerbang ULM,Banjarbaru,0,1280x720,988
+2026-12-27,bjb-arah_museum,Arah Museum,Banjarbaru,0,1280x720,434
+2026-12-27,bjb-arah_purnama,Arah Purnama ULM,Banjarbaru,0,1920x1080,884
+2026-12-27,bjb-b1_simpang_4_bjb,B1 Simpang 4 BJB,Banjarbaru,1,2560x1440,2721
+2026-12-27,bjb-b2_arah_cempaka,B2 Cempaka Simpang 4,Banjarbaru,1,3840x2160,5375
+2026-12-27,bjb-balai_kota_murjani,Balai Kota Arah Murdjani,Banjarbaru,0,2560x1440,2772
+2026-12-27,bjb-bundaran_kamaratih_arah_angkasa,Bundaran Kamaratih Arah Jalan Angkasa,Banjarbaru,1,2688x1520,1052
+2026-12-27,bjb-taman_pama_arah_bundaran,Bundaran Palam Trikora Taman PAMA,Banjarbaru,1,2560x1440,2773
+2026-12-27,bjb-bundaran_stm,Bundaran Topi Toga,Banjarbaru,0,1920x1080,376
+2026-12-27,bjb-bundaran_mesjid_al_munawwarah,Bundaran Trikora Masjid Al-munawarah,Banjarbaru,1,2560x1440,3373
+2026-12-27,bjb-c2_simpang4_arah_banjarmasin,C2 Banjarmasin Simpang 4,Banjarbaru,1,1920x1080,2775
+2026-12-27,bjb-c3_ptz_simpang4_banjarbaru,C3 PTZ Simpang 4,Banjarbaru,1,1920x1080,570
+2026-12-27,bjb-pertigaan_trikora_arah_ro_ulin,CCTV Pertigaan Trikora Arah RO Ulin,Banjarbaru,1,2560x1440,2884
+2026-12-27,bjb-d2_arah_martapura,D2 Martapura Simpang 4,Banjarbaru,1,1920x1080,2043
+2026-12-27,bjb-depan_pasar_ulin,Depan Pasar Ulin Raya,Banjarbaru,0,1920x1080,3733
+2026-12-27,bjb-depan_stimik_arah_banjarmasin,Depan STIMIK Arah Banjarmasin,Banjarbaru,0,,
+2026-12-27,bjb-Halte_minggu_raya,Halte_minggu_raya,Banjarbaru,0,1920x1080,953
+2026-12-27,bjb-jembatan_al_mansyur,Jembatan Al-mansyur,Banjarbaru,1,1920x1080,2684
+2026-12-27,bjb-jembatan_cempaka_1,Jembatan Cempaka 1,Banjarbaru,1,640x480,387
+2026-12-27,bjb-jembatan_cempaka_2,Jembatan Cempaka 2,Banjarbaru,1,2560x1440,6375
+2026-12-27,bjb-jembatan_kembar_arah_banjarbaru,Jembatan Kembar Arah Banjarbaru,Banjarbaru,0,2688x1520,3043
+2026-12-27,bjb-jembatan_kembar_arah_banjarmasin,Jembatan Kembar Arah Banjarmasin,Banjarbaru,1,2560x1440,1168
+2026-12-27,bjb-jembatan_kemuning,Jembatan Kemuning,Banjarbaru,0,1920x1080,467
+2026-12-27,bjb-simpang_4_barjad,Perempatan Taruna Praja (barjad),Banjarbaru,1,2560x1440,3107
+2026-12-27,bjb-pertigaan_ambulung,Pertigaan Ambulung,Banjarbaru,1,2560x1440,2824
+2026-12-27,bjb-simpang_3_sungai_ulin_arah_banjarbaru,Pertigaan Sungai Ulin Arah Banjarbaru,Banjarbaru,1,2560x1440,1989
+2026-12-27,bjb-pertigaan_trikora_arah_mesjid_agung,Pertigaan Trikora RO Ulin Arah Masjid Agung,Banjarbaru,1,2560x1440,2773
+2026-12-27,bjb-depan_polsek_arah_banjarmasin,Polsek BJB Arah Banjarmasin,Banjarbaru,0,2560x1440,2873
+2026-12-27,bjb-taman_mawar_ptz_arah_sd,PTZ Taman Mawar Arah SD,Banjarbaru,1,1920x1080,1642
+2026-12-27,bjb-qmall_arah_batas_kota,QMALL Arah Batas Kota,Banjarbaru,1,3072x1728,3070
+2026-12-27,bjb-qmall_arah_simpang_empat,QMALL Arah Simpang Empat,Banjarbaru,0,2560x1440,2917
+2026-12-27,bjb-rebatig,Rebatig PTZ,Banjarbaru,1,1920x1080,1043
+2026-12-27,bjb-sultan_agung_arah_banjarbaru,Sultan Agung Arah Banjarbaru,Banjarbaru,1,2560x1440,866
+2026-12-27,bjb-breeze,The Breeze Water Park,Banjarbaru,0,2560x1440,2374
+2026-12-27,bjb-s3_trikora_cempaka,Trikora Cempaka,Banjarbaru,1,2560x1440,7177
+2026-12-27,bjb-s3_trikora_arah_bjb,Trikora Cempaka Arah Banjarbaru,Banjarbaru,0,2560x1440,3733
+2026-12-27,bjb-bundaran_kamaratih_arah_hercules,Bundaran Kamaratih Arah Jalan Hercules,Banjarbaru,1,2560x1440,6917
+2026-12-27,bjb-depan_polsek_arah_simpang4,Polsek BJB Arah Simpang Empat,Banjarbaru,1,2560x1440,2798
