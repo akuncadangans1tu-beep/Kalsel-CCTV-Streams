@@ -1,4 +1,12 @@
 # Changelog
+## 2026-12-29
+- 🆕 **NEW**: Siring 0km — kamera baru dari sumber
+- 🆕 **NEW**: Siring 0km 2 — kamera baru dari sumber
+- 🆕 **NEW**: Siring 0km Panggung — kamera baru dari sumber
+- ❌ **REMOVED**: Depan STIMIK Arah Banjarmasin — gagal 3x beruntun (HTTP 404)
+- ❌ **REMOVED**: Siring 0km — baru tapi mati, dilewati
+- ❌ **REMOVED**: Siring 0km 2 — baru tapi mati, dilewati
+- ❌ **REMOVED**: Siring 0km Panggung — baru tapi mati, dilewati
 ## 2026-12-27
 - 🆕 **NEW**: Arah Polresta — kamera baru dari sumber
 - 🆕 **NEW**: Brimob Arah Simpang 3 — kamera baru dari sumber
