@@ -1,8 +1,113 @@
 [
   {
-    "key": "bjb-sultan_agung_arah_banjarbaru",
-    "name": "Sultan Agung Arah Banjarbaru",
+    "key": "bjb-b1_simpang_4_bjb",
+    "name": "B1 Simpang 4 BJB",
     "reason": "gagal 3x beruntun (segmen HTTP 404)"
+  },
+  {
+    "key": "bjb-rebatig",
+    "name": "Rebatig PTZ",
+    "reason": "gagal 3x beruntun (HTTP 404)"
+  },
+  {
+    "key": "bjb-arah_polresta",
+    "name": "Arah Polresta",
+    "reason": "baru tapi mati, dilewati"
+  },
+  {
+    "key": "bjb-brimob_arah_simpang_3",
+    "name": "Brimob Arah Simpang 3",
+    "reason": "baru tapi mati, dilewati"
+  },
+  {
+    "key": "bjb-bundaran_amaco",
+    "name": "Bundaran Amaco",
+    "reason": "baru tapi mati, dilewati"
+  },
+  {
+    "key": "bjb-bundaran_palam_depan_indomaret",
+    "name": "Bundaran Palam Trikora Depan Indomaret",
+    "reason": "baru tapi mati, dilewati"
+  },
+  {
+    "key": "bjb-c1_simpang4_arah_cempaka",
+    "name": "C1 Polisi Simpang 4",
+    "reason": "baru tapi mati, dilewati"
+  },
+  {
+    "key": "bjb-d1_arah_banjarbaru",
+    "name": "D1 Simpang 4 BJB",
+    "reason": "baru tapi mati, dilewati"
+  },
+  {
+    "key": "bjb-depan_stimik_arah_banjarmasin",
+    "name": "Depan STIMIK Arah Banjarmasin",
+    "reason": "baru tapi mati, dilewati"
+  },
+  {
+    "key": "bjb-ip_camera71",
+    "name": "Halte Ro.ulin",
+    "reason": "baru tapi mati, dilewati"
+  },
+  {
+    "key": "bjb-halte_STIMIK",
+    "name": "Halte_stimik",
+    "reason": "baru tapi mati, dilewati"
+  },
+  {
+    "key": "bjb-halte_unlam_1",
+    "name": "Halte_unlam_1",
+    "reason": "baru tapi mati, dilewati"
+  },
+  {
+    "key": "bjb-jpo_tangga_utara",
+    "name": "JPO Tangga Utara",
+    "reason": "baru tapi mati, dilewati"
+  },
+  {
+    "key": "bjb-depan_stimik_arah_banjarbaru",
+    "name": "STIMIK Arah Banjarbaru",
+    "reason": "baru tapi mati, dilewati"
+  },
+  {
+    "key": "bjb-sultan_agung_arah_banjarmasin",
+    "name": "Sultan Agung Arah Banjarmasin",
+    "reason": "baru tapi mati, dilewati"
+  },
+  {
+    "key": "bjb-taman_mawar_arah_taman_tengah",
+    "name": "Taman Mawar",
+    "reason": "baru tapi mati, dilewati"
+  },
+  {
+    "key": "bjb-taman_minggu_raya",
+    "name": "Taman Minggu Raya",
+    "reason": "baru tapi mati, dilewati"
+  },
+  {
+    "key": "bjb-breeze",
+    "name": "The Breeze Water Park",
+    "reason": "baru tapi mati, dilewati"
+  },
+  {
+    "key": "bjb-ptz_murjani",
+    "name": "Lapangan Murdjani PTZ",
+    "reason": "baru tapi mati, dilewati"
+  },
+  {
+    "key": "bjb-ptz_brimob",
+    "name": "PTZ Brimob Arah Palam",
+    "reason": "baru tapi mati, dilewati"
+  },
+  {
+    "key": "bjb-marka_brimob_arah_banjarmasin",
+    "name": "Brimob Arah Banjarmasin",
+    "reason": "baru tapi mati, dilewati"
+  },
+  {
+    "key": "bjb-trikora_a_yani_ujung",
+    "name": "Trikora A.yani Ujung",
+    "reason": "baru tapi mati, dilewati"
   },
   {
     "key": "bjm-cccee148-8c53-417d-b440-323850889df1",

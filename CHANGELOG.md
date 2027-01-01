@@ -1,4 +1,58 @@
 # Changelog
+## 2027-01-01
+- 🆕 **NEW**: Arah Polresta — kamera baru dari sumber
+- 🆕 **NEW**: Brimob Arah Simpang 3 — kamera baru dari sumber
+- 🆕 **NEW**: Bundaran Amaco — kamera baru dari sumber
+- 🆕 **NEW**: Bundaran Palam Trikora Depan Indomaret — kamera baru dari sumber
+- 🆕 **NEW**: C1 Polisi Simpang 4 — kamera baru dari sumber
+- 🆕 **NEW**: CCTV Pertigaan Kebun Karet — kamera baru dari sumber
+- 🆕 **NEW**: D1 Simpang 4 BJB — kamera baru dari sumber
+- 🆕 **NEW**: Depan STIMIK Arah Banjarmasin — kamera baru dari sumber
+- 🆕 **NEW**: Halte Ro.ulin — kamera baru dari sumber
+- 🆕 **NEW**: Halte_stimik — kamera baru dari sumber
+- 🆕 **NEW**: Halte_unlam_1 — kamera baru dari sumber
+- 🆕 **NEW**: Jembatan Tonhar Landasan Ulin — kamera baru dari sumber
+- 🆕 **NEW**: JPO Tangga Utara — kamera baru dari sumber
+- 🆕 **NEW**: KM33 Depan Mesjid — kamera baru dari sumber
+- 🆕 **NEW**: PTZ RO Ulin 33 Arah Banjarmasin — kamera baru dari sumber
+- 🆕 **NEW**: STIMIK Arah Banjarbaru — kamera baru dari sumber
+- 🆕 **NEW**: Sultan Agung Arah Banjarbaru — kamera baru dari sumber
+- 🆕 **NEW**: Sultan Agung Arah Banjarmasin — kamera baru dari sumber
+- 🆕 **NEW**: Taman Mawar — kamera baru dari sumber
+- 🆕 **NEW**: Taman Minggu Raya — kamera baru dari sumber
+- 🆕 **NEW**: The Breeze Water Park — kamera baru dari sumber
+- 🆕 **NEW**: Lapangan Murdjani PTZ — kamera baru dari sumber
+- 🆕 **NEW**: PTZ Brimob Arah Palam — kamera baru dari sumber
+- 🆕 **NEW**: Brimob Arah Banjarmasin — kamera baru dari sumber
+- 🆕 **NEW**: Trikora A.yani Ujung — kamera baru dari sumber
+- 🆕 **NEW**: Siring 0km — kamera baru dari sumber
+- 🆕 **NEW**: Siring 0km 2 — kamera baru dari sumber
+- 🆕 **NEW**: Siring 0km Panggung — kamera baru dari sumber
+- ❌ **REMOVED**: B1 Simpang 4 BJB — gagal 3x beruntun (segmen HTTP 404)
+- ❌ **REMOVED**: Rebatig PTZ — gagal 3x beruntun (HTTP 404)
+- ❌ **REMOVED**: Arah Polresta — baru tapi mati, dilewati
+- ❌ **REMOVED**: Brimob Arah Simpang 3 — baru tapi mati, dilewati
+- ❌ **REMOVED**: Bundaran Amaco — baru tapi mati, dilewati
+- ❌ **REMOVED**: Bundaran Palam Trikora Depan Indomaret — baru tapi mati, dilewati
+- ❌ **REMOVED**: C1 Polisi Simpang 4 — baru tapi mati, dilewati
+- ❌ **REMOVED**: D1 Simpang 4 BJB — baru tapi mati, dilewati
+- ❌ **REMOVED**: Depan STIMIK Arah Banjarmasin — baru tapi mati, dilewati
+- ❌ **REMOVED**: Halte Ro.ulin — baru tapi mati, dilewati
+- ❌ **REMOVED**: Halte_stimik — baru tapi mati, dilewati
+- ❌ **REMOVED**: Halte_unlam_1 — baru tapi mati, dilewati
+- ❌ **REMOVED**: JPO Tangga Utara — baru tapi mati, dilewati
+- ❌ **REMOVED**: STIMIK Arah Banjarbaru — baru tapi mati, dilewati
+- ❌ **REMOVED**: Sultan Agung Arah Banjarmasin — baru tapi mati, dilewati
+- ❌ **REMOVED**: Taman Mawar — baru tapi mati, dilewati
+- ❌ **REMOVED**: Taman Minggu Raya — baru tapi mati, dilewati
+- ❌ **REMOVED**: The Breeze Water Park — baru tapi mati, dilewati
+- ❌ **REMOVED**: Lapangan Murdjani PTZ — baru tapi mati, dilewati
+- ❌ **REMOVED**: PTZ Brimob Arah Palam — baru tapi mati, dilewati
+- ❌ **REMOVED**: Brimob Arah Banjarmasin — baru tapi mati, dilewati
+- ❌ **REMOVED**: Trikora A.yani Ujung — baru tapi mati, dilewati
+- ❌ **REMOVED**: Siring 0km — baru tapi mati, dilewati
+- ❌ **REMOVED**: Siring 0km 2 — baru tapi mati, dilewati
+- ❌ **REMOVED**: Siring 0km Panggung — baru tapi mati, dilewati
 ## 2026-12-31
 - 🆕 **NEW**: Siring 0km — kamera baru dari sumber
 - 🆕 **NEW**: Siring 0km 2 — kamera baru dari sumber
