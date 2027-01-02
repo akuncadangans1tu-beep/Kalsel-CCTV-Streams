@@ -1,17 +1,22 @@
 [
   {
-    "key": "bjb-b1_simpang_4_bjb",
-    "name": "B1 Simpang 4 BJB",
+    "key": "bjb-jembatan_kembar_arah_banjarbaru",
+    "name": "Jembatan Kembar Arah Banjarbaru",
     "reason": "gagal 3x beruntun (segmen HTTP 404)"
   },
   {
-    "key": "bjb-rebatig",
-    "name": "Rebatig PTZ",
+    "key": "bjb-jpo_dalam_utara",
+    "name": "JPO Dalam Utara",
     "reason": "gagal 3x beruntun (HTTP 404)"
   },
   {
     "key": "bjb-arah_polresta",
     "name": "Arah Polresta",
+    "reason": "baru tapi mati, dilewati"
+  },
+  {
+    "key": "bjb-b1_simpang_4_bjb",
+    "name": "B1 Simpang 4 BJB",
     "reason": "baru tapi mati, dilewati"
   },
   {
@@ -40,11 +45,6 @@
     "reason": "baru tapi mati, dilewati"
   },
   {
-    "key": "bjb-depan_stimik_arah_banjarmasin",
-    "name": "Depan STIMIK Arah Banjarmasin",
-    "reason": "baru tapi mati, dilewati"
-  },
-  {
     "key": "bjb-ip_camera71",
     "name": "Halte Ro.ulin",
     "reason": "baru tapi mati, dilewati"
@@ -65,8 +65,8 @@
     "reason": "baru tapi mati, dilewati"
   },
   {
-    "key": "bjb-depan_stimik_arah_banjarbaru",
-    "name": "STIMIK Arah Banjarbaru",
+    "key": "bjb-rebatig",
+    "name": "Rebatig PTZ",
     "reason": "baru tapi mati, dilewati"
   },
   {

@@ -1,13 +1,12 @@
 {
   "bjb-depan_disdukcapil": {
-    "total": 38,
+    "total": 39,
     "ok": 27,
     "recent": [
       true,
       true,
       true,
       true,
-      true,
       false,
       true,
       true,
@@ -30,54 +29,54 @@
       true,
       false,
       false,
+      true,
+      false,
+      true,
+      false
+    ],
+    "uptime_pct": 69
+  },
+  "bjb-arah_purnama": {
+    "total": 39,
+    "ok": 28,
+    "recent": [
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      false,
+      false,
+      true,
+      false,
+      true,
+      false,
+      true,
+      true,
+      true,
+      false,
+      true,
+      false,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      false,
+      false,
+      true,
       true,
       false,
       true
     ],
-    "uptime_pct": 71
-  },
-  "bjb-arah_purnama": {
-    "total": 38,
-    "ok": 27,
-    "recent": [
-      true,
-      true,
-      true,
-      true,
-      true,
-      true,
-      true,
-      false,
-      false,
-      true,
-      false,
-      true,
-      false,
-      true,
-      true,
-      true,
-      false,
-      true,
-      false,
-      true,
-      true,
-      true,
-      true,
-      true,
-      true,
-      false,
-      false,
-      true,
-      true,
-      false
-    ],
-    "uptime_pct": 71
+    "uptime_pct": 72
   },
   "bjb-taman_pama_arah_bundaran": {
-    "total": 38,
-    "ok": 28,
+    "total": 39,
+    "ok": 29,
     "recent": [
-      true,
       false,
       false,
       true,
@@ -101,6 +100,7 @@
       true,
       true,
       false,
+      true,
       true,
       true,
       true,
@@ -111,10 +111,9 @@
     "uptime_pct": 74
   },
   "bjb-bundaran_stm": {
-    "total": 38,
-    "ok": 29,
+    "total": 39,
+    "ok": 30,
     "recent": [
-      true,
       false,
       true,
       false,
@@ -142,16 +141,16 @@
       false,
       true,
       false,
+      true,
       true,
       true
     ],
-    "uptime_pct": 76
+    "uptime_pct": 77
   },
   "bjb-bundaran_mesjid_al_munawwarah": {
-    "total": 38,
-    "ok": 27,
+    "total": 39,
+    "ok": 28,
     "recent": [
-      true,
       false,
       false,
       true,
@@ -176,17 +175,18 @@
       true,
       false,
       false,
+      true,
       true,
       true,
       true,
       true,
       true
     ],
-    "uptime_pct": 71
+    "uptime_pct": 72
   },
   "bjb-c2_simpang4_arah_banjarmasin": {
-    "total": 38,
-    "ok": 29,
+    "total": 39,
+    "ok": 30,
     "recent": [
       true,
       true,
@@ -195,7 +195,6 @@
       true,
       true,
       true,
-      true,
       false,
       true,
       false,
@@ -217,21 +216,22 @@
       true,
       false,
       false,
+      true,
       true
     ],
-    "uptime_pct": 76
+    "uptime_pct": 77
   },
   "bjb-c3_ptz_simpang4_banjarbaru": {
-    "total": 38,
-    "ok": 35,
+    "total": 39,
+    "ok": 36,
     "recent": [
-      true,
       false,
       true,
       true,
       true,
       true,
       false,
+      true,
       true,
       true,
       true,
@@ -259,10 +259,9 @@
     "uptime_pct": 92
   },
   "bjb-pertigaan_trikora_arah_ro_ulin": {
-    "total": 38,
-    "ok": 30,
+    "total": 39,
+    "ok": 31,
     "recent": [
-      false,
       true,
       true,
       true,
@@ -285,6 +284,7 @@
       true,
       true,
       false,
+      true,
       true,
       true,
       true,
@@ -296,47 +296,46 @@
     "uptime_pct": 79
   },
   "bjb-depan_polsek_arah_banjarmasin": {
-    "total": 38,
-    "ok": 27,
-    "recent": [
-      false,
-      true,
-      true,
-      false,
-      true,
-      true,
-      false,
-      true,
-      true,
-      false,
-      true,
-      false,
-      true,
-      true,
-      false,
-      true,
-      true,
-      true,
-      false,
-      true,
-      true,
-      true,
-      true,
-      true,
-      false,
-      false,
-      true,
-      true,
-      false,
-      true
-    ],
-    "uptime_pct": 71
-  },
-  "bjb-qmall_arah_simpang_empat": {
-    "total": 38,
+    "total": 39,
     "ok": 28,
     "recent": [
       true,
+      true,
+      false,
+      true,
+      true,
+      false,
+      true,
+      true,
+      false,
+      true,
+      false,
+      true,
+      true,
+      false,
+      true,
+      true,
+      true,
+      false,
+      true,
+      true,
+      true,
+      true,
+      true,
+      false,
+      false,
+      true,
+      true,
+      false,
+      true,
+      true
+    ],
+    "uptime_pct": 72
+  },
+  "bjb-qmall_arah_simpang_empat": {
+    "total": 39,
+    "ok": 29,
+    "recent": [
       false,
       true,
       true,
@@ -363,6 +362,7 @@
       true,
       false,
       false,
+      true,
       true,
       true,
       true
@@ -370,44 +370,7 @@
     "uptime_pct": 74
   },
   "bjb-s3_trikora_cempaka": {
-    "total": 38,
-    "ok": 27,
-    "recent": [
-      false,
-      true,
-      true,
-      true,
-      true,
-      false,
-      true,
-      true,
-      true,
-      true,
-      true,
-      false,
-      true,
-      false,
-      true,
-      true,
-      false,
-      true,
-      false,
-      true,
-      false,
-      false,
-      true,
-      false,
-      true,
-      true,
-      true,
-      true,
-      true,
-      true
-    ],
-    "uptime_pct": 71
-  },
-  "bjb-jembatan_al_mansyur": {
-    "total": 37,
+    "total": 39,
     "ok": 28,
     "recent": [
       true,
@@ -416,6 +379,42 @@
       true,
       false,
       true,
+      true,
+      true,
+      true,
+      true,
+      false,
+      true,
+      false,
+      true,
+      true,
+      false,
+      true,
+      false,
+      true,
+      false,
+      false,
+      true,
+      false,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true
+    ],
+    "uptime_pct": 72
+  },
+  "bjb-jembatan_al_mansyur": {
+    "total": 38,
+    "ok": 29,
+    "recent": [
+      true,
+      true,
+      true,
+      false,
+      true,
       false,
       true,
       true,
@@ -439,15 +438,15 @@
       true,
       false,
       false,
+      true,
       true
     ],
     "uptime_pct": 76
   },
   "bjb-jembatan_cempaka_2": {
-    "total": 37,
+    "total": 38,
     "ok": 24,
     "recent": [
-      false,
       true,
       true,
       true,
@@ -476,16 +475,106 @@
       true,
       true,
       false,
+      true,
+      false
+    ],
+    "uptime_pct": 63
+  },
+  "bjb-pertigaan_trikora_arah_mesjid_agung": {
+    "total": 38,
+    "ok": 31,
+    "recent": [
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      false,
+      true,
+      true,
+      false,
+      true,
+      true,
+      true,
+      false,
+      true,
+      false,
+      true,
+      true,
+      true,
+      true,
+      false,
+      false,
+      true,
+      true,
+      true,
+      true,
+      true,
       true
     ],
-    "uptime_pct": 65
+    "uptime_pct": 82
   },
-  "bjb-jembatan_kembar_arah_banjarbaru": {
-    "total": 37,
-    "ok": 24,
+  "bjb-jembatan_kembar_arah_banjarmasin": {
+    "total": 36,
+    "ok": 26,
     "recent": [
       true,
       false,
+      false,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      false,
+      true,
+      true,
+      false,
+      false,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      false,
+      true,
+      false,
+      false,
+      true,
+      true,
+      false
+    ],
+    "uptime_pct": 72
+  },
+  "bjb-d2_arah_martapura": {
+    "total": 32,
+    "ok": 25,
+    "recent": [
+      true,
+      true,
+      true,
+      false,
+      false,
+      true,
+      true,
+      true,
+      true,
+      true,
+      false,
+      true,
+      true,
+      true,
+      true,
+      false,
+      true,
       true,
       true,
       false,
@@ -496,41 +585,58 @@
       true,
       false,
       true,
+      true,
+      true,
+      true
+    ],
+    "uptime_pct": 78
+  },
+  "bjb-Halte_minggu_raya": {
+    "total": 32,
+    "ok": 21,
+    "recent": [
+      true,
+      true,
+      false,
+      false,
+      true,
       false,
       true,
       true,
       true,
       true,
       true,
-      false,
       true,
       true,
       true,
       false,
       false,
       true,
+      true,
+      true,
       false,
+      true,
+      false,
+      true,
+      false,
+      false,
+      true,
       true,
       true,
       false,
       false
     ],
-    "uptime_pct": 65
+    "uptime_pct": 66
   },
-  "bjb-pertigaan_trikora_arah_mesjid_agung": {
-    "total": 37,
-    "ok": 30,
+  "bjb-jembatan_kemuning": {
+    "total": 26,
+    "ok": 16,
     "recent": [
       true,
-      true,
-      true,
-      true,
-      true,
-      true,
-      true,
-      true,
+      false,
       true,
       false,
+      true,
       true,
       true,
       false,
@@ -538,190 +644,81 @@
       true,
       true,
       false,
-      true,
       false,
       true,
       true,
+      false,
       true,
+      false,
       true,
       false,
       false,
       true,
-      true,
+      false,
       true,
       true,
       true
     ],
-    "uptime_pct": 81
+    "uptime_pct": 62
   },
-  "bjb-jembatan_kembar_arah_banjarmasin": {
-    "total": 35,
-    "ok": 26,
-    "recent": [
-      true,
-      true,
-      false,
-      false,
-      true,
-      true,
-      true,
-      true,
-      true,
-      true,
-      false,
-      true,
-      true,
-      false,
-      false,
-      true,
-      true,
-      true,
-      true,
-      true,
-      true,
-      true,
-      true,
-      true,
-      false,
-      true,
-      false,
-      false,
-      true,
-      true
-    ],
-    "uptime_pct": 74
-  },
-  "bjb-d2_arah_martapura": {
-    "total": 31,
-    "ok": 24,
+  "bjb-simpang_4_barjad": {
+    "total": 26,
+    "ok": 20,
     "recent": [
       true,
       true,
       true,
-      true,
       false,
-      false,
-      true,
-      true,
-      true,
-      true,
       true,
       false,
       true,
       true,
       true,
       true,
+      true,
+      true,
+      false,
+      false,
+      true,
+      false,
+      true,
       false,
       true,
       true,
       true,
-      false,
       true,
       true,
-      false,
-      true,
-      true,
-      false,
       true,
       true,
       true
     ],
     "uptime_pct": 77
   },
-  "bjb-Halte_minggu_raya": {
-    "total": 31,
-    "ok": 21,
-    "recent": [
-      true,
-      true,
-      true,
-      false,
-      false,
-      true,
-      false,
-      true,
-      true,
-      true,
-      true,
-      true,
-      true,
-      true,
-      true,
-      false,
-      false,
-      true,
-      true,
-      true,
-      false,
-      true,
-      false,
-      true,
-      false,
-      false,
-      true,
-      true,
-      true,
-      false
-    ],
-    "uptime_pct": 68
-  },
-  "bjb-jembatan_kemuning": {
-    "total": 25,
-    "ok": 15,
-    "recent": [
-      true,
-      false,
-      true,
-      false,
-      true,
-      true,
-      true,
-      false,
-      true,
-      true,
-      true,
-      false,
-      false,
-      true,
-      true,
-      false,
-      true,
-      false,
-      true,
-      false,
-      false,
-      true,
-      false,
-      true,
-      true
-    ],
-    "uptime_pct": 60
-  },
-  "bjb-simpang_4_barjad": {
+  "bjb-s3_trikora_arah_bjb": {
     "total": 25,
     "ok": 19,
     "recent": [
       true,
-      true,
-      true,
-      false,
-      true,
       false,
       true,
       true,
       true,
       true,
-      true,
-      true,
-      false,
       false,
       true,
-      false,
       true,
       false,
       true,
       true,
+      false,
       true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      false,
+      false,
       true,
       true,
       true,
@@ -729,25 +726,15 @@
     ],
     "uptime_pct": 76
   },
-  "bjb-s3_trikora_arah_bjb": {
-    "total": 24,
-    "ok": 18,
+  "bjb-b2_arah_cempaka": {
+    "total": 22,
+    "ok": 14,
     "recent": [
       true,
       false,
       true,
       true,
-      true,
-      true,
       false,
-      true,
-      true,
-      false,
-      true,
-      true,
-      false,
-      true,
-      true,
       true,
       true,
       true,
@@ -755,156 +742,141 @@
       false,
       false,
       true,
+      true,
+      true,
+      false,
+      false,
+      true,
+      false,
+      true,
+      false,
       true,
       true
     ],
-    "uptime_pct": 75
+    "uptime_pct": 64
   },
-  "bjb-b2_arah_cempaka": {
-    "total": 21,
-    "ok": 13,
+  "bjb-arah_gerbang_ulm": {
+    "total": 19,
+    "ok": 14,
     "recent": [
       true,
+      true,
+      false,
+      true,
+      false,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      false,
+      false,
+      true,
+      true,
+      true,
+      false
+    ],
+    "uptime_pct": 74
+  },
+  "bjb-simpang_3_sungai_ulin_arah_banjarbaru": {
+    "total": 19,
+    "ok": 14,
+    "recent": [
+      true,
+      true,
+      true,
+      true,
+      true,
+      false,
+      false,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      false,
+      false,
+      true,
+      false
+    ],
+    "uptime_pct": 74
+  },
+  "bjb-bundaran_kamaratih_arah_angkasa": {
+    "total": 16,
+    "ok": 11,
+    "recent": [
+      true,
+      true,
+      true,
+      false,
+      false,
+      true,
+      true,
+      true,
+      true,
+      false,
+      true,
+      false,
+      true,
+      true,
+      false,
+      true
+    ],
+    "uptime_pct": 69
+  },
+  "bjb-taman_mawar_ptz_arah_sd": {
+    "total": 16,
+    "ok": 10,
+    "recent": [
+      true,
+      true,
+      true,
+      true,
+      false,
+      false,
+      true,
+      false,
       false,
       true,
       true,
       false,
       true,
-      true,
-      true,
-      true,
-      false,
       false,
       true,
-      true,
-      true,
-      false,
-      false,
-      true,
-      false,
-      true,
-      false,
       true
     ],
     "uptime_pct": 62
   },
-  "bjb-arah_gerbang_ulm": {
-    "total": 18,
-    "ok": 14,
-    "recent": [
-      true,
-      true,
-      false,
-      true,
-      false,
-      true,
-      true,
-      true,
-      true,
-      true,
-      true,
-      true,
-      true,
-      false,
-      false,
-      true,
-      true,
-      true
-    ],
-    "uptime_pct": 78
-  },
-  "bjb-simpang_3_sungai_ulin_arah_banjarbaru": {
-    "total": 18,
-    "ok": 14,
-    "recent": [
-      true,
-      true,
-      true,
-      true,
-      true,
-      false,
-      false,
-      true,
-      true,
-      true,
-      true,
-      true,
-      true,
-      true,
-      true,
-      false,
-      false,
-      true
-    ],
-    "uptime_pct": 78
-  },
-  "bjb-bundaran_kamaratih_arah_angkasa": {
+  "bjb-qmall_arah_batas_kota": {
     "total": 15,
     "ok": 10,
     "recent": [
       true,
       true,
       true,
-      false,
-      false,
       true,
-      true,
+      false,
       true,
       true,
       false,
       true,
-      false,
       true,
+      true,
+      false,
+      false,
       true,
       false
     ],
     "uptime_pct": 67
   },
-  "bjb-taman_mawar_ptz_arah_sd": {
-    "total": 15,
-    "ok": 9,
-    "recent": [
-      true,
-      true,
-      true,
-      true,
-      false,
-      false,
-      true,
-      false,
-      false,
-      true,
-      true,
-      false,
-      true,
-      false,
-      true
-    ],
-    "uptime_pct": 60
-  },
-  "bjb-qmall_arah_batas_kota": {
-    "total": 14,
-    "ok": 10,
-    "recent": [
-      true,
-      true,
-      true,
-      true,
-      false,
-      true,
-      true,
-      false,
-      true,
-      true,
-      true,
-      false,
-      false,
-      true
-    ],
-    "uptime_pct": 71
-  },
   "bjb-a2_simpang4_arah_sungai_ulin": {
-    "total": 12,
+    "total": 13,
     "ok": 8,
     "recent": [
       true,
@@ -918,13 +890,14 @@
       true,
       true,
       true,
-      true
+      true,
+      false
     ],
-    "uptime_pct": 67
+    "uptime_pct": 62
   },
   "bjb-balai_kota_murjani": {
-    "total": 10,
-    "ok": 5,
+    "total": 11,
+    "ok": 6,
     "recent": [
       true,
       true,
@@ -935,12 +908,13 @@
       false,
       true,
       false,
+      true,
       true
     ],
-    "uptime_pct": 50
+    "uptime_pct": 55
   },
   "bjb-depan_pasar_ulin": {
-    "total": 10,
+    "total": 11,
     "ok": 7,
     "recent": [
       true,
@@ -952,12 +926,62 @@
       true,
       true,
       true,
+      false,
       false
     ],
-    "uptime_pct": 70
+    "uptime_pct": 64
   },
   "bjb-pertigaan_ambulung": {
+    "total": 10,
+    "ok": 6,
+    "recent": [
+      true,
+      true,
+      false,
+      false,
+      true,
+      false,
+      false,
+      true,
+      true,
+      true
+    ],
+    "uptime_pct": 60
+  },
+  "bjb-a1_simpang4_arah_pom": {
     "total": 9,
+    "ok": 7,
+    "recent": [
+      true,
+      true,
+      false,
+      false,
+      true,
+      true,
+      true,
+      true,
+      true
+    ],
+    "uptime_pct": 78
+  },
+  "bjb-jembatan_cempaka_1": {
+    "total": 9,
+    "ok": 7,
+    "recent": [
+      true,
+      true,
+      true,
+      true,
+      false,
+      true,
+      true,
+      false,
+      true
+    ],
+    "uptime_pct": 78
+  },
+  "bjb-a3_ptz_simpang4": {
+    "total": 7,
     "ok": 5,
     "recent": [
       true,
@@ -965,85 +989,43 @@
       false,
       false,
       true,
-      false,
-      false,
       true,
       true
     ],
-    "uptime_pct": 56
+    "uptime_pct": 71
   },
-  "bjb-a1_simpang4_arah_pom": {
-    "total": 8,
-    "ok": 6,
+  "bjb-arah_museum": {
+    "total": 7,
+    "ok": 5,
     "recent": [
       true,
-      true,
-      false,
       false,
       true,
       true,
-      true,
-      true
-    ],
-    "uptime_pct": 75
-  },
-  "bjb-jembatan_cempaka_1": {
-    "total": 8,
-    "ok": 6,
-    "recent": [
-      true,
-      true,
-      true,
-      true,
-      false,
       true,
       true,
       false
     ],
-    "uptime_pct": 75
+    "uptime_pct": 71
   },
-  "bjb-a3_ptz_simpang4": {
+  "bjb-bundaran_kamaratih_arah_hercules": {
     "total": 6,
     "ok": 4,
     "recent": [
       true,
       true,
-      false,
-      false,
       true,
+      false,
+      false,
       true
     ],
     "uptime_pct": 67
   },
-  "bjb-arah_museum": {
-    "total": 6,
-    "ok": 5,
-    "recent": [
-      true,
-      false,
-      true,
-      true,
-      true,
-      true
-    ],
-    "uptime_pct": 83
-  },
-  "bjb-bundaran_kamaratih_arah_hercules": {
-    "total": 5,
-    "ok": 3,
-    "recent": [
-      true,
-      true,
-      true,
-      false,
-      false
-    ],
-    "uptime_pct": 60
-  },
   "bjb-depan_polsek_arah_simpang4": {
-    "total": 5,
-    "ok": 5,
+    "total": 6,
+    "ok": 6,
     "recent": [
+      true,
       true,
       true,
       true,
@@ -1053,90 +1035,106 @@
     "uptime_pct": 100
   },
   "bjb-kamaratih_arah_banjarbaru": {
-    "total": 3,
+    "total": 4,
     "ok": 3,
     "recent": [
       true,
       true,
-      true
+      true,
+      false
     ],
-    "uptime_pct": 100
+    "uptime_pct": 75
   },
   "bjb-depan_gg_bhayangkara": {
-    "total": 3,
+    "total": 4,
+    "ok": 3,
+    "recent": [
+      true,
+      false,
+      true,
+      true
+    ],
+    "uptime_pct": 75
+  },
+  "bjb-jpo_dalam_selatan": {
+    "total": 4,
     "ok": 2,
     "recent": [
       true,
+      true,
+      false,
+      false
+    ],
+    "uptime_pct": 50
+  },
+  "bjb-jpo_tangga_selatan": {
+    "total": 4,
+    "ok": 2,
+    "recent": [
+      true,
+      true,
+      false,
+      false
+    ],
+    "uptime_pct": 50
+  },
+  "bjb-simpang_3_sungai_ulin_arah_mandiangin": {
+    "total": 4,
+    "ok": 2,
+    "recent": [
+      true,
+      false,
       false,
       true
     ],
-    "uptime_pct": 67
-  },
-  "bjb-jpo_dalam_selatan": {
-    "total": 3,
-    "ok": 2,
-    "recent": [
-      true,
-      true,
-      false
-    ],
-    "uptime_pct": 67
-  },
-  "bjb-jpo_dalam_utara": {
-    "total": 3,
-    "ok": 1,
-    "recent": [
-      true,
-      false,
-      false
-    ],
-    "uptime_pct": 33
-  },
-  "bjb-jpo_tangga_selatan": {
-    "total": 3,
-    "ok": 2,
-    "recent": [
-      true,
-      true,
-      false
-    ],
-    "uptime_pct": 67
-  },
-  "bjb-simpang_3_sungai_ulin_arah_mandiangin": {
-    "total": 3,
-    "ok": 1,
-    "recent": [
-      true,
-      false,
-      false
-    ],
-    "uptime_pct": 33
+    "uptime_pct": 50
   },
   "bjb-pertigaan_kebun_karet": {
-    "total": 1,
-    "ok": 1,
+    "total": 2,
+    "ok": 2,
     "recent": [
+      true,
       true
     ],
     "uptime_pct": 100
   },
   "bjb-jembatan_tonhar": {
-    "total": 1,
-    "ok": 1,
+    "total": 2,
+    "ok": 2,
     "recent": [
+      true,
       true
     ],
     "uptime_pct": 100
   },
   "bjb-marka_depan_mesjid_33": {
-    "total": 1,
-    "ok": 1,
+    "total": 2,
+    "ok": 2,
     "recent": [
+      true,
       true
     ],
     "uptime_pct": 100
   },
   "bjb-ptz_ro_ulin": {
+    "total": 2,
+    "ok": 1,
+    "recent": [
+      true,
+      false
+    ],
+    "uptime_pct": 50
+  },
+  "bjb-sultan_agung_arah_banjarbaru": {
+    "total": 2,
+    "ok": 1,
+    "recent": [
+      true,
+      false
+    ],
+    "uptime_pct": 50
+  },
+  "bjb-depan_stimik_arah_banjarmasin": {
     "total": 1,
     "ok": 1,
     "recent": [
@@ -1144,7 +1142,7 @@
     ],
     "uptime_pct": 100
   },
-  "bjb-sultan_agung_arah_banjarbaru": {
+  "bjb-depan_stimik_arah_banjarbaru": {
     "total": 1,
     "ok": 1,
     "recent": [
